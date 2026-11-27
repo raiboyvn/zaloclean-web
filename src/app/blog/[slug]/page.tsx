@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAllPosts, getPostBySlug } from "@/data/blogPosts";
+import Header from "../../components/Header";
 import Footer from "../../components/Footer";
 
 interface PageProps {
@@ -82,7 +82,7 @@ function renderTextWithLinks(text: string) {
       <Link
         key={match.index}
         href={url}
-        className="font-semibold text-primary hover:underline"
+        className="font-semibold text-blue-electric hover:underline"
       >
         {label}
       </Link>
@@ -171,87 +171,41 @@ export default async function BlogPostPage({ params }: PageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
-      {/* Header */}
-      <header className="sticky top-0 z-50 bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant/30 shadow-xs">
-        <div className="flex justify-between items-center w-full px-4 sm:px-6 lg:px-8 max-w-[1200px] mx-auto h-16">
-          <Link className="flex items-center gap-2 sm:gap-2.5 group shrink-0" href="/">
-            <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl flex items-center justify-center p-1 bg-surface-container-low border border-outline-variant/40 shadow-xs group-hover:scale-105 transition-transform shrink-0">
-              <Image
-                alt="Zalo Clean Logo"
-                className="w-full h-full object-contain"
-                src="/images/logo.png"
-                width={36}
-                height={36}
-                priority
-              />
-            </div>
-            <div className="flex items-center gap-2">
-              <span className="text-base sm:text-xl font-bold text-on-surface tracking-tight whitespace-nowrap">
-                Zalo Clean
-              </span>
-              <span className="hidden sm:inline-flex px-2 py-0.5 rounded-full text-[11px] font-semibold bg-primary/10 text-primary border border-primary/20 tracking-wide">
-                v1.0 Beta
-              </span>
-            </div>
-          </Link>
-
-          <div className="flex items-center gap-2 sm:gap-3">
-            <Link
-              href="/blog"
-              className="text-xs sm:text-sm font-medium text-on-surface-variant hover:text-primary transition-colors px-2 sm:px-3 py-1.5 rounded-lg hover:bg-surface-container-low whitespace-nowrap"
-            >
-              <span className="sm:hidden">Blog</span>
-              <span className="hidden sm:inline">Tất cả bài viết</span>
-            </Link>
-            <Link
-              className="inline-flex items-center gap-1 sm:gap-1.5 px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg bg-primary text-on-primary text-xs sm:text-sm font-semibold hover:bg-tertiary-container transition-all shadow-xs shrink-0 whitespace-nowrap"
-              href="/download"
-            >
-              <span className="material-symbols-outlined text-[16px]">download</span>
-              <span className="sm:hidden">Tải app</span>
-              <span className="hidden sm:inline">Tải ứng dụng</span>
-            </Link>
-          </div>
-        </div>
-      </header>
+      <Header activePath="blog" />
 
       {/* Article Container */}
-      <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 w-full flex-1">
+      <main className="max-w-4xl mx-auto px-5 sm:px-8 py-10 sm:py-14 w-full flex-1">
         {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="mb-6 text-xs sm:text-sm text-on-surface-variant flex items-center gap-1.5 flex-wrap">
-          <Link href="/" className="hover:text-primary transition-colors">
+        <nav aria-label="Breadcrumb" className="mb-6 font-mono text-xs text-outline flex items-center gap-2 flex-wrap">
+          <Link href="/" className="hover:text-ink-black transition-colors">
             Trang chủ
           </Link>
-          <span className="text-outline">/</span>
-          <Link href="/blog" className="hover:text-primary transition-colors">
+          <span>/</span>
+          <Link href="/blog" className="hover:text-ink-black transition-colors">
             Blog
           </Link>
-          <span className="text-outline">/</span>
-          <span className="font-semibold text-primary truncate max-w-[220px] sm:max-w-md">
+          <span>/</span>
+          <span className="font-semibold text-blue-electric truncate max-w-[220px] sm:max-w-md">
             {post.title}
           </span>
         </nav>
 
         {/* Article Header */}
-        <header className="mb-8 pb-8 border-b border-outline-variant/30">
-          <div className="flex items-center gap-2.5 mb-3 flex-wrap">
-            <span className="text-xs font-semibold px-2.5 py-1 rounded-md bg-primary/10 text-primary border border-primary/20">
+        <header className="mb-8 pb-8 hairline-b">
+          <div className="flex items-center gap-2.5 mb-3 flex-wrap font-mono text-xs">
+            <span className="font-semibold px-2.5 py-1 bg-warm-paper hairline-all text-ink-black uppercase tracking-wider">
               {post.category}
             </span>
-            <span className="text-xs text-on-surface-variant/75">
-              Xuất bản: {post.publishedAt}
-            </span>
-            <span className="text-xs text-on-surface-variant/75">•</span>
-            <span className="text-xs text-on-surface-variant/75">
-              {post.readingTime} đọc
-            </span>
+            <span className="text-outline">Xuất bản: {post.publishedAt}</span>
+            <span className="text-outline">·</span>
+            <span className="text-outline">{post.readingTime} đọc</span>
           </div>
 
-          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-on-surface tracking-tight leading-tight mb-4">
+          <h1 className="font-heading text-2xl sm:text-4xl font-bold text-ink-black leading-tight mb-4">
             {post.title}
           </h1>
 
-          <p className="text-base sm:text-lg text-on-surface-variant leading-relaxed font-normal bg-surface-container-low p-4 sm:p-5 rounded-xl border border-outline-variant/30">
+          <p className="text-base sm:text-lg text-on-surface-variant leading-relaxed bg-warm-paper p-5 hairline-all border-l-2 border-l-blue-electric">
             {post.content.lead}
           </p>
         </header>
@@ -260,7 +214,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         <article className="space-y-8 text-on-surface-variant leading-relaxed text-sm sm:text-base">
           {post.content.sections.map((section, idx) => (
             <section key={idx} className="space-y-3.5">
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-on-surface tracking-tight pt-2">
+              <h2 className="font-heading text-xl sm:text-2xl font-bold text-ink-black pt-2">
                 {section.heading}
               </h2>
 
@@ -271,7 +225,7 @@ export default async function BlogPostPage({ params }: PageProps) {
               ))}
 
               {section.list && (
-                <ul className="space-y-2 list-disc list-inside pl-1 text-on-surface">
+                <ul className="space-y-2 list-disc list-inside pl-1 text-ink-black">
                   {section.list.map((item, lIdx) => (
                     <li key={lIdx} className="leading-relaxed">
                       <span>{renderTextWithLinks(item)}</span>
@@ -282,16 +236,16 @@ export default async function BlogPostPage({ params }: PageProps) {
 
               {section.callout && (
                 <div
-                  className={`p-4 rounded-xl border text-xs sm:text-sm my-4 ${
+                  className={`p-4 hairline-all text-xs sm:text-sm my-4 border-l-2 ${
                     section.callout.type === "warning"
-                      ? "bg-error-container/20 border-error/30 text-on-surface"
-                      : "bg-surface-container-low border-primary/20 text-on-surface"
+                      ? "bg-[#FEF2F2] border-l-[#DC2626] text-ink-black"
+                      : "bg-warm-paper border-l-blue-electric text-ink-black"
                   }`}
                 >
                   <div className="flex items-start gap-2.5">
                     <span
                       className={`material-symbols-outlined text-[18px] shrink-0 mt-0.5 ${
-                        section.callout.type === "warning" ? "text-error" : "text-primary"
+                        section.callout.type === "warning" ? "text-[#DC2626]" : "text-blue-electric"
                       }`}
                     >
                       {section.callout.type === "warning" ? "warning" : "info"}
@@ -304,38 +258,40 @@ export default async function BlogPostPage({ params }: PageProps) {
           ))}
         </article>
 
-        {/* Soft CTA */}
-        <div className="mt-12 p-6 sm:p-8 rounded-2xl bg-surface-container-lowest border border-outline-variant/40 shadow-xs text-center flex flex-col items-center">
-          <div className="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
-            <span className="material-symbols-outlined text-[26px]">cleaning_services</span>
+        {/* Soft CTA (Midnight Navy) */}
+        <div className="mt-12 p-7 sm:p-8 bg-midnight text-white hairline-all-dark flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+          <div>
+            <span className="font-mono text-[11px] uppercase tracking-widest text-blue-electric font-semibold">
+              ZALO CLEAN BY VUVINA
+            </span>
+            <h3 className="font-heading text-xl font-bold text-white mt-1 mb-2">
+              Kiểm tra dung lượng Zalo PC trên máy tính của bạn
+            </h3>
+            <p className="text-sm text-white/75 max-w-md">
+              Quét và xem trước dữ liệu media hoàn toàn miễn phí. Xử lý trực tiếp trên máy, bảo vệ quyền riêng tư.
+            </p>
           </div>
-          <h3 className="text-lg sm:text-xl font-bold text-on-surface mb-2">
-            Kiểm tra dung lượng Zalo PC trên máy tính của bạn
-          </h3>
-          <p className="text-xs sm:text-sm text-on-surface-variant max-w-md mx-auto mb-6">
-            Zalo Clean hỗ trợ quét và xem trước dữ liệu media hoàn toàn miễn phí. Xử lý trực tiếp trên máy, bảo vệ quyền riêng tư.
-          </p>
-          <div className="flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto">
+          <div className="flex flex-col gap-2.5 shrink-0">
             <Link
               href="/download"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-primary text-on-primary text-sm font-semibold hover:bg-tertiary-container transition-colors shadow-xs"
+              className="inline-flex items-center justify-center gap-2 px-5 py-3.5 bg-blue-electric hover:bg-secondary-container text-white font-heading text-xs uppercase tracking-widest font-semibold btn-offset-hover whitespace-nowrap"
             >
-              <span className="material-symbols-outlined text-[18px]">download</span>
-              <span>Tải Zalo Clean cho Windows</span>
+              <span className="material-symbols-outlined text-[16px]">download</span>
+              <span>Tải cho Windows</span>
             </Link>
             <Link
               href="/#comparison"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl bg-surface-container text-on-surface hover:bg-surface-variant text-sm font-semibold transition-colors"
+              className="inline-flex items-center justify-center px-5 py-3 bg-white/10 hover:bg-white/15 hairline-all-dark text-white font-heading text-xs uppercase tracking-widest font-semibold whitespace-nowrap transition-colors"
             >
-              <span>Xem so sánh 2 chế độ</span>
+              So sánh 2 chế độ
             </Link>
           </div>
         </div>
 
         {/* Related Articles */}
         {relatedPosts.length > 0 && (
-          <div className="mt-14 pt-8 border-t border-outline-variant/30">
-            <h3 className="text-base sm:text-lg font-bold text-on-surface mb-4">
+          <div className="mt-14 pt-8 hairline-t">
+            <h3 className="font-heading text-lg font-bold text-ink-black mb-4">
               Bài viết liên quan
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -343,21 +299,19 @@ export default async function BlogPostPage({ params }: PageProps) {
                 <Link
                   key={rel.slug}
                   href={`/blog/${rel.slug}`}
-                  className="p-4 sm:p-5 rounded-xl border border-outline-variant/40 bg-surface-container-lowest hover:border-primary/50 transition-all hover:-translate-y-0.5 shadow-xs group flex flex-col justify-between"
+                  className="card-arch p-5 hairline-all bg-surface-container-lowest group flex flex-col justify-between"
                 >
                   <div>
-                    <span className="text-[11px] font-semibold text-primary block mb-1.5">
+                    <span className="font-mono text-[11px] uppercase tracking-wider font-semibold text-blue-electric block mb-1.5">
                       {rel.category}
                     </span>
-                    <h4 className="text-sm sm:text-base font-bold text-on-surface group-hover:text-primary transition-colors leading-snug">
+                    <h4 className="font-heading text-base font-bold text-ink-black group-hover:text-blue-electric transition-colors leading-snug">
                       {rel.title}
                     </h4>
                   </div>
-                  <div className="mt-4 flex items-center justify-between text-xs text-on-surface-variant/70">
+                  <div className="mt-4 pt-3 hairline-t flex items-center justify-between font-mono text-xs text-outline">
                     <span>{rel.readingTime}</span>
-                    <span className="text-primary font-semibold group-hover:translate-x-0.5 transition-transform inline-flex items-center">
-                      Đọc tiếp →
-                    </span>
+                    <span className="text-blue-electric font-semibold">Đọc tiếp →</span>
                   </div>
                 </Link>
               ))}

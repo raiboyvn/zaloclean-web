@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { getAllPosts } from "@/data/blogPosts";
+import Header from "../components/Header";
 import Footer from "../components/Footer";
 
 export const metadata: Metadata = {
@@ -89,7 +89,7 @@ export default function BlogIndexPage() {
   };
 
   return (
-    <div className="min-h-screen bg-background text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed flex flex-col justify-between">
+    <div className="min-h-screen flex flex-col bg-surface text-on-surface">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }}
@@ -99,121 +99,77 @@ export default function BlogIndexPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
-      {/* Header */}
-      <header className="sticky top-0 z-50 bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant/30 shadow-xs">
-        <div className="flex justify-between items-center w-full px-4 sm:px-6 lg:px-8 max-w-[1200px] mx-auto h-16">
-          <Link className="flex items-center gap-2 sm:gap-2.5 group shrink-0" href="/">
-            <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl flex items-center justify-center p-1 bg-surface-container-low border border-outline-variant/40 shadow-xs group-hover:scale-105 transition-transform shrink-0">
-              <Image
-                alt="Zalo Clean Logo"
-                className="w-full h-full object-contain"
-                src="/images/logo.png"
-                width={36}
-                height={36}
-                priority
-              />
-            </div>
-            <div className="flex items-center gap-2">
-              <span className="text-base sm:text-xl font-bold text-on-surface tracking-tight whitespace-nowrap">
-                Zalo Clean
-              </span>
-              <span className="hidden sm:inline-flex px-2 py-0.5 rounded-full text-[11px] font-semibold bg-primary/10 text-primary border border-primary/20 tracking-wide">
-                v1.0 Beta
-              </span>
-            </div>
-          </Link>
+      <Header activePath="blog" />
 
-          <div className="flex items-center gap-2 sm:gap-3">
-            <Link
-              href="/"
-              className="text-xs sm:text-sm font-medium text-on-surface-variant hover:text-primary transition-colors px-2 sm:px-3 py-1.5 rounded-lg hover:bg-surface-container-low whitespace-nowrap"
+      <main className="flex-1">
+        <section className="bg-warm-paper bg-v-watermark hairline-b py-12 lg:py-16">
+          <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12">
+            <nav
+              aria-label="Breadcrumb"
+              className="mb-5 font-mono text-xs text-outline flex items-center gap-2"
             >
-              <span className="sm:hidden">Trang chủ</span>
-              <span className="hidden sm:inline">Về trang chủ</span>
-            </Link>
-            <Link
-              className="inline-flex items-center gap-1 sm:gap-1.5 px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg bg-primary text-on-primary text-xs sm:text-sm font-semibold hover:bg-tertiary-container transition-all shadow-xs shrink-0 whitespace-nowrap"
-              href="/download"
-            >
-              <span className="material-symbols-outlined text-[16px]">download</span>
-              <span className="sm:hidden">Tải app</span>
-              <span className="hidden sm:inline">Tải ứng dụng</span>
-            </Link>
-          </div>
-        </div>
-      </header>
+              <Link href="/" className="hover:text-ink-black transition-colors">
+                Trang chủ
+              </Link>
+              <span>/</span>
+              <span className="font-semibold text-blue-electric">Blog</span>
+            </nav>
 
-      {/* Main Content */}
-      <main className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16 w-full flex-1">
-        {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="mb-6 text-xs sm:text-sm text-on-surface-variant flex items-center gap-1.5">
-          <Link href="/" className="hover:text-primary transition-colors">
-            Trang chủ
-          </Link>
-          <span className="text-outline">/</span>
-          <span className="font-semibold text-primary">Blog</span>
-        </nav>
-
-        {/* Hero Section */}
-        <div className="max-w-3xl mb-12">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-wider mb-4">
-            <span className="w-1.5 h-1.5 rounded-full bg-primary"></span>
-            <span>Kiến thức &amp; Hướng dẫn</span>
-          </div>
-          <h1 className="text-2xl sm:text-4xl md:text-5xl font-bold text-on-surface tracking-tight leading-tight">
-            Blog Zalo Clean
-          </h1>
-          <p className="mt-3 sm:mt-4 text-sm sm:text-base md:text-lg text-on-surface-variant leading-relaxed">
-            Kinh nghiệm tối ưu dung lượng ổ đĩa, kiểm tra cache và dọn dẹp dữ liệu media Zalo PC an toàn, minh bạch trên Windows.
-          </p>
-        </div>
-
-        {/* Posts Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-          {posts.map((post) => (
-            <article
-              key={post.slug}
-              className="bg-surface-container-lowest rounded-2xl border border-outline-variant/40 hover:border-primary/50 transition-all duration-200 hover:-translate-y-1 shadow-xs hover:shadow-md p-6 sm:p-7 flex flex-col justify-between group"
-            >
-              <div>
-                <div className="flex items-center justify-between gap-2 mb-3">
-                  <span className="text-xs font-semibold px-2.5 py-1 rounded-md bg-surface-container-low text-primary border border-primary/15">
-                    {post.category}
-                  </span>
-                  <span className="text-xs text-on-surface-variant/75">
-                    {post.readingTime}
-                  </span>
-                </div>
-                <h2 className="text-lg sm:text-xl font-bold text-on-surface group-hover:text-primary transition-colors leading-snug mb-2.5">
-                  <Link href={`/blog/${post.slug}`}>
-                    {post.title}
-                  </Link>
-                </h2>
-                <p className="text-xs sm:text-sm text-on-surface-variant leading-relaxed line-clamp-3">
-                  {post.description}
-                </p>
-              </div>
-
-              <div className="mt-6 pt-4 border-t border-outline-variant/20 flex items-center justify-between text-xs">
-                <span className="text-on-surface-variant/70">
-                  {post.publishedAt}
+            <div className="max-w-3xl">
+              <div className="flex items-center gap-3 mb-4">
+                <span className="w-4 h-0.5 bg-blue-electric shrink-0" />
+                <span className="font-mono text-xs uppercase tracking-widest text-on-surface-variant font-semibold">
+                  KIẾN THỨC &amp; HƯỚNG DẪN // ZALO CLEAN BY VUVINA
                 </span>
-                <Link
-                  href={`/blog/${post.slug}`}
-                  className="font-bold text-primary group-hover:text-tertiary-container inline-flex items-center gap-1 transition-colors"
-                >
-                  <span>Đọc bài viết</span>
-                  <span className="material-symbols-outlined text-[16px] group-hover:translate-x-0.5 transition-transform">
-                    arrow_forward
-                  </span>
-                </Link>
               </div>
-            </article>
-          ))}
-        </div>
+              <h1 className="font-heading text-3xl sm:text-5xl font-bold text-ink-black leading-[1.08]">
+                Blog Zalo Clean<span className="text-blue-electric">.</span>
+              </h1>
+              <p className="mt-4 text-base sm:text-lg text-on-surface-variant leading-relaxed">
+                Kinh nghiệm tối ưu dung lượng ổ đĩa, kiểm tra cache và dọn dẹp dữ liệu media Zalo PC an toàn, minh bạch trên Windows.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {posts.map((post, idx) => (
+              <article
+                key={post.slug}
+                className="card-arch bg-surface-container-lowest hairline-all p-7 flex flex-col justify-between group"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2 mb-4">
+                    <span className="font-mono text-[11px] uppercase tracking-wider font-semibold px-2.5 py-1 bg-warm-paper hairline-all text-ink-black">
+                      {String(idx + 1).padStart(2, "0")} // {post.category}
+                    </span>
+                    <span className="font-mono text-xs text-outline">{post.readingTime}</span>
+                  </div>
+                  <h2 className="font-heading text-xl font-bold text-ink-black group-hover:text-blue-electric transition-colors leading-snug mb-2.5">
+                    <Link href={`/blog/${post.slug}`}>{post.title}</Link>
+                  </h2>
+                  <p className="text-sm text-on-surface-variant leading-relaxed line-clamp-3">
+                    {post.description}
+                  </p>
+                </div>
+
+                <div className="mt-6 pt-4 hairline-t flex items-center justify-between font-mono text-xs">
+                  <span className="text-outline">{post.publishedAt}</span>
+                  <Link
+                    href={`/blog/${post.slug}`}
+                    className="font-semibold text-blue-electric group-hover:text-secondary-container inline-flex items-center gap-1"
+                  >
+                    <span>Đọc bài viết</span>
+                    <span className="material-symbols-outlined text-[15px]">arrow_forward</span>
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
       </main>
 
-      {/* Footer */}
       <Footer />
     </div>
   );

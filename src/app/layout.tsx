@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Be_Vietnam_Pro } from "next/font/google";
+import { Be_Vietnam_Pro, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 
 const beVietnamPro = Be_Vietnam_Pro({
@@ -10,10 +10,27 @@ const beVietnamPro = Be_Vietnam_Pro({
   fallback: ["Segoe UI", "Arial", "sans-serif"],
 });
 
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["vietnamese", "latin"],
+  weight: ["500", "600", "700"],
+  display: "swap",
+  variable: "--font-space-grotesk",
+  fallback: ["Segoe UI", "Arial", "sans-serif"],
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["vietnamese", "latin"],
+  weight: ["400", "500", "600"],
+  display: "swap",
+  variable: "--font-jetbrains-mono",
+  fallback: ["Consolas", "monospace"],
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://zaloclean.com"),
-  title: "Zalo Clean — Dọn Zalo PC gọn hơn, an toàn hơn",
-  description: "Tiện ích quét, xem trước và dọn dữ liệu Zalo PC trực tiếp trên máy tính Windows. Bảo vệ tin nhắn, giải phóng dung lượng ổ C.",
+  title: "Zalo Clean by VUVINA — Dọn Zalo PC gọn hơn, an toàn hơn",
+  description:
+    "Tiện ích quét, xem trước và dọn dữ liệu Zalo PC trực tiếp trên máy tính Windows. Bảo vệ tin nhắn, giải phóng dung lượng ổ C.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
@@ -42,7 +59,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="vi" className={`${beVietnamPro.className} ${beVietnamPro.variable}`}>
+    <html
+      lang="vi"
+      className={`${beVietnamPro.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
+    >
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />
@@ -57,7 +77,9 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap"
         />
       </head>
-      <body>{children}</body>
+      <body className="bg-surface text-on-surface antialiased selection:bg-secondary-fixed selection:text-ink-black">
+        {children}
+      </body>
     </html>
   );
 }

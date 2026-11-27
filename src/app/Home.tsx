@@ -3,9 +3,9 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import Header from "./components/Header";
 import Footer from "./components/Footer";
-
-const downloadHref = "/download";
+import { APP_TAG, INSTALLER_SIZE } from "@/lib/release";
 
 const faqs = [
   {
@@ -46,745 +46,734 @@ const faqs = [
   },
 ];
 
+const pricingTiers = [
+  {
+    id: "1-device",
+    kicker: "CÁ NHÂN CƠ BẢN",
+    title: "1 Thiết bị",
+    price: "29.000đ",
+    featured: false,
+    cta: "Chọn gói 1 máy",
+    features: [
+      "Bản quyền trọn đời cho 01 máy tính Windows",
+      "Cập nhật miễn phí các bản nâng cấp",
+      "Dùng offline sau khi kích hoạt license",
+    ],
+  },
+  {
+    id: "3-devices",
+    kicker: "PHỔ BIẾN NHẤT",
+    badge: "GIA ĐÌNH & CÔNG VIỆC",
+    title: "3 Thiết bị",
+    price: "87.000đ",
+    featured: true,
+    cta: "Chọn gói 3 máy",
+    features: [
+      "Bản quyền trọn đời cho 03 máy tính (PC & Laptop)",
+      "Cập nhật miễn phí các bản nâng cấp",
+      "Kích hoạt tự động qua VietQR, dùng offline",
+    ],
+  },
+  {
+    id: "5-devices",
+    kicker: "NHÓM / VĂN PHÒNG NHỎ",
+    title: "5 Thiết bị",
+    price: "145.000đ",
+    featured: false,
+    cta: "Chọn gói 5 máy",
+    features: [
+      "Bản quyền trọn đời cho 05 máy tính Windows",
+      "Phù hợp văn phòng kế toán, studio, team dự án",
+      "Dùng offline sau khi kích hoạt license",
+    ],
+  },
+];
+
 export default function Home() {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [selectedTier, setSelectedTier] = useState(pricingTiers[1]);
+
+  function handleSelectTier(tier: (typeof pricingTiers)[number]) {
+    setSelectedTier(tier);
+    const target = document.getElementById("thanh-toan");
+    if (target) {
+      target.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  }
 
   return (
-    <div className="bg-background text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed min-h-screen overflow-x-clip">
-      {/* 1. Top Sticky Navigation */}
-      <header className="sticky top-0 z-50 bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant/30 shadow-xs transition-all duration-200">
-        <div className="flex justify-between items-center w-full px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto h-16">
-          {/* Brand & Version Badge */}
-          <a className="flex items-center gap-2.5 group shrink-0" href="#dau-trang">
-            <div className="w-9 h-9 rounded-xl flex items-center justify-center p-1 bg-surface-container-low border border-outline-variant/40 shadow-xs group-hover:scale-105 transition-transform shrink-0">
-              <Image
-                alt="Zalo Clean Logo"
-                className="w-full h-full object-contain"
-                src="/images/logo.png"
-                width={36}
-                height={36}
-                priority
-              />
-            </div>
-            <div className="flex items-center gap-2">
-              <span className="text-lg sm:text-xl font-bold text-on-surface tracking-tight whitespace-nowrap">
-                Zalo Clean
-              </span>
-              <span className="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-primary/10 text-primary border border-primary/20 tracking-wide">
-                v1.0 Beta
+    <div className="min-h-screen flex flex-col bg-surface text-on-surface">
+      {/* 1. Unified Sticky Header */}
+      <Header isHome activePath="home" />
+
+      <main className="flex-1">
+        {/* 2. Architectural Hero */}
+        <section
+          id="dau-trang"
+          className="relative pt-10 sm:pt-14 lg:pt-18 pb-14 lg:pb-20 bg-v-watermark hairline-b"
+        >
+          <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12">
+            {/* Eyebrow */}
+            <div className="flex items-center gap-3 mb-5">
+              <span className="w-4 h-0.5 bg-blue-electric shrink-0" />
+              <span className="font-mono text-[11px] sm:text-xs uppercase tracking-widest text-on-surface-variant font-semibold">
+                SẢN PHẨM CỦA VUVINA // WINDOWS 10 &amp; 11 (64-BIT) · {APP_TAG}
               </span>
             </div>
-          </a>
 
-          {/* Navigation Links (Desktop) */}
-          <nav className="hidden md:flex items-center gap-6 lg:gap-8">
-            <a
-              className="text-sm font-medium text-on-surface-variant hover:text-primary transition-colors"
-              href="#features"
-            >
-              Tính năng
-            </a>
-            <a
-              className="text-sm font-medium text-on-surface-variant hover:text-primary transition-colors"
-              href="#workflow"
-            >
-              Quy trình
-            </a>
-            <a
-              className="text-sm font-medium text-on-surface-variant hover:text-primary transition-colors"
-              href="#comparison"
-            >
-              So sánh
-            </a>
-            <a
-              className="text-sm font-medium text-on-surface-variant hover:text-primary transition-colors"
-              href="#security"
-            >
-              An toàn &amp; Riêng tư
-            </a>
-            <a
-              className="text-sm font-medium text-on-surface-variant hover:text-primary transition-colors"
-              href="#faq"
-            >
-              Hỏi đáp
-            </a>
-          </nav>
-
-          {/* Trailing CTAs */}
-          <div className="flex items-center gap-3">
-            <a
-              className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary text-on-primary text-sm font-semibold hover:bg-tertiary-container active:scale-[0.98] transition-all duration-150 shadow-xs hover:shadow-sm"
-              href={downloadHref}
-            >
-              <span className="material-symbols-outlined text-[18px]">download</span>
-              <span>Tải ứng dụng</span>
-            </a>
-            {/* Hamburger button (Mobile only) */}
-            <button
-              className="md:hidden p-2 text-on-surface hover:text-primary transition-colors rounded-lg border border-outline-variant/40"
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              aria-label="Toggle navigation menu"
-            >
-              <span className="material-symbols-outlined text-2xl">
-                {mobileMenuOpen ? "close" : "menu"}
-              </span>
-            </button>
-          </div>
-        </div>
-
-        {/* Mobile Navigation Drawer */}
-        {mobileMenuOpen && (
-          <div className="md:hidden bg-surface-container-lowest/95 backdrop-blur-md border-b border-outline-variant/30 px-5 py-5 flex flex-col gap-3 shadow-xl">
-            <a
-              className="text-on-surface-variant hover:text-primary font-medium text-sm py-2 px-2 rounded-lg hover:bg-surface-container-low transition-colors"
-              href="#features"
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              Tính năng
-            </a>
-            <a
-              className="text-on-surface-variant hover:text-primary font-medium text-sm py-2 px-2 rounded-lg hover:bg-surface-container-low transition-colors"
-              href="#workflow"
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              Quy trình
-            </a>
-            <a
-              className="text-on-surface-variant hover:text-primary font-medium text-sm py-2 px-2 rounded-lg hover:bg-surface-container-low transition-colors"
-              href="#comparison"
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              So sánh
-            </a>
-            <a
-              className="text-on-surface-variant hover:text-primary font-medium text-sm py-2 px-2 rounded-lg hover:bg-surface-container-low transition-colors"
-              href="#security"
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              An toàn &amp; Riêng tư
-            </a>
-            <a
-              className="text-on-surface-variant hover:text-primary font-medium text-sm py-2 px-2 rounded-lg hover:bg-surface-container-low transition-colors"
-              href="#faq"
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              Hỏi đáp
-            </a>
-            <a
-              className="bg-primary hover:bg-tertiary-container text-on-primary py-3 text-center rounded-xl font-semibold mt-2 shadow-sm text-sm transition-all"
-              href={downloadHref}
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              Tải ứng dụng
-            </a>
-          </div>
-        )}
-      </header>
-
-      {/* 2. Hero Section */}
-      <section
-        id="dau-trang"
-        className="relative pt-10 sm:pt-14 md:pt-18 pb-14 md:pb-22 overflow-hidden border-b border-outline-variant/30"
-      >
-        {/* Atmospheric subtle glow */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[450px] bg-gradient-to-b from-primary-fixed/20 via-surface-container-low/30 to-transparent blur-3xl pointer-events-none -z-10"></div>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col items-center">
-          {/* Eyebrow Badge */}
-          <div className="inline-flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant/40 shadow-xs mb-5 sm:mb-6 max-w-full">
-            <span className="w-2 h-2 rounded-full bg-primary animate-pulse shrink-0"></span>
-            <span className="text-[9.5px] sm:text-xs text-primary font-semibold tracking-tight sm:tracking-wider uppercase">
-              ZALO CLEAN DÀNH CHO WINDOWS • BẢN 1.0.0-beta.8
-            </span>
-          </div>
-
-          {/* Headline H1 (Ngắt 2 dòng cân xứng, không rớt chữ "hơn.") */}
-          <h1 className="text-2xl sm:text-4xl md:text-5xl font-bold text-on-surface tracking-tight leading-[1.25] md:leading-[1.18] max-w-4xl mx-auto mb-5 sm:mb-6">
-            <span className="block">Dọn Zalo PC gọn hơn.</span>
-            <span className="block text-primary">An toàn hơn.</span>
-          </h1>
-
-          {/* Subtitle */}
-          <p className="text-sm sm:text-base md:text-lg text-on-surface-variant max-w-2xl mx-auto leading-relaxed mb-6 sm:mb-8">
-            Quét dung lượng cache và xem trước dữ liệu media (ảnh, video, âm thanh) Zalo PC trực tiếp trên máy tính. Giải phóng từ vài GB đến hàng chục GB media, tùy dữ liệu trên máy.
-          </p>
-
-          {/* CTA Row (Duy nhất 1 nút tải, tối ưu gọn gàng cho cả Mobile và Desktop) */}
-          <div className="flex items-center justify-center mb-6 w-full sm:w-auto">
-            <a
-              className="w-full sm:w-auto inline-flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-3 px-6 sm:px-8 py-3 sm:py-3.5 rounded-xl bg-primary text-on-primary text-sm sm:text-base font-semibold hover:bg-tertiary-container active:scale-[0.98] transition-all duration-200 shadow-md shadow-primary/20 hover:shadow-lg text-center"
-              href={downloadHref}
-            >
-              <div className="inline-flex items-center gap-2">
-                <span className="material-symbols-outlined text-[20px] shrink-0">window</span>
-                <span>Tải Zalo Clean cho Windows</span>
-              </div>
-              <span className="text-xs opacity-85 font-normal sm:border-l sm:border-white/30 sm:pl-2.5">
-                x64 (~112 MB)
-              </span>
-            </a>
-          </div>
-
-          {/* Reassurance Commitments */}
-          <div className="flex flex-wrap items-center justify-center gap-y-2 gap-x-6 text-xs sm:text-sm text-on-surface-variant mb-10 md:mb-14">
-            <span className="flex items-center gap-1.5">
-              <span className="text-primary font-bold">✓</span> Tương thích Windows 10, 11 (64-bit)
-            </span>
-            <span className="flex items-center gap-1.5">
-              <span className="text-primary font-bold">✓</span> Quét và dọn dữ liệu trực tiếp trên máy
-            </span>
-            <span className="flex items-center gap-1.5">
-              <span className="text-primary font-bold">✓</span> Không cần đăng nhập Zalo
-            </span>
-          </div>
-
-          {/* Real App Screenshot in Hero */}
-          <div className="w-full max-w-4xl mx-auto">
-            <div className="rounded-2xl border border-outline-variant/60 overflow-hidden shadow-xl md:shadow-2xl bg-surface-container-lowest">
-              <Image
-                src="/images/zalo-clean-app.png"
-                alt="Ảnh chụp thực tế giao diện ứng dụng Zalo Clean trên Windows"
-                width={1768}
-                height={1248}
-                priority
-                className="w-full h-auto object-contain block"
-              />
-            </div>
-            <p className="text-center text-xs text-on-surface-variant/70 mt-3.5 select-none px-4 max-w-md mx-auto">
-              Ảnh chụp thực tế giao diện ứng dụng Zalo Clean trên Windows
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* 3. Key Benefits Section */}
-      <section className="py-16 md:py-20 bg-surface-container-lowest" id="features">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto space-y-3 mb-12 md:mb-16">
-            <span className="text-label-md text-primary font-bold uppercase tracking-wider block">
-              Lợi ích cốt lõi
-            </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-on-surface tracking-tight">
-              Dọn dẹp rõ ràng, không gây lo lắng
-            </h2>
-            <p className="text-sm sm:text-base text-on-surface-variant">
-              Được thiết kế riêng cho người dùng văn phòng và chuyên gia sử dụng Zalo thường xuyên trong công việc.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-            {/* Benefit Card 1 */}
-            <div className="bg-surface-bright p-6 sm:p-7 md:p-8 rounded-2xl border border-outline-variant/40 hover:border-primary/50 transition-all duration-200 hover:-translate-y-1 shadow-xs hover:shadow-md group flex flex-col justify-between">
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
-                  <span className="material-symbols-outlined text-[28px]">speed</span>
-                </div>
-                <h3 className="text-lg sm:text-xl font-bold text-on-surface mb-2.5">Quét nhanh &amp; An toàn</h3>
-                <p className="text-sm sm:text-base text-on-surface-variant leading-relaxed">
-                  Tự động tìm kiếm và thống kê dung lượng media (ảnh, video, âm thanh) và bộ nhớ cache Zalo PC trên máy tính Windows mà không làm ảnh hưởng đến ứng dụng.
+            {/* Split Headline & CTAs */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end mb-12 lg:mb-14">
+              <div className="lg:col-span-8">
+                <h1 className="font-heading text-4xl sm:text-5xl lg:text-[64px] font-bold text-ink-black leading-[1.06] mb-5">
+                  Dọn Zalo PC gọn hơn.
+                  <br />
+                  An toàn hơn<span className="text-blue-electric">.</span>
+                </h1>
+                <p className="text-base sm:text-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                  Quét dung lượng cache và xem trước dữ liệu media (ảnh, video, âm thanh) Zalo PC trực tiếp trên máy tính Windows. Giải phóng từ vài GB đến hàng chục GB media tùy dữ liệu trên máy.
                 </p>
               </div>
-            </div>
-            {/* Benefit Card 2 */}
-            <div className="bg-surface-bright p-6 sm:p-7 md:p-8 rounded-2xl border border-outline-variant/40 hover:border-primary/50 transition-all duration-200 hover:-translate-y-1 shadow-xs hover:shadow-md group flex flex-col justify-between">
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
-                  <span className="material-symbols-outlined text-[28px]">preview</span>
-                </div>
-                <h3 className="text-lg sm:text-xl font-bold text-on-surface mb-2.5">Xem trước theo media &amp; thời gian</h3>
-                <p className="text-sm sm:text-base text-on-surface-variant leading-relaxed">
-                  Phân loại rõ ràng theo nhóm Hình ảnh, Video &amp; Âm thanh; chọn mốc thời gian giữ lại (30 ngày, 90 ngày, 1 năm...) và xem trước dung lượng ước tính có thể dọn.
-                </p>
-              </div>
-            </div>
-            {/* Benefit Card 3 */}
-            <div className="bg-surface-bright p-6 sm:p-7 md:p-8 rounded-2xl border border-outline-variant/40 hover:border-primary/50 transition-all duration-200 hover:-translate-y-1 shadow-xs hover:shadow-md group flex flex-col justify-between">
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
-                  <span className="material-symbols-outlined text-[28px]">restore_from_trash</span>
-                </div>
-                <h3 className="text-lg sm:text-xl font-bold text-on-surface mb-2.5">Dọn nhanh hoặc Dọn an toàn</h3>
-                <p className="text-sm sm:text-base text-on-surface-variant leading-relaxed">
-                  Linh hoạt chọn xóa vĩnh viễn để giải phóng ổ cứng ngay lập tức, hoặc chuyển vào Thùng rác Windows để giữ cơ hội khôi phục tệp khi cần.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 4. Workflow Section */}
-      <section className="py-16 md:py-20 bg-surface-container-low border-y border-outline-variant/30" id="workflow">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto space-y-3 mb-12 md:mb-14">
-            <span className="text-label-md text-primary font-bold uppercase tracking-wider block">
-              Cách thức hoạt động
-            </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-on-surface tracking-tight">
-              Quy trình 3 bước minh bạch
-            </h2>
-            <p className="text-sm sm:text-base text-on-surface-variant">
-              Quét dung lượng, xem kết quả theo nhóm dữ liệu và chọn chế độ dọn phù hợp. Bạn xác nhận trước khi bắt đầu dọn.
-            </p>
-          </div>
-
-          {/* Steps Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-            {/* Step 1 */}
-            <div className="bg-surface-container-lowest p-6 sm:p-7 md:p-8 rounded-2xl border border-outline-variant/40 shadow-xs flex flex-col justify-between">
-              <div>
-                <div className="text-xs font-bold text-primary bg-primary/10 px-3 py-1 rounded-md inline-block w-fit mb-4">
-                  BƯỚC 01
-                </div>
-                <h3 className="text-lg sm:text-xl font-bold text-on-surface mb-2">Quét dung lượng đang chiếm</h3>
-                <p className="text-sm sm:text-base text-on-surface-variant leading-relaxed">
-                  Kiểm tra dung lượng dữ liệu media và bộ nhớ cache Zalo PC trên máy.
-                </p>
-              </div>
-            </div>
-            {/* Step 2 */}
-            <div className="bg-surface-container-lowest p-6 sm:p-7 md:p-8 rounded-2xl border border-outline-variant/40 shadow-xs flex flex-col justify-between">
-              <div>
-                <div className="text-xs font-bold text-primary bg-primary/10 px-3 py-1 rounded-md inline-block w-fit mb-4">
-                  BƯỚC 02
-                </div>
-                <h3 className="text-lg sm:text-xl font-bold text-on-surface mb-2">Xem trước theo nhóm dữ liệu</h3>
-                <p className="text-sm sm:text-base text-on-surface-variant leading-relaxed">
-                  Chọn ảnh hoặc video &amp; âm thanh cùng mốc thời gian giữ lại; xem dung lượng ước tính có thể dọn.
-                </p>
-              </div>
-            </div>
-            {/* Step 3 */}
-            <div className="bg-surface-container-lowest p-6 sm:p-7 md:p-8 rounded-2xl border border-outline-variant/40 shadow-xs flex flex-col justify-between">
-              <div>
-                <div className="text-xs font-bold text-primary bg-primary/10 px-3 py-1 rounded-md inline-block w-fit mb-4">
-                  BƯỚC 03
-                </div>
-                <h3 className="text-lg sm:text-xl font-bold text-on-surface mb-2">Chọn dọn nhanh hoặc an toàn</h3>
-                <p className="text-sm sm:text-base text-on-surface-variant leading-relaxed">
-                  Dọn nhanh để xóa vĩnh viễn hoặc Dọn an toàn để chuyển media đã chọn vào Thùng rác Windows.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Callout Banner */}
-          <div className="mt-10 bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-5 md:p-6 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xs">
-            <div className="flex items-center gap-3.5">
-              <div className="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
-                <span className="material-symbols-outlined text-[20px]">thumb_up</span>
-              </div>
-              <div>
-                <div className="text-sm sm:text-base text-on-surface font-semibold">Xem trước rồi mới quyết định</div>
-                <div className="text-xs sm:text-sm text-on-surface-variant">
-                  Xem dung lượng ước tính theo từng nhóm media trước khi bạn quyết định dọn.
-                </div>
-              </div>
-            </div>
-            <a
-              className="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:text-tertiary-container shrink-0"
-              href={downloadHref}
-            >
-              Trải nghiệm quét thử miễn phí <span className="material-symbols-outlined text-[16px]">arrow_forward</span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* 5. Comparison Section */}
-      <section className="py-16 md:py-20 bg-surface-container-lowest" id="comparison">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto space-y-3 mb-12 md:mb-14">
-            <span className="text-label-md text-primary font-bold uppercase tracking-wider block">
-              Cơ chế bảo vệ
-            </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-on-surface tracking-tight">
-              Chọn cách dọn phù hợp với bạn
-            </h2>
-            <p className="text-sm sm:text-base text-on-surface-variant">
-              Zalo Clean mang đến 2 phương thức dọn dẹp linh hoạt tùy theo mức độ quan trọng của tệp dữ liệu.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 max-w-4xl mx-auto">
-            {/* Option 1: Quick Clean (Featured - Khuyên dùng) */}
-            <div className="bg-surface-bright rounded-2xl p-6 sm:p-7 md:p-8 border-2 border-primary shadow-lg shadow-primary/5 flex flex-col justify-between relative overflow-hidden">
-              <div className="absolute -top-3 -right-3 w-28 h-28 bg-primary/10 rounded-full blur-xl pointer-events-none"></div>
-              <div>
-                <div className="flex items-center justify-between mb-4">
-                  <span className="text-xs font-bold text-primary uppercase tracking-wider">
-                    Phương thức 1
+              <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">
+                <Link
+                  href="/download"
+                  className="inline-flex items-center justify-between px-6 py-4 bg-ink-black hover:bg-midnight text-white font-heading text-xs uppercase tracking-widest font-semibold btn-offset-hover"
+                >
+                  <span>
+                    Tải Zalo Clean{" "}
+                    <span className="font-mono opacity-75">(x64 · {INSTALLER_SIZE})</span>
                   </span>
-                  <span className="px-3 py-1 rounded-full bg-primary text-on-primary text-[11px] font-bold tracking-wide uppercase">
-                    Khuyên dùng
+                  <span className="material-symbols-outlined text-[18px]">download</span>
+                </Link>
+                <a
+                  href="#pricing"
+                  className="inline-flex items-center justify-between px-6 py-4 bg-surface-container-lowest hairline-all hover:bg-surface-container-high text-ink-black font-heading text-xs uppercase tracking-widest font-semibold transition-colors"
+                >
+                  <span>Bảng giá trọn đời từ 29.000đ</span>
+                  <span className="material-symbols-outlined text-[18px] text-blue-electric">
+                    arrow_downward
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            {/* 3 Editorial Metric Pillars (VUVINA Signature) */}
+            <div className="grid grid-cols-1 md:grid-cols-3 bg-surface-container-lowest hairline-all divide-y md:divide-y-0 md:divide-x divide-outline-variant/40 mb-12 lg:mb-14">
+              <div className="p-6 lg:p-7 hover:bg-warm-paper transition-colors">
+                <div className="flex items-center justify-between mb-3">
+                  <span className="font-heading text-2xl font-bold text-blue-electric">01</span>
+                  <span className="font-mono text-[10.5px] uppercase tracking-widest text-outline font-semibold">
+                    XỬ LÝ CỤC BỘ
                   </span>
                 </div>
-                <h3 className="text-xl sm:text-2xl font-bold text-on-surface mb-3 flex items-center gap-2">
-                  <span className="material-symbols-outlined text-primary">bolt</span> Dọn nhanh
-                </h3>
-                <p className="text-sm sm:text-base text-on-surface-variant mb-6 leading-relaxed">
-                  Xóa vĩnh viễn ảnh, video và âm thanh đã chọn theo mốc thời gian để giải phóng dung lượng ổ đĩa.
+                <h2 className="font-heading text-lg font-bold text-ink-black mb-1.5">
+                  100% trực tiếp trên máy
+                </h2>
+                <p className="text-sm text-on-surface-variant leading-relaxed">
+                  Tương thích Windows 10, 11 (64-bit). Quét và dọn trực tiếp trên ổ cứng, không cần đăng nhập Zalo.
                 </p>
-                <ul className="space-y-3 border-t border-outline-variant/20 pt-4 text-xs sm:text-sm text-on-surface-variant">
-                  <li className="flex items-start gap-2.5">
-                    <span className="material-symbols-outlined text-primary text-[18px]">check_circle</span>
-                    <span>Chỉ dọn nhóm media bạn đã chọn.</span>
-                  </li>
-                  <li className="flex items-start gap-2.5">
-                    <span className="material-symbols-outlined text-primary text-[18px]">check_circle</span>
-                    <span>Không chuyển qua Thùng rác.</span>
-                  </li>
-                  <li className="flex items-start gap-2.5 text-outline">
-                    <span className="material-symbols-outlined text-outline text-[18px]">info</span>
-                    <span>Không thể khôi phục từ Thùng rác sau khi dọn.</span>
-                  </li>
-                </ul>
               </div>
-              <div className="mt-6 pt-4 border-t border-outline-variant/20">
-                <span className="text-xs sm:text-sm text-primary font-semibold">
-                  Dành cho: Khi bạn đã kiểm tra và chắc chắn không cần giữ lại.
+              <div className="p-6 lg:p-7 hover:bg-warm-paper transition-colors">
+                <div className="flex items-center justify-between mb-3">
+                  <span className="font-heading text-2xl font-bold text-blue-electric">02</span>
+                  <span className="font-mono text-[10.5px] uppercase tracking-widest text-outline font-semibold">
+                    XEM TRƯỚC MINH BẠCH
+                  </span>
+                </div>
+                <h2 className="font-heading text-lg font-bold text-ink-black mb-1.5">
+                  Chọn đúng media &amp; mốc thời gian
+                </h2>
+                <p className="text-sm text-on-surface-variant leading-relaxed">
+                  Phân loại Ảnh, Video &amp; Âm thanh theo mốc 30 ngày, 90 ngày, 1 năm và xem dung lượng ước tính trước khi dọn.
+                </p>
+              </div>
+              <div className="p-6 lg:p-7 hover:bg-warm-paper transition-colors">
+                <div className="flex items-center justify-between mb-3">
+                  <span className="font-heading text-2xl font-bold text-blue-electric">03</span>
+                  <span className="font-mono text-[10.5px] uppercase tracking-widest text-outline font-semibold">
+                    BẢN QUYỀN TRỌN ĐỜI
+                  </span>
+                </div>
+                <h2 className="font-heading text-lg font-bold text-ink-black mb-1.5">
+                  Quét miễn phí · Dùng offline
+                </h2>
+                <p className="text-sm text-on-surface-variant leading-relaxed">
+                  Tải và quét xem trước miễn phí. Mua license 1 lần qua VietQR, tự động kích hoạt ngay trong ứng dụng.
+                </p>
+              </div>
+            </div>
+
+            {/* Real App Screenshot in Architectural Frame */}
+            <div className="max-w-5xl mx-auto">
+              <div className="bg-surface-container-lowest hairline-all p-2 sm:p-3">
+                <div className="bg-midnight text-white px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 font-mono text-[11px]">
+                  <span className="flex items-center gap-2">
+                    <span className="w-2 h-2 bg-blue-electric inline-block" />
+                    ZALO CLEAN — WINDOWS DESKTOP ({APP_TAG})
+                  </span>
+                  <span className="text-white/60">LOCAL SCAN ENGINE · NO CLOUD UPLOAD</span>
+                </div>
+                <div className="border-t border-outline-variant/30 bg-surface-container-lowest">
+                  <Image
+                    src="/images/zalo-clean-app.png"
+                    alt="Ảnh chụp thực tế giao diện ứng dụng Zalo Clean trên Windows"
+                    width={1768}
+                    height={1248}
+                    priority
+                    className="w-full h-auto object-contain block"
+                  />
+                </div>
+              </div>
+              <p className="text-center font-mono text-xs text-outline mt-3">
+                Ảnh chụp thực tế giao diện ứng dụng Zalo Clean trên Windows
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* 3. Key Benefits (#features) */}
+        <section id="features" className="py-16 lg:py-20 bg-surface-container-lowest hairline-b">
+          <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 mb-10 hairline-b">
+              <div>
+                <span className="font-mono text-xs uppercase tracking-widest text-blue-electric font-semibold">
+                  LỢI ÍCH CỐT LÕI
                 </span>
+                <h2 className="font-heading text-3xl sm:text-4xl font-bold text-ink-black mt-1">
+                  Dọn dẹp rõ ràng, không gây lo lắng
+                </h2>
               </div>
+              <p className="text-sm text-on-surface-variant max-w-md">
+                Thiết kế riêng cho người dùng văn phòng và chuyên gia sử dụng Zalo PC thường xuyên trong công việc.
+              </p>
             </div>
 
-            {/* Option 2: Safe Clean (Có thể khôi phục) */}
-            <div className="bg-surface-bright rounded-2xl p-6 sm:p-7 md:p-8 border border-outline-variant/40 flex flex-col justify-between">
-              <div>
-                <div className="flex items-center justify-between mb-4">
-                  <span className="text-xs font-bold text-secondary uppercase tracking-wider">
-                    Phương thức 2
-                  </span>
-                  <span className="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant text-[11px] font-semibold tracking-wide">
-                    Có thể khôi phục
-                  </span>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div className="card-arch bg-surface hairline-all p-7 flex flex-col justify-between">
+                <div>
+                  <div className="w-11 h-11 bg-surface-container-lowest hairline-all text-blue-electric flex items-center justify-center mb-5">
+                    <span className="material-symbols-outlined text-[24px]">speed</span>
+                  </div>
+                  <h3 className="font-heading text-xl font-bold text-ink-black mb-2.5">
+                    Quét nhanh &amp; An toàn
+                  </h3>
+                  <p className="text-sm text-on-surface-variant leading-relaxed">
+                    Tự động tìm kiếm và thống kê dung lượng media (ảnh, video, âm thanh) cùng bộ nhớ cache Zalo PC trên Windows mà không ảnh hưởng đến ứng dụng.
+                  </p>
                 </div>
-                <h3 className="text-xl sm:text-2xl font-bold text-on-surface mb-3 flex items-center gap-2">
-                  <span className="material-symbols-outlined text-secondary">security</span> Dọn an toàn
-                </h3>
-                <p className="text-sm sm:text-base text-on-surface-variant mb-6 leading-relaxed">
-                  Chuyển media đã chọn vào Thùng rác Windows thay vì xóa vĩnh viễn.
-                </p>
-                <ul className="space-y-3 border-t border-outline-variant/20 pt-4 text-xs sm:text-sm text-on-surface-variant">
-                  <li className="flex items-start gap-2.5">
-                    <span className="material-symbols-outlined text-primary text-[18px]">check_circle</span>
-                    <span>Có thể khôi phục các tệp còn trong Thùng rác.</span>
-                  </li>
-                  <li className="flex items-start gap-2.5">
-                    <span className="material-symbols-outlined text-primary text-[18px]">check_circle</span>
-                    <span>Dung lượng ổ đĩa chỉ được giải phóng khi làm trống Thùng rác.</span>
-                  </li>
-                  <li className="flex items-start gap-2.5 text-outline">
-                    <span className="material-symbols-outlined text-outline text-[18px]">info</span>
-                    <span>Sau khi làm trống Thùng rác, không thể khôi phục từ đó.</span>
-                  </li>
-                </ul>
               </div>
-              <div className="mt-6 pt-4 border-t border-outline-variant/20">
-                <span className="text-xs sm:text-sm text-on-surface-variant font-medium">
-                  Dành cho: Khi bạn muốn giữ cơ hội khôi phục trước khi xóa hẳn.
+
+              <div className="card-arch bg-surface hairline-all p-7 flex flex-col justify-between">
+                <div>
+                  <div className="w-11 h-11 bg-surface-container-lowest hairline-all text-blue-electric flex items-center justify-center mb-5">
+                    <span className="material-symbols-outlined text-[24px]">preview</span>
+                  </div>
+                  <h3 className="font-heading text-xl font-bold text-ink-black mb-2.5">
+                    Xem trước theo media &amp; thời gian
+                  </h3>
+                  <p className="text-sm text-on-surface-variant leading-relaxed">
+                    Phân loại rõ ràng theo Hình ảnh, Video &amp; Âm thanh; chọn mốc thời gian giữ lại (30 ngày, 90 ngày, 1 năm...) và xem dung lượng ước tính có thể dọn.
+                  </p>
+                </div>
+              </div>
+
+              <div className="card-arch bg-surface hairline-all p-7 flex flex-col justify-between">
+                <div>
+                  <div className="w-11 h-11 bg-surface-container-lowest hairline-all text-blue-electric flex items-center justify-center mb-5">
+                    <span className="material-symbols-outlined text-[24px]">restore_from_trash</span>
+                  </div>
+                  <h3 className="font-heading text-xl font-bold text-ink-black mb-2.5">
+                    Dọn nhanh hoặc Dọn an toàn
+                  </h3>
+                  <p className="text-sm text-on-surface-variant leading-relaxed">
+                    Linh hoạt chọn xóa trực tiếp để giải phóng ổ cứng ngay lập tức, hoặc chuyển vào Thùng rác Windows để giữ cơ hội khôi phục khi cần.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* 4. Workflow (#workflow) */}
+        <section id="workflow" className="py-16 lg:py-20 bg-warm-paper hairline-b">
+          <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 mb-10 hairline-b">
+              <div>
+                <span className="font-mono text-xs uppercase tracking-widest text-blue-electric font-semibold">
+                  CÁCH THỨC HOẠT ĐỘNG
                 </span>
+                <h2 className="font-heading text-3xl sm:text-4xl font-bold text-ink-black mt-1">
+                  Quy trình 3 bước minh bạch
+                </h2>
               </div>
+              <p className="text-sm text-on-surface-variant max-w-md">
+                Quét dung lượng, xem kết quả theo nhóm dữ liệu và chọn chế độ dọn phù hợp. Bạn luôn xác nhận trước khi bắt đầu dọn.
+              </p>
             </div>
-          </div>
-        </div>
-      </section>
 
-      {/* 6. Pricing Section */}
-      <section className="py-16 md:py-20 bg-surface-container-low border-t border-outline-variant/30" id="pricing">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto space-y-3 mb-12 md:mb-14">
-            <span className="text-label-md text-primary font-bold uppercase tracking-wider block">
-              Chi phí một lần
-            </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-on-surface tracking-tight">
-              License trọn đời — Mua một lần, dùng vĩnh viễn
-            </h2>
-            <p className="text-sm sm:text-base text-on-surface-variant">
-              Không phí gia hạn định kỳ hàng tháng hay hàng năm. Kích hoạt đơn giản bằng mã trực tuyến hoặc mã chuyển khoản.
-            </p>
-          </div>
-
-          {/* Pricing Cards Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 items-stretch max-w-5xl mx-auto">
-            {/* Tier 1 */}
-            <div className="bg-surface-container-lowest rounded-2xl p-6 sm:p-7 md:p-8 border border-outline-variant/50 shadow-xs flex flex-col justify-between hover:border-primary/40 transition-colors">
-              <div>
-                <div className="text-sm font-medium text-on-surface-variant">Cá nhân cơ bản</div>
-                <h3 className="text-xl sm:text-2xl font-bold text-on-surface mt-1">1 Thiết bị</h3>
-                <div className="mt-4 mb-6">
-                  <span className="text-3xl sm:text-4xl font-extrabold text-on-surface">29.000</span>
-                  <span className="text-sm sm:text-base text-on-surface-variant">đ / trọn đời</span>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {[
+                {
+                  num: "01",
+                  title: "Quét dung lượng đang chiếm",
+                  body: "Kiểm tra dung lượng dữ liệu media và bộ nhớ cache Zalo PC trên máy tính Windows.",
+                  tag: "QUÉT MIỄN PHÍ",
+                },
+                {
+                  num: "02",
+                  title: "Xem trước theo nhóm dữ liệu",
+                  body: "Chọn ảnh hoặc video & âm thanh cùng mốc thời gian giữ lại; xem dung lượng ước tính có thể dọn.",
+                  tag: "KHÔNG CHẠM TIN NHẮN",
+                },
+                {
+                  num: "03",
+                  title: "Chọn dọn nhanh hoặc an toàn",
+                  body: "Dọn nhanh để xóa trực tiếp hoặc Dọn an toàn để chuyển media đã chọn vào Thùng rác Windows.",
+                  tag: "XÁC NHẬN TRƯỚC KHI DỌN",
+                },
+              ].map((step) => (
+                <div
+                  key={step.num}
+                  className="card-arch bg-surface-container-lowest hairline-all p-7 flex flex-col justify-between"
+                >
+                  <div>
+                    <div className="font-heading text-4xl font-bold text-outline-variant mb-4">
+                      {step.num}
+                    </div>
+                    <h3 className="font-heading text-xl font-bold text-ink-black mb-2">
+                      {step.title}
+                    </h3>
+                    <p className="text-sm text-on-surface-variant leading-relaxed">{step.body}</p>
+                  </div>
+                  <div className="mt-6 pt-4 hairline-t flex items-center justify-between font-mono text-[11px] text-outline">
+                    <span>{step.tag}</span>
+                    <span className="w-2 h-2 bg-blue-electric" />
+                  </div>
                 </div>
-                <ul className="space-y-3 text-xs sm:text-sm text-on-surface-variant border-t border-outline-variant/20 pt-5">
-                  <li className="flex items-center gap-2.5">
-                    <span className="material-symbols-outlined text-primary text-[18px]">check</span>
-                    <span>Bản quyền trọn đời cho 01 máy tính Windows</span>
-                  </li>
-                  <li className="flex items-center gap-2.5">
-                    <span className="material-symbols-outlined text-primary text-[18px]">check</span>
-                    <span>Cập nhật miễn phí các bản nâng cấp</span>
-                  </li>
-                  <li className="flex items-center gap-2.5">
-                    <span className="material-symbols-outlined text-primary text-[18px]">check</span>
-                    <span>Dùng offline sau khi kích hoạt license</span>
-                  </li>
-                </ul>
-              </div>
-              <a
-                className="mt-8 block text-center py-2.5 px-4 rounded-xl bg-surface-container text-on-surface hover:bg-surface-variant text-sm font-semibold transition-colors"
-                href="#thanh-toan"
-              >
-                Mua bản quyền 1 máy
-              </a>
+              ))}
             </div>
 
-            {/* Tier 2 (Featured / Most Popular) */}
-            <div className="bg-inverse-surface text-inverse-on-surface rounded-2xl p-6 sm:p-7 md:p-8 border-2 border-primary shadow-xl relative flex flex-col justify-between md:-translate-y-2">
-              <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-on-primary text-[11px] font-bold px-3 py-0.5 rounded-full uppercase tracking-wider shadow-sm">
-                Gói 3 máy
-              </div>
-              <div>
-                <div className="text-sm font-medium text-inverse-primary">Gia đình &amp; Công việc</div>
-                <h3 className="text-xl sm:text-2xl font-bold text-inverse-on-surface mt-1">3 Thiết bị</h3>
-                <div className="mt-4 mb-6">
-                  <span className="text-3xl sm:text-4xl font-extrabold text-inverse-on-surface">87.000</span>
-                  <span className="text-sm sm:text-base text-inverse-on-surface/70">đ / trọn đời</span>
+            {/* Callout Bar */}
+            <div className="mt-8 bg-surface-container-lowest hairline-all p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="flex items-start sm:items-center gap-3.5">
+                <div className="w-10 h-10 bg-midnight text-white flex items-center justify-center shrink-0">
+                  <span className="material-symbols-outlined text-[20px] text-blue-electric">
+                    thumb_up
+                  </span>
                 </div>
-                <ul className="space-y-3 text-xs sm:text-sm text-inverse-on-surface/80 border-t border-inverse-on-surface/10 pt-5">
-                  <li className="flex items-center gap-2.5">
-                    <span className="material-symbols-outlined text-inverse-primary text-[18px]">check</span>
-                    <span className="text-inverse-on-surface font-medium">Bản quyền trọn đời cho 3 máy tính (PC &amp; Laptop)</span>
-                  </li>
-                  <li className="flex items-center gap-2.5">
-                    <span className="material-symbols-outlined text-inverse-primary text-[18px]">check</span>
-                    <span>Phù hợp khi sử dụng trên 3 máy tính</span>
-                  </li>
-                  <li className="flex items-center gap-2.5">
-                    <span className="material-symbols-outlined text-inverse-primary text-[18px]">check</span>
-                    <span>Dùng offline sau khi kích hoạt license</span>
-                  </li>
-                </ul>
-              </div>
-              <a
-                className="mt-8 block text-center py-3 px-4 rounded-xl bg-primary hover:bg-tertiary-container text-on-primary text-sm font-bold shadow-md shadow-primary/30 transition-colors"
-                href="#thanh-toan"
-              >
-                Mua bản quyền 3 máy
-              </a>
-            </div>
-
-            {/* Tier 3 */}
-            <div className="bg-surface-container-lowest rounded-2xl p-6 sm:p-7 md:p-8 border border-outline-variant/50 shadow-xs flex flex-col justify-between hover:border-primary/40 transition-colors">
-              <div>
-                <div className="text-sm font-medium text-on-surface-variant">Nhóm / Văn phòng nhỏ</div>
-                <h3 className="text-xl sm:text-2xl font-bold text-on-surface mt-1">5 Thiết bị</h3>
-                <div className="mt-4 mb-6">
-                  <span className="text-3xl sm:text-4xl font-extrabold text-on-surface">145.000</span>
-                  <span className="text-sm sm:text-base text-on-surface-variant">đ / trọn đời</span>
+                <div>
+                  <div className="font-heading text-base font-bold text-ink-black">
+                    Xem trước rồi mới quyết định
+                  </div>
+                  <div className="text-xs sm:text-sm text-on-surface-variant">
+                    Xem dung lượng ước tính theo từng nhóm media trước khi bạn quyết định dọn.
+                  </div>
                 </div>
-                <ul className="space-y-3 text-xs sm:text-sm text-on-surface-variant border-t border-outline-variant/20 pt-5">
-                  <li className="flex items-center gap-2.5">
-                    <span className="material-symbols-outlined text-primary text-[18px]">check</span>
-                    <span>Bản quyền trọn đời cho 05 máy tính</span>
-                  </li>
-                  <li className="flex items-center gap-2.5">
-                    <span className="material-symbols-outlined text-primary text-[18px]">check</span>
-                    <span>Phù hợp văn phòng kế toán, studio, team dự án</span>
-                  </li>
-                  <li className="flex items-center gap-2.5">
-                    <span className="material-symbols-outlined text-primary text-[18px]">check</span>
-                    <span>Dùng offline sau khi kích hoạt license</span>
-                  </li>
-                </ul>
               </div>
-              <a
-                className="mt-8 block text-center py-2.5 px-4 rounded-xl bg-surface-container text-on-surface hover:bg-surface-variant text-sm font-semibold transition-colors"
-                href="#thanh-toan"
+              <Link
+                href="/download"
+                className="inline-flex items-center gap-2 font-heading text-xs uppercase tracking-widest font-semibold text-blue-electric hover:text-secondary-container shrink-0"
               >
-                Mua bản quyền 5 máy
-              </a>
+                <span>Trải nghiệm quét thử miễn phí</span>
+                <span className="material-symbols-outlined text-[16px]">arrow_forward</span>
+              </Link>
             </div>
           </div>
+        </section>
 
-          {/* Guarantee note */}
-          <div className="text-center mt-10 max-w-xl mx-auto text-xs sm:text-sm text-on-surface-variant flex items-center justify-center gap-2">
-            <span className="material-symbols-outlined text-primary text-[20px]">qr_code_2</span>
-            <span>
-              Thanh toán VietQR tiện lợi và kích hoạt tự động trực tiếp trong ứng dụng. License trọn đời theo gói thiết bị đã chọn và tiếp tục sử dụng offline sau khi kích hoạt.
-            </span>
-          </div>
-
-          {/* In-app activation guidance box */}
-          <div
-            id="thanh-toan"
-            className="mt-10 max-w-2xl mx-auto bg-surface-container-lowest p-6 sm:p-7 rounded-2xl border border-outline-variant/50 shadow-xs"
-          >
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
-                <span className="material-symbols-outlined text-[22px]">payments</span>
-              </div>
-              <div>
-                <h4 className="text-base sm:text-lg font-bold text-on-surface">Luồng kích hoạt bản quyền trong ứng dụng</h4>
-                <p className="text-xs sm:text-sm text-on-surface-variant">Không cần thẻ tín dụng, tự động xác nhận qua VietQR</p>
-              </div>
+        {/* 5. Comparison (#comparison) — Clean Architectural Cards, No Muddy Glow */}
+        <section id="comparison" className="py-16 lg:py-20 bg-surface hairline-b">
+          <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12">
+            <div className="max-w-2xl mb-10">
+              <span className="font-mono text-xs uppercase tracking-widest text-blue-electric font-semibold">
+                CƠ CHẾ BẢO VỆ
+              </span>
+              <h2 className="font-heading text-3xl sm:text-4xl font-bold text-ink-black mt-1 mb-2">
+                Chọn cách dọn phù hợp với bạn
+              </h2>
+              <p className="text-sm text-on-surface-variant">
+                Zalo Clean mang đến 2 phương thức dọn dẹp linh hoạt tùy theo mức độ quan trọng của tệp dữ liệu.
+              </p>
             </div>
-            <ol className="space-y-2.5 text-xs sm:text-sm text-on-surface-variant list-decimal list-inside pl-1 leading-relaxed">
-              <li>Tải và cài đặt Zalo Clean từ nút tải trên website.</li>
-              <li>Mở ứng dụng, nhấn vào nút <strong className="text-on-surface">&quot;Kích hoạt bản quyền&quot;</strong> ở góc trên hoặc sau khi quét dữ liệu.</li>
-              <li>Chọn gói thiết bị mong muốn (1, 3 hoặc 5 máy) và quét mã VietQR bằng bất kỳ ứng dụng ngân hàng nào.</li>
-              <li>License được cấp tự động ngay trên máy và lưu mã hóa cục bộ để tiếp tục dùng offline.</li>
-            </ol>
-            <div className="mt-5 pt-4 border-t border-outline-variant/20 flex flex-col sm:flex-row items-center justify-between gap-3">
-              <span className="text-xs text-outline">Chưa có ứng dụng trên máy?</span>
-              <a
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary text-on-primary text-xs sm:text-sm font-semibold hover:bg-tertiary-container transition-colors"
-                href={downloadHref}
-              >
-                <span className="material-symbols-outlined text-[16px]">download</span>
-                Tải bộ cài Zalo Clean (x64)
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      {/* 7. Privacy & Security Section */}
-      <section className="py-16 md:py-20 bg-inverse-surface text-inverse-on-surface relative overflow-hidden" id="security">
-        {/* Atmospheric teal ambient light */}
-        <div className="absolute -bottom-20 right-0 w-96 h-96 bg-primary/20 rounded-full blur-3xl pointer-events-none"></div>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="text-center max-w-2xl mx-auto space-y-3 mb-12 md:mb-14">
-            <span className="text-label-md text-inverse-primary font-bold uppercase tracking-wider block">
-              Bảo mật tối đa
-            </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-inverse-on-surface tracking-tight">
-              Quyền riêng tư là mặc định — Quét và dọn dữ liệu trực tiếp trên máy
-            </h2>
-            <p className="text-sm sm:text-base text-inverse-on-surface/80">
-              Zalo Clean quét và dọn dữ liệu Zalo PC trực tiếp trên máy tính. Dữ liệu quét không được tải lên máy chủ.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-            {/* Security Pillar 1 */}
-            <div className="bg-surface-bright/5 p-6 sm:p-7 md:p-8 rounded-2xl border border-white/10 backdrop-blur-sm flex flex-col justify-between">
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center mb-5">
-                  <span className="material-symbols-outlined text-[26px]">laptop_windows</span>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {/* Option 1: Quick Clean */}
+              <div className="bg-surface-container-lowest border-2 border-ink-black p-7 flex flex-col justify-between">
+                <div>
+                  <div className="flex items-center justify-between gap-2 mb-4">
+                    <span className="font-mono text-xs uppercase tracking-widest text-blue-electric font-semibold">
+                      PHƯƠNG THỨC 01
+                    </span>
+                    <span className="px-2.5 py-1 bg-ink-black text-white font-mono text-[10px] uppercase tracking-wider font-semibold">
+                      Giải phóng ngay
+                    </span>
+                  </div>
+                  <h3 className="font-heading text-2xl font-bold text-ink-black mb-3 flex items-center gap-2">
+                    <span className="material-symbols-outlined text-blue-electric">bolt</span>
+                    Dọn nhanh
+                  </h3>
+                  <p className="text-sm text-on-surface-variant mb-5 leading-relaxed">
+                    Xóa vĩnh viễn ảnh, video và âm thanh đã chọn theo mốc thời gian để giải phóng dung lượng ổ đĩa ngay lập tức.
+                  </p>
+                  <ul className="space-y-2.5 border-t border-outline-variant/40 pt-4 text-sm text-on-surface-variant">
+                    <li className="flex items-start gap-2.5">
+                      <span className="material-symbols-outlined text-blue-electric text-[18px]">
+                        check_circle
+                      </span>
+                      <span>Chỉ dọn đúng nhóm media bạn đã chọn.</span>
+                    </li>
+                    <li className="flex items-start gap-2.5">
+                      <span className="material-symbols-outlined text-blue-electric text-[18px]">
+                        check_circle
+                      </span>
+                      <span>Không chuyển qua Thùng rác, giải phóng ổ C ngay.</span>
+                    </li>
+                    <li className="flex items-start gap-2.5 text-outline">
+                      <span className="material-symbols-outlined text-outline text-[18px]">info</span>
+                      <span>Không thể khôi phục từ Thùng rác sau khi dọn.</span>
+                    </li>
+                  </ul>
                 </div>
-                <h3 className="text-lg sm:text-xl font-bold text-inverse-on-surface mb-2">Dữ liệu xử lý trên máy</h3>
-                <p className="text-xs sm:text-sm text-inverse-on-surface/75 leading-relaxed">
-                  Dữ liệu Zalo PC được quét và dọn trực tiếp trên máy tính của bạn. Dữ liệu quét không được tải lên máy chủ.
+                <div className="mt-6 pt-4 hairline-t font-mono text-xs text-ink-black font-semibold">
+                  Dành cho: Khi bạn đã kiểm tra kỹ và chắc chắn không cần giữ lại.
+                </div>
+              </div>
+
+              {/* Option 2: Safe Clean */}
+              <div className="bg-surface-container-lowest hairline-all p-7 flex flex-col justify-between">
+                <div>
+                  <div className="flex items-center justify-between gap-2 mb-4">
+                    <span className="font-mono text-xs uppercase tracking-widest text-outline font-semibold">
+                      PHƯƠNG THỨC 02
+                    </span>
+                    <span className="px-2.5 py-1 bg-blue-electric/10 border border-blue-electric/30 text-secondary-container font-mono text-[10px] uppercase tracking-wider font-semibold">
+                      Có thể khôi phục
+                    </span>
+                  </div>
+                  <h3 className="font-heading text-2xl font-bold text-ink-black mb-3 flex items-center gap-2">
+                    <span className="material-symbols-outlined text-ink-black">security</span>
+                    Dọn an toàn
+                  </h3>
+                  <p className="text-sm text-on-surface-variant mb-5 leading-relaxed">
+                    Chuyển media đã chọn vào Thùng rác Windows thay vì xóa vĩnh viễn để bạn giữ cơ hội khôi phục.
+                  </p>
+                  <ul className="space-y-2.5 border-t border-outline-variant/40 pt-4 text-sm text-on-surface-variant">
+                    <li className="flex items-start gap-2.5">
+                      <span className="material-symbols-outlined text-blue-electric text-[18px]">
+                        check_circle
+                      </span>
+                      <span>Có thể khôi phục các tệp còn trong Thùng rác Windows.</span>
+                    </li>
+                    <li className="flex items-start gap-2.5">
+                      <span className="material-symbols-outlined text-blue-electric text-[18px]">
+                        check_circle
+                      </span>
+                      <span>Dung lượng ổ đĩa được giải phóng khi bạn làm trống Thùng rác.</span>
+                    </li>
+                    <li className="flex items-start gap-2.5 text-outline">
+                      <span className="material-symbols-outlined text-outline text-[18px]">info</span>
+                      <span>Sau khi làm trống Thùng rác, không thể khôi phục từ đó.</span>
+                    </li>
+                  </ul>
+                </div>
+                <div className="mt-6 pt-4 hairline-t font-mono text-xs text-on-surface-variant">
+                  Dành cho: Khi bạn muốn giữ thêm lớp dự phòng trước khi xóa hẳn.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* 6. Pricing (#pricing) + Interactive Tier-Linked VietQR Box */}
+        <section id="pricing" className="py-16 lg:py-20 bg-warm-paper hairline-b">
+          <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12">
+            <div className="max-w-2xl mb-12">
+              <span className="font-mono text-xs uppercase tracking-widest text-blue-electric font-semibold">
+                CHI PHÍ MỘT LẦN
+              </span>
+              <h2 className="font-heading text-3xl sm:text-4xl font-bold text-ink-black mt-1 mb-3">
+                License trọn đời — Mua một lần, dùng vĩnh viễn
+              </h2>
+              <p className="text-sm text-on-surface-variant">
+                Không phí gia hạn định kỳ hàng tháng hay hàng năm. Kích hoạt tự động qua VietQR ngay trong ứng dụng.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+              {pricingTiers.map((tier) => {
+                const isSelected = selectedTier.id === tier.id;
+                if (tier.featured) {
+                  return (
+                    <div
+                      key={tier.id}
+                      className="bg-midnight text-white border-2 border-blue-electric p-7 flex flex-col justify-between relative shadow-2xl lg:-translate-y-2"
+                    >
+                      {tier.badge && (
+                        <div className="absolute -top-3.5 left-6 bg-blue-electric text-white font-mono text-[10px] uppercase tracking-widest font-bold px-3 py-1">
+                          {tier.badge}
+                        </div>
+                      )}
+                      <div>
+                        <span className="font-mono text-[11px] uppercase tracking-widest text-blue-electric">
+                          {tier.kicker}
+                        </span>
+                        <h3 className="font-heading text-2xl font-bold text-white mt-1">
+                          {tier.title}
+                        </h3>
+                        <div className="mt-4 mb-6 flex items-baseline gap-1.5 whitespace-nowrap">
+                          <span className="font-heading text-3xl sm:text-4xl font-bold text-white">
+                            {tier.price}
+                          </span>
+                          <span className="font-mono text-xs text-white/65">/ trọn đời</span>
+                        </div>
+                        <ul className="space-y-3 text-sm text-white/85 border-t border-white/15 pt-5">
+                          {tier.features.map((feat) => (
+                            <li key={feat} className="flex items-start gap-2.5">
+                              <span className="material-symbols-outlined text-blue-electric text-[18px]">
+                                check
+                              </span>
+                              <span>{feat}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => handleSelectTier(tier)}
+                        className="mt-8 w-full py-3.5 bg-blue-electric hover:bg-secondary-container text-white font-heading text-xs uppercase tracking-widest font-semibold btn-offset-hover"
+                      >
+                        {tier.cta} →
+                      </button>
+                    </div>
+                  );
+                }
+
+                return (
+                  <div
+                    key={tier.id}
+                    className={`bg-surface-container-lowest p-7 flex flex-col justify-between transition-colors ${
+                      isSelected ? "border-2 border-blue-electric" : "hairline-all hover:border-blue-electric/60"
+                    }`}
+                  >
+                    <div>
+                      <span className="font-mono text-[11px] uppercase tracking-widest text-outline">
+                        {tier.kicker}
+                      </span>
+                      <h3 className="font-heading text-2xl font-bold text-ink-black mt-1">
+                        {tier.title}
+                      </h3>
+                      <div className="mt-4 mb-6 flex items-baseline gap-1.5 whitespace-nowrap">
+                        <span className="font-heading text-3xl sm:text-4xl font-bold text-ink-black">
+                          {tier.price}
+                        </span>
+                        <span className="font-mono text-xs text-outline">/ trọn đời</span>
+                      </div>
+                      <ul className="space-y-3 text-sm text-on-surface-variant border-t border-outline-variant/40 pt-5">
+                        {tier.features.map((feat) => (
+                          <li key={feat} className="flex items-start gap-2.5">
+                            <span className="material-symbols-outlined text-blue-electric text-[18px]">
+                              check
+                            </span>
+                            <span>{feat}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => handleSelectTier(tier)}
+                      className="mt-8 w-full py-3.5 bg-warm-paper hover:bg-ink-black hover:text-white hairline-all text-ink-black font-heading text-xs uppercase tracking-widest font-semibold transition-colors"
+                    >
+                      {tier.cta} →
+                    </button>
+                  </div>
+                );
+              })}
+            </div>
+
+            {/* Interactive In-App VietQR Activation Guide */}
+            <div
+              id="thanh-toan"
+              className="mt-10 bg-surface-container-lowest hairline-all p-6 sm:p-8"
+            >
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 mb-6 hairline-b">
+                <div>
+                  <span className="font-mono text-[11px] uppercase tracking-widest text-blue-electric font-semibold">
+                    KÍCH HOẠT TRONG ỨNG DỤNG · VIETQR
+                  </span>
+                  <h3 className="font-heading text-xl font-bold text-ink-black mt-1">
+                    Luồng mua &amp; kích hoạt bản quyền
+                  </h3>
+                </div>
+                <div
+                  className="px-3.5 py-2 bg-midnight text-white font-mono text-xs shrink-0"
+                  aria-live="polite"
+                >
+                  Đang chọn:{" "}
+                  <strong className="text-blue-electric">
+                    {selectedTier.title} — {selectedTier.price}
+                  </strong>
+                </div>
+              </div>
+
+              <ol className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 text-sm text-on-surface-variant">
+                <li className="bg-warm-paper hairline-all p-4">
+                  <strong className="block font-mono text-xs text-blue-electric mb-1.5">
+                    01 // TẢI ỨNG DỤNG
+                  </strong>
+                  Tải và cài đặt Zalo Clean cho Windows x64 từ trang tải chính thức.
+                </li>
+                <li className="bg-warm-paper hairline-all p-4">
+                  <strong className="block font-mono text-xs text-blue-electric mb-1.5">
+                    02 // MỞ KÍCH HOẠT
+                  </strong>
+                  Mở ứng dụng, nhấn <strong className="text-ink-black">&quot;Kích hoạt bản quyền&quot;</strong> ở góc trên hoặc sau khi quét dữ liệu.
+                </li>
+                <li className="bg-warm-paper hairline-all p-4">
+                  <strong className="block font-mono text-xs text-blue-electric mb-1.5">
+                    03 // QUÉT VIETQR
+                  </strong>
+                  Chọn gói{" "}
+                  <strong className="text-ink-black">
+                    {selectedTier.title} ({selectedTier.price})
+                  </strong>{" "}
+                  và quét mã bằng ứng dụng ngân hàng.
+                </li>
+                <li className="bg-warm-paper hairline-all p-4">
+                  <strong className="block font-mono text-xs text-blue-electric mb-1.5">
+                    04 // DÙNG OFFLINE
+                  </strong>
+                  License được cấp tự động ngay trên máy và lưu mã hóa cục bộ để dùng offline.
+                </li>
+              </ol>
+
+              <div className="mt-6 pt-5 hairline-t flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <span className="text-xs text-outline">
+                  Chưa có ứng dụng trên máy? Quét &amp; xem trước miễn phí trước khi mua.
+                </span>
+                <Link
+                  href="/download"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-ink-black hover:bg-midnight text-white font-heading text-xs uppercase tracking-widest font-semibold btn-offset-hover"
+                >
+                  <span className="material-symbols-outlined text-[16px]">download</span>
+                  <span>Tải bộ cài Zalo Clean ({APP_TAG})</span>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* 7. Privacy & Security (#security — Midnight Navy) */}
+        <section id="security" className="py-16 lg:py-20 bg-midnight text-white">
+          <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12">
+            <div className="max-w-2xl mb-10">
+              <span className="font-mono text-xs uppercase tracking-widest text-blue-electric font-semibold">
+                BẢO MẬT TỐI ĐA
+              </span>
+              <h2 className="font-heading text-3xl sm:text-4xl font-bold text-white mt-1 mb-3">
+                Quyền riêng tư là mặc định — Xử lý trực tiếp trên máy
+              </h2>
+              <p className="text-sm text-white/75">
+                Zalo Clean quét và dọn dữ liệu Zalo PC trực tiếp trên máy tính của bạn. Dữ liệu quét không bao giờ được tải lên máy chủ.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div className="p-7 hairline-all-dark bg-white/5">
+                <div className="font-mono text-xs text-blue-electric mb-2.5">01 // LOCAL ONLY</div>
+                <h3 className="font-heading text-xl font-bold mb-2">Dữ liệu xử lý trên máy</h3>
+                <p className="text-sm text-white/75 leading-relaxed">
+                  Dữ liệu Zalo PC được quét và dọn trực tiếp trên máy tính của bạn, không upload lên máy chủ trung gian.
                 </p>
               </div>
-            </div>
-            {/* Security Pillar 2 */}
-            <div className="bg-surface-bright/5 p-6 sm:p-7 md:p-8 rounded-2xl border border-white/10 backdrop-blur-sm flex flex-col justify-between">
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center mb-5">
-                  <span className="material-symbols-outlined text-[26px]">cloud_off</span>
-                </div>
-                <h3 className="text-lg sm:text-xl font-bold text-inverse-on-surface mb-2">Không upload dữ liệu</h3>
-                <p className="text-xs sm:text-sm text-inverse-on-surface/75 leading-relaxed">
+              <div className="p-7 hairline-all-dark bg-white/5">
+                <div className="font-mono text-xs text-blue-electric mb-2.5">02 // NO LOGIN</div>
+                <h3 className="font-heading text-xl font-bold mb-2">Không đọc tin nhắn &amp; danh bạ</h3>
+                <p className="text-sm text-white/75 leading-relaxed">
                   Bảo vệ tối đa quyền riêng tư. Không đọc tin nhắn văn bản, danh bạ hay lịch sử trò chuyện. Không yêu cầu đăng nhập Zalo.
                 </p>
               </div>
-            </div>
-            {/* Security Pillar 3 */}
-            <div className="bg-surface-bright/5 p-6 sm:p-7 md:p-8 rounded-2xl border border-white/10 backdrop-blur-sm flex flex-col justify-between">
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center mb-5">
-                  <span className="material-symbols-outlined text-[26px]">wifi_off</span>
-                </div>
-                <h3 className="text-lg sm:text-xl font-bold text-inverse-on-surface mb-2">Sử dụng Offline</h3>
-                <p className="text-xs sm:text-sm text-inverse-on-surface/75 leading-relaxed">
-                  Sau khi kích hoạt bản quyền, ứng dụng có thể tiếp tục quét và dọn offline trên máy mà không cần duy trì kết nối mạng liên tục.
+              <div className="p-7 hairline-all-dark bg-white/5">
+                <div className="font-mono text-xs text-blue-electric mb-2.5">03 // OFFLINE READY</div>
+                <h3 className="font-heading text-xl font-bold mb-2">Sử dụng hoàn toàn Offline</h3>
+                <p className="text-sm text-white/75 leading-relaxed">
+                  Sau khi kích hoạt bản quyền, ứng dụng có thể tiếp tục quét và dọn offline mà không cần duy trì kết nối Internet.
                 </p>
               </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* 8. FAQ Section */}
-      <section className="py-16 md:py-20 bg-surface-container-lowest" id="faq">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto space-y-3 mb-12 md:mb-14">
-            <span className="text-label-md text-primary font-bold uppercase tracking-wider block">
-              Giải đáp thắc mắc
-            </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-on-surface tracking-tight">
-              Câu hỏi thường gặp
-            </h2>
-            <p className="text-sm sm:text-base text-on-surface-variant">
-              Những điều người dùng hay băn khoăn nhất trước khi tải và sử dụng Zalo Clean.
-            </p>
+        {/* 8. FAQ (#faq) */}
+        <section id="faq" className="py-16 lg:py-20 bg-surface hairline-b">
+          <div className="max-w-[960px] mx-auto px-5 sm:px-8">
+            <div className="mb-10">
+              <span className="font-mono text-xs uppercase tracking-widest text-blue-electric font-semibold">
+                GIẢI ĐÁP THẮC MẮC
+              </span>
+              <h2 className="font-heading text-3xl sm:text-4xl font-bold text-ink-black mt-1 mb-2">
+                Câu hỏi thường gặp
+              </h2>
+              <p className="text-sm text-on-surface-variant">
+                Những điều bạn hay quan tâm nhất trước khi tải và sử dụng Zalo Clean.
+              </p>
+            </div>
+
+            <div className="space-y-3">
+              {faqs.map((item) => (
+                <details
+                  key={item.id}
+                  id={item.id}
+                  className="group bg-surface-container-lowest hairline-all p-5 sm:p-6 open:bg-warm-paper transition-colors"
+                >
+                  <summary className="flex items-center justify-between cursor-pointer list-none font-heading text-base sm:text-lg font-bold text-ink-black gap-4">
+                    <span>{item.question}</span>
+                    <span className="material-symbols-outlined text-blue-electric group-open:rotate-180 transition-transform shrink-0">
+                      expand_more
+                    </span>
+                  </summary>
+                  <div className="mt-3 text-sm text-on-surface-variant leading-relaxed">
+                    {item.answer}
+                  </div>
+                </details>
+              ))}
+            </div>
           </div>
+        </section>
 
-          {/* Accordion Grid */}
-          <div className="max-w-3xl mx-auto space-y-3.5">
-            {faqs.map((item) => (
-              <details
-                key={item.id}
-                id={item.id}
-                className="group bg-surface-bright rounded-2xl border border-outline-variant/40 p-5 sm:p-6 open:bg-surface-container-low transition-colors"
+        {/* 9. Final CTA Banner (#download) */}
+        <section id="download" className="py-16 lg:py-20 bg-warm-paper bg-v-watermark">
+          <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+            <div className="max-w-2xl">
+              <span className="font-mono text-xs uppercase tracking-widest text-blue-electric font-semibold">
+                SẴN SÀNG TRẢI NGHIỆM
+              </span>
+              <h2 className="font-heading text-3xl sm:text-4xl font-bold text-ink-black mt-1 mb-3">
+                Sẵn sàng cho một chiếc máy tính gọn gàng hơn<span className="text-blue-electric">.</span>
+              </h2>
+              <p className="text-sm sm:text-base text-on-surface-variant leading-relaxed">
+                Dung lượng {INSTALLER_SIZE} · Dành cho Windows 10 &amp; 11{" "}
+                <span className="whitespace-nowrap">(64-bit)</span> · Quét và xem trước miễn phí.
+              </p>
+            </div>
+            <div className="flex flex-col sm:flex-row gap-3 shrink-0">
+              <Link
+                href="/download"
+                className="inline-flex items-center justify-center gap-2.5 px-6 py-4 bg-ink-black hover:bg-midnight text-white font-heading text-xs uppercase tracking-widest font-semibold btn-offset-hover whitespace-nowrap"
               >
-                <summary className="flex items-center justify-between cursor-pointer list-none text-base sm:text-lg text-on-surface font-semibold gap-4">
-                  <span>{item.question}</span>
-                  <span className="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform shrink-0">
-                    expand_more
-                  </span>
-                </summary>
-                <div className="mt-3 text-xs sm:text-sm text-on-surface-variant leading-relaxed">
-                  {item.answer}
-                </div>
-              </details>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 9. Final CTA Banner */}
-      <section
-        className="py-16 md:py-20 bg-gradient-to-br from-inverse-surface via-primary-container to-primary text-on-primary text-center relative overflow-hidden"
-        id="download"
-      >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="max-w-3xl mx-auto space-y-5 sm:space-y-6">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-on-primary tracking-tight">
-              Sẵn sàng cho một chiếc máy tính gọn gàng hơn?
-            </h2>
-            <p className="text-base sm:text-lg text-on-primary-container max-w-xl mx-auto leading-relaxed">
-              Tải Zalo Clean ngay hôm nay, xem trước dung lượng ước tính và dọn dẹp dữ liệu media Zalo PC an toàn trên Windows.
-            </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-2">
+                <span className="material-symbols-outlined text-[18px]">download</span>
+                <span>Tải Zalo Clean ({APP_TAG})</span>
+              </Link>
               <a
-                className="w-full sm:w-auto inline-flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-3 px-6 sm:px-8 py-3 sm:py-3.5 rounded-xl bg-surface-container-lowest text-primary text-sm sm:text-base font-bold hover:bg-surface-bright active:scale-[0.98] transition-all duration-200 shadow-lg text-center"
-                href={downloadHref}
-              >
-                <div className="inline-flex items-center gap-2">
-                  <span className="material-symbols-outlined text-[20px] shrink-0">download</span>
-                  <span>Tải Zalo Clean cho Windows</span>
-                </div>
-                <span className="text-xs bg-primary/10 text-primary px-2 py-0.5 rounded font-normal sm:ml-1">
-                  v1.0.0-Beta
-                </span>
-              </a>
-              <a
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-on-primary text-sm sm:text-base transition-colors border border-white/20"
                 href="#faq"
+                className="inline-flex items-center justify-center gap-2 px-6 py-4 bg-surface-container-lowest hairline-all hover:bg-surface-container-high text-ink-black font-heading text-xs uppercase tracking-widest font-semibold whitespace-nowrap transition-colors"
               >
-                <span>Tìm hiểu thêm câu hỏi</span>
-                <span className="material-symbols-outlined text-[18px]">help_outline</span>
+                <span>Xem giải đáp</span>
               </a>
             </div>
-            <div className="text-xs sm:text-sm text-on-primary-container/85 pt-2">
-              Dung lượng ~112 MB • Dành cho Windows 10 &amp; 11 (64-bit) • Quét sạch an toàn
-            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      </main>
 
-      {/* 10. Footer (Bố cục 2 cột nằm xa nhau ở hai mép vùng nội dung) */}
+      {/* 10. Midnight Navy VUVINA Footer */}
       <Footer />
     </div>
   );
