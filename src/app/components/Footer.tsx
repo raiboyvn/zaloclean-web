@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { APP_TAG, SUPPORT_EMAIL } from "@/lib/release";
+import { NON_AFFILIATION_NOTICE } from "@/lib/seo";
 
 export default function Footer() {
   return (
@@ -122,6 +123,10 @@ export default function Footer() {
             />
           </div>
         </div>
+
+        <p className="py-5 border-b border-white/12 text-xs text-white/65 leading-relaxed">
+          {NON_AFFILIATION_NOTICE}
+        </p>
 
         {/* Footer Bottom */}
         <div className="pt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2 font-mono text-xs text-white/50">

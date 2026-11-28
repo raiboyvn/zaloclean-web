@@ -1,9 +1,14 @@
 import type { Metadata } from "next";
 import PolicyPage from "../PolicyPage";
+import { NON_AFFILIATION_NOTICE, socialMetadata } from "@/lib/seo";
+
+const title = "Tuyên bố miễn trừ | Zalo Clean";
+const description = NON_AFFILIATION_NOTICE;
 
 export const metadata: Metadata = {
-  title: "Tuyên bố miễn trừ | Zalo Clean",
-  description: "Zalo Clean là phần mềm tiện ích độc lập, không phải sản phẩm chính thức của Zalo hoặc VNG, không đại diện và không được các đơn vị này tài trợ hoặc bảo chứng.",
+  title,
+  description,
+  ...socialMetadata(title, description, "/disclaimer/"),
   alternates: { canonical: "https://zaloclean.com/disclaimer" },
   robots: {
     index: true,
@@ -17,7 +22,7 @@ export default function Page() {
     <PolicyPage title="Tuyên bố miễn trừ">
       <section className="space-y-4">
         <h2 className="text-headline-sm font-semibold md:text-headline-md">{"1. Sản phẩm độc lập"}</h2>
-        <p className="text-body-md leading-relaxed text-on-surface-variant">{"Zalo Clean là phần mềm tiện ích độc lập, không phải sản phẩm chính thức của Zalo hoặc VNG, không đại diện và không được các đơn vị này tài trợ hoặc bảo chứng."}</p>
+        <p className="text-body-md leading-relaxed text-on-surface-variant">{NON_AFFILIATION_NOTICE}</p>
         <p className="text-body-md leading-relaxed text-on-surface-variant">{"Tên Zalo được sử dụng để mô tả phần mềm và dữ liệu mà tiện ích hướng tới hỗ trợ."}</p>
       </section>
       <section className="space-y-4">

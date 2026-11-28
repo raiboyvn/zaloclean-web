@@ -1,0 +1,37 @@
+# Zalo Clean
+
+> Zalo Clean là phần mềm cho Windows 10/11 (64-bit), thuộc hệ sinh thái sản phẩm số của VUVINA, giúp quét, xem trước và dọn dữ liệu Zalo PC (ảnh, video, âm thanh) trực tiếp trên máy tính để giải phóng dung lượng ổ C.
+
+Zalo Clean là phần mềm tiện ích độc lập, không phải sản phẩm chính thức của Zalo hoặc VNG, không đại diện và không được các đơn vị này tài trợ hoặc bảo chứng.
+
+## Thông tin chính
+
+- Phiên bản hiện là bản thử nghiệm (beta), bộ cài khoảng 112 MB, chưa có chữ ký số nên Windows SmartScreen có thể cảnh báo.
+- Quét và xem trước miễn phí.
+- License trọn đời: 29.000đ (1 thiết bị), 87.000đ (3 thiết bị), 145.000đ (5 thiết bị). Mua và kích hoạt trong ứng dụng qua VietQR.
+- Dữ liệu được quét và dọn trên máy, không upload lên máy chủ. Internet chỉ dùng cho thanh toán và kích hoạt license.
+- Dọn nhanh: xóa vĩnh viễn media đã chọn. Dọn an toàn: chuyển media đã chọn vào Thùng rác Windows; dung lượng chỉ được giải phóng khi Thùng rác được làm trống.
+
+## Sản phẩm
+
+- [Trang chủ](https://zaloclean.com/): tính năng, so sánh Dọn nhanh và Dọn an toàn, bảng giá, câu hỏi thường gặp
+- [Tải Zalo Clean cho Windows](https://zaloclean.com/download/): bộ cài, hướng dẫn cài đặt và sử dụng, xử lý SmartScreen
+
+## Hướng dẫn
+
+- [Blog Zalo Clean](https://zaloclean.com/blog/)
+- [Zalo PC đầy bộ nhớ: nguyên nhân và cách dọn an toàn](https://zaloclean.com/blog/zalo-pc-day-bo-nho-nguyen-nhan-cach-don-an-toan/)
+- [Cache Zalo PC là gì? Có nên xóa không?](https://zaloclean.com/blog/cache-zalo-pc-la-gi-co-nen-xoa-khong/)
+- [Dọn nhanh và Dọn an toàn trong Zalo Clean khác nhau thế nào?](https://zaloclean.com/blog/don-nhanh-va-don-an-toan-khac-nhau-the-nao/)
+- [SmartScreen là gì? Cách xử lý khi tải Zalo Clean](https://zaloclean.com/blog/smartscreen-la-gi-cach-xu-ly-khi-tai-zalo-clean/)
+
+## Pháp lý
+
+- [Tuyên bố miễn trừ](https://zaloclean.com/disclaimer/)
+- [Chính sách quyền riêng tư](https://zaloclean.com/privacy/)
+- [Điều khoản sử dụng](https://zaloclean.com/terms/)
+
+## Liên hệ
+
+- Email: contact@zaloclean.com
+- VUVINA: https://vuvina.vn/

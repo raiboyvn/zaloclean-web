@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getAllPosts } from "@/data/blogPosts";
+import { getAllPosts, getPostModifiedDate } from "@/data/blogPosts";
+import { absoluteUrl, organizationRef } from "@/lib/seo";
+import JsonLd from "../components/JsonLd";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 
@@ -50,22 +52,15 @@ export default function BlogIndexPage() {
     name: "Blog Zalo Clean",
     description:
       "Chuyên mục chia sẻ kinh nghiệm tối ưu ổ đĩa, kiểm tra cache và dọn dẹp media Zalo PC an toàn.",
-    url: "https://zaloclean.com/blog",
-    publisher: {
-      "@type": "Organization",
-      name: "Zalo Clean",
-      url: "https://zaloclean.com",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://zaloclean.com/images/logo.png",
-      },
-    },
+    url: absoluteUrl("/blog/"),
+    publisher: organizationRef,
     hasPart: posts.map((post) => ({
       "@type": "BlogPosting",
       headline: post.title,
       description: post.description,
-      url: `https://zaloclean.com/blog/${post.slug}`,
+      url: absoluteUrl(`/blog/${post.slug}/`),
       datePublished: post.publishedAt,
+      dateModified: getPostModifiedDate(post),
     })),
   };
 
@@ -77,27 +72,21 @@ export default function BlogIndexPage() {
         "@type": "ListItem",
         position: 1,
         name: "Trang chủ",
-        item: "https://zaloclean.com/",
+        item: absoluteUrl("/"),
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Blog",
-        item: "https://zaloclean.com/blog",
+        item: absoluteUrl("/blog/"),
       },
     ],
   };
 
   return (
     <div className="min-h-screen flex flex-col bg-surface text-on-surface">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
+      <JsonLd data={collectionSchema} />
+      <JsonLd data={breadcrumbSchema} />
 
       <Header activePath="blog" />
 
@@ -142,7 +131,7 @@ export default function BlogIndexPage() {
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-4">
                     <span className="font-mono text-xs uppercase tracking-wider font-semibold px-2.5 py-1 bg-warm-paper hairline-all text-ink-black">
-                      {String(idx + 1).padStart(2, "0")} // {post.category}
+                      {String(idx + 1).padStart(2, "0")} {"//"} {post.category}
                     </span>
                     <span className="font-mono text-xs text-outline">{post.readingTime}</span>
                   </div>

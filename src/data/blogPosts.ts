@@ -3,6 +3,7 @@ export interface BlogPost {
   title: string;
   description: string;
   publishedAt: string;
+  updatedAt?: string;
   readingTime: string;
   category: string;
   content: {
@@ -27,6 +28,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Tìm hiểu nguyên nhân Zalo PC làm đầy ổ C và hướng dẫn cách quét, xem trước dữ liệu media để dọn dung lượng an toàn trên máy tính Windows.",
     publishedAt: "2026-10-12",
+    updatedAt: "2026-10-18",
     readingTime: "4 phút",
     category: "Tối ưu dung lượng",
     content: {
@@ -95,6 +97,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Tìm hiểu bản chất bộ nhớ cache Zalo PC, sự khác biệt giữa cache và media, giải đáp thắc mắc xóa cache có mất tin nhắn không và hướng dẫn dọn dung lượng an toàn.",
     publishedAt: "2026-10-12",
+    updatedAt: "2026-10-18",
     readingTime: "4 phút",
     category: "Kiến thức kỹ thuật",
     content: {
@@ -272,4 +275,8 @@ export function getPostBySlug(slug: string): BlogPost | undefined {
 
 export function getAllPosts(): BlogPost[] {
   return blogPosts;
+}
+
+export function getPostModifiedDate(post: BlogPost): string {
+  return post.updatedAt ?? post.publishedAt;
 }

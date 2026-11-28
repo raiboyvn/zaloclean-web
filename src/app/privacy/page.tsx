@@ -1,9 +1,14 @@
 import type { Metadata } from "next";
 import PolicyPage from "../PolicyPage";
+import { socialMetadata } from "@/lib/seo";
+
+const title = "Chính sách quyền riêng tư | Zalo Clean";
+const description = "Zalo Clean tôn trọng quyền riêng tư và quyền kiểm soát dữ liệu của người sử dụng.";
 
 export const metadata: Metadata = {
-  title: "Chính sách quyền riêng tư | Zalo Clean",
-  description: "Zalo Clean tôn trọng quyền riêng tư và quyền kiểm soát dữ liệu của người sử dụng.",
+  title,
+  description,
+  ...socialMetadata(title, description, "/privacy/"),
   alternates: { canonical: "https://zaloclean.com/privacy" },
   robots: {
     index: true,

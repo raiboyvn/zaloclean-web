@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getAllPosts, getPostBySlug } from "@/data/blogPosts";
+import { getAllPosts, getPostBySlug, getPostModifiedDate } from "@/data/blogPosts";
+import { absoluteUrl, organizationRef } from "@/lib/seo";
+import JsonLd from "../../components/JsonLd";
 import Header from "../../components/Header";
 import Footer from "../../components/Footer";
 
@@ -42,6 +44,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       locale: "vi_VN",
       type: "article",
       publishedTime: post.publishedAt,
+      modifiedTime: getPostModifiedDate(post),
       images: [
         {
           url: "/images/og-cover.png",
@@ -113,26 +116,15 @@ export default async function BlogPostPage({ params }: PageProps) {
     headline: post.title,
     description: post.description,
     datePublished: post.publishedAt,
-    dateModified: post.publishedAt,
+    dateModified: getPostModifiedDate(post),
+    inLanguage: "vi-VN",
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `https://zaloclean.com/blog/${post.slug}`,
+      "@id": absoluteUrl(`/blog/${post.slug}/`),
     },
-    author: {
-      "@type": "Organization",
-      name: "Zalo Clean",
-      url: "https://zaloclean.com",
-    },
-    publisher: {
-      "@type": "Organization",
-      name: "Zalo Clean",
-      url: "https://zaloclean.com",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://zaloclean.com/images/logo.png",
-      },
-    },
-    image: "https://zaloclean.com/images/og-cover.png",
+    author: organizationRef,
+    publisher: organizationRef,
+    image: absoluteUrl("/images/og-cover.png"),
   };
 
   const breadcrumbSchema = {
@@ -143,33 +135,27 @@ export default async function BlogPostPage({ params }: PageProps) {
         "@type": "ListItem",
         position: 1,
         name: "Trang chủ",
-        item: "https://zaloclean.com/",
+        item: absoluteUrl("/"),
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Blog",
-        item: "https://zaloclean.com/blog",
+        item: absoluteUrl("/blog/"),
       },
       {
         "@type": "ListItem",
         position: 3,
         name: post.title,
-        item: `https://zaloclean.com/blog/${post.slug}`,
+        item: absoluteUrl(`/blog/${post.slug}/`),
       },
     ],
   };
 
   return (
     <div className="min-h-screen bg-background text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed flex flex-col justify-between">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
+      <JsonLd data={articleSchema} />
+      <JsonLd data={breadcrumbSchema} />
 
       <Header activePath="blog" />
 
@@ -197,6 +183,12 @@ export default async function BlogPostPage({ params }: PageProps) {
               {post.category}
             </span>
             <span className="text-outline">Xuất bản: {post.publishedAt}</span>
+            {post.updatedAt && (
+              <>
+                <span className="text-outline">·</span>
+                <span className="text-outline">Cập nhật: {post.updatedAt}</span>
+              </>
+            )}
             <span className="text-outline">·</span>
             <span className="text-outline">{post.readingTime} đọc</span>
           </div>
