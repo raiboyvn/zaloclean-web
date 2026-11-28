@@ -3,6 +3,9 @@ import Image from "next/image";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import MobileShareCta from "../components/MobileShareCta";
+import JsonLd from "../components/JsonLd";
+import { downloadFaqs } from "@/data/faqs";
+import { absoluteUrl, faqPageJsonLd, NON_AFFILIATION_NOTICE } from "@/lib/seo";
 import { APP_TAG, APP_VERSION, DOWNLOAD_URL, INSTALLER_NAME, INSTALLER_SIZE, SUPPORT_EMAIL } from "@/lib/release";
 
 export const metadata: Metadata = {
@@ -57,32 +60,24 @@ const usageSteps = [
   },
 ];
 
-const faqs = [
-  {
-    question: "Tải và quét thử có miễn phí không?",
-    answer:
-      "Bạn có thể tải bộ cài, quét và xem trước miễn phí. Việc sử dụng các chức năng cần bản quyền tuân theo gói và điều kiện được công bố trong ứng dụng.",
-  },
-  {
-    question: "Kích hoạt bản quyền ở đâu?",
-    answer:
-      "Thực hiện mua và kích hoạt bản quyền trong ứng dụng Zalo Clean theo hướng dẫn. Kích hoạt và thanh toán cần kết nối Internet; kiểm tra trạng thái giao dịch trước khi tiếp tục.",
-  },
-  {
-    question: "Dọn an toàn khác Dọn nhanh thế nào?",
-    answer:
-      "Dọn an toàn chuyển dữ liệu đã chọn vào Thùng rác Windows, giữ cơ hội khôi phục trước khi làm trống Thùng rác. Dọn nhanh xóa trực tiếp; không thể khôi phục từ Thùng rác sau khi dọn.",
-  },
-  {
-    question: "Vì sao Windows có thể cảnh báo khi mở bộ cài?",
-    answer:
-      "Ứng dụng hiện chưa có chữ ký số nên một số máy có thể hiện cảnh báo ứng dụng chưa được nhận diện. Cảnh báo không xác nhận ứng dụng an toàn; hãy kiểm tra nguồn tải và tên file trước khi quyết định chạy.",
-  },
-];
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Trang chủ", item: absoluteUrl("/") },
+        { "@type": "ListItem", position: 2, name: "Tải Zalo Clean", item: absoluteUrl("/download/") },
+      ],
+    },
+    faqPageJsonLd("/download/", downloadFaqs),
+  ],
+};
 
 export default function DownloadPage() {
   return (
     <div className="min-h-screen flex flex-col bg-surface text-on-surface">
+      <JsonLd data={jsonLd} />
       <Header activePath="download" />
 
       <main className="flex-1">
@@ -119,6 +114,9 @@ export default function DownloadPage() {
 
             <p className="mt-4 text-xs sm:text-sm text-on-surface-variant">
               Bản thử nghiệm. Ứng dụng hiện chưa có chữ ký số; hãy đọc hướng dẫn SmartScreen bên dưới trước khi mở bộ cài.
+            </p>
+            <p className="mt-2 max-w-2xl text-xs text-on-surface-variant leading-relaxed">
+              {NON_AFFILIATION_NOTICE}
             </p>
 
             <nav
@@ -310,7 +308,7 @@ export default function DownloadPage() {
               Câu hỏi thường gặp
             </h2>
             <div className="mt-6 space-y-3">
-              {faqs.map((faq) => (
+              {downloadFaqs.map((faq) => (
                 <details
                   key={faq.question}
                   className="group bg-surface-container-lowest hairline-all p-5 open:bg-warm-paper"

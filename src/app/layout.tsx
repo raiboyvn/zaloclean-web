@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Be_Vietnam_Pro, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import "./globals.css";
+import JsonLd from "./components/JsonLd";
+import { siteJsonLd } from "@/lib/seo";
 
 const beVietnamPro = Be_Vietnam_Pro({
   subsets: ["vietnamese", "latin"],
@@ -78,6 +80,7 @@ export default function RootLayout({
         />
       </head>
       <body className="bg-surface text-on-surface antialiased selection:bg-secondary-fixed selection:text-ink-black">
+        <JsonLd data={siteJsonLd} />
         {children}
       </body>
     </html>

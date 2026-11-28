@@ -1,9 +1,14 @@
 import type { Metadata } from "next";
 import PolicyPage from "../PolicyPage";
+import { socialMetadata } from "@/lib/seo";
+
+const title = "Điều khoản sử dụng Zalo Clean";
+const description = "Zalo Clean là phần mềm tiện ích độc lập dành cho Windows, được phát triển và vận hành bởi cá nhân dưới thương hiệu Zalo Clean.";
 
 export const metadata: Metadata = {
-  title: "Điều khoản sử dụng Zalo Clean",
-  description: "Zalo Clean là phần mềm tiện ích độc lập dành cho Windows, được phát triển và vận hành bởi cá nhân dưới thương hiệu Zalo Clean.",
+  title,
+  description,
+  ...socialMetadata(title, description, "/terms/"),
   alternates: { canonical: "https://zaloclean.com/terms" },
   robots: {
     index: true,

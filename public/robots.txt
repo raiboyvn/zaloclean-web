@@ -1,4 +1,18 @@
 User-agent: *
 Allow: /
 
+# Công cụ tìm kiếm AI và trợ lý AI được phép đọc và trích dẫn nội dung
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+Allow: /
+
 Sitemap: https://zaloclean.com/sitemap.xml

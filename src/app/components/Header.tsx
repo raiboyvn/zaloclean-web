@@ -118,7 +118,7 @@ export default function Header({ isHome = false, activePath = "home" }: HeaderPr
               >
                 <span>
                   <span className="font-mono text-outline mr-2">
-                    {String(idx + 1).padStart(2, "0")} //
+                    {String(idx + 1).padStart(2, "0")} {"//"}
                   </span>
                   {item.label}
                 </span>
