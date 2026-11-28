@@ -141,7 +141,7 @@ export default function BlogIndexPage() {
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-4">
-                    <span className="font-mono text-[11px] uppercase tracking-wider font-semibold px-2.5 py-1 bg-warm-paper hairline-all text-ink-black">
+                    <span className="font-mono text-xs uppercase tracking-wider font-semibold px-2.5 py-1 bg-warm-paper hairline-all text-ink-black">
                       {String(idx + 1).padStart(2, "0")} // {post.category}
                     </span>
                     <span className="font-mono text-xs text-outline">{post.readingTime}</span>
@@ -161,7 +161,7 @@ export default function BlogIndexPage() {
                     className="font-semibold text-blue-electric group-hover:text-secondary-container inline-flex items-center gap-1"
                   >
                     <span>Đọc bài viết</span>
-                    <span className="material-symbols-outlined text-[15px]">arrow_forward</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-[15px]">arrow_forward</span>
                   </Link>
                 </div>
               </article>

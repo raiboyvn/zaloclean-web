@@ -24,19 +24,19 @@
   --color-midnight: #0F1C2D;
   --color-inverse-surface: #0F1C2D;
   --color-inverse-on-surface: #FFFFFF;
-  --color-inverse-primary: #3B82F6;
+  --color-inverse-primary: #60A5FA;
 
-  --color-blue-electric: #3B82F6;
-  --color-secondary: #3B82F6;
-  --color-secondary-container: #2170E4;
+  --color-blue-electric: #2563EB;
+  --color-secondary: #2563EB;
+  --color-secondary-container: #1D4ED8;
   --color-secondary-fixed: #D8E2FF;
-  --color-tertiary: #3B82F6;
-  --color-tertiary-container: #2170E4;
+  --color-tertiary: #2563EB;
+  --color-tertiary-container: #1D4ED8;
 
   --color-on-background: #111827;
   --color-on-surface: #111827;
   --color-on-surface-variant: #45464C;
-  --color-outline: #76777D;
+  --color-outline: #6B6C72;
   --color-outline-variant: #C6C6CD;
 
   --font-heading: var(--font-space-grotesk), "Space Grotesk", "Segoe UI", sans-serif;
@@ -97,7 +97,7 @@
     background-color 0.18s;
 }
 .btn-offset-hover:hover {
-  box-shadow: 3px 3px 0px #3B82F6;
+  box-shadow: 3px 3px 0px var(--color-blue-electric);
   transform: translate(-2px, -2px);
 }
 
@@ -107,8 +107,8 @@
     box-shadow 0.18s;
 }
 .card-arch:hover {
-  border-color: #3B82F6;
-  box-shadow: 4px 4px 0px rgba(59, 130, 246, 0.14);
+  border-color: var(--color-blue-electric);
+  box-shadow: 4px 4px 0px rgba(37, 99, 235, 0.14);
   transform: translate(-2px, -2px);
 }
 

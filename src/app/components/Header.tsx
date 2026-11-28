@@ -44,7 +44,7 @@ export default function Header({ isHome = false, activePath = "home" }: HeaderPr
             <span className="font-heading text-lg font-bold text-ink-black tracking-tight whitespace-nowrap">
               Zalo Clean
             </span>
-            <span className="hidden sm:inline-block font-mono text-[10.5px] font-semibold uppercase tracking-widest text-outline pl-2.5 border-l border-outline-variant whitespace-nowrap">
+            <span className="hidden sm:inline-block lg:hidden xl:inline-block font-mono text-xs font-semibold uppercase tracking-widest text-outline pl-2.5 border-l border-outline-variant whitespace-nowrap">
               BY VUVINA · {APP_TAG}
             </span>
           </div>
@@ -80,14 +80,11 @@ export default function Header({ isHome = false, activePath = "home" }: HeaderPr
         <div className="flex items-center gap-2.5 shrink-0">
           <Link
             href="/download"
-            className={`hidden sm:inline-flex items-center gap-2 px-4 py-2.5 font-heading text-xs uppercase tracking-widest font-semibold btn-offset-hover whitespace-nowrap ${
-              activePath === "download"
-                ? "bg-blue-electric text-white hover:bg-secondary-container"
-                : "bg-ink-black text-white hover:bg-midnight"
-            }`}
+            aria-current={activePath === "download" ? "page" : undefined}
+            className="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 font-heading text-xs uppercase tracking-widest font-semibold btn-offset-hover whitespace-nowrap bg-ink-black text-white hover:bg-midnight"
           >
             <span>Tải cho Windows</span>
-            <span className="material-symbols-outlined text-[16px]">download</span>
+            <span aria-hidden="true" className="material-symbols-outlined text-[16px]">download</span>
           </Link>
 
           <button
@@ -98,7 +95,7 @@ export default function Header({ isHome = false, activePath = "home" }: HeaderPr
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-nav-drawer"
           >
-            <span className="material-symbols-outlined text-[22px]">
+            <span aria-hidden="true" className="material-symbols-outlined text-[22px]">
               {mobileMenuOpen ? "close" : "menu"}
             </span>
           </button>
@@ -125,7 +122,7 @@ export default function Header({ isHome = false, activePath = "home" }: HeaderPr
                   </span>
                   {item.label}
                 </span>
-                <span className="material-symbols-outlined text-sm text-outline">
+                <span aria-hidden="true" className="material-symbols-outlined text-sm text-outline">
                   arrow_forward
                 </span>
               </Link>
@@ -138,7 +135,7 @@ export default function Header({ isHome = false, activePath = "home" }: HeaderPr
               <span>
                 <span className="font-mono mr-2">07 //</span>Blog hướng dẫn
               </span>
-              <span className="material-symbols-outlined text-sm">arrow_forward</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-sm">arrow_forward</span>
             </Link>
             <Link
               href="/download"
@@ -146,7 +143,7 @@ export default function Header({ isHome = false, activePath = "home" }: HeaderPr
               className="mt-3 w-full py-3.5 bg-ink-black hover:bg-midnight text-white text-center font-heading text-xs uppercase tracking-widest font-semibold flex items-center justify-center gap-2"
             >
               <span>Tải Zalo Clean ({APP_TAG})</span>
-              <span className="material-symbols-outlined text-[16px]">download</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-[16px]">download</span>
             </Link>
           </div>
         </div>

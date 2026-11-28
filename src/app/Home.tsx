@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
+import MobileShareCta from "./components/MobileShareCta";
 import { APP_TAG, INSTALLER_SIZE } from "@/lib/release";
 
 const faqs = [
@@ -115,7 +116,7 @@ export default function Home() {
             {/* Eyebrow */}
             <div className="flex items-center gap-3 mb-5">
               <span className="w-4 h-0.5 bg-blue-electric shrink-0" />
-              <span className="font-mono text-[11px] sm:text-xs uppercase tracking-widest text-on-surface-variant font-semibold">
+              <span className="font-mono text-xs uppercase tracking-widest text-on-surface-variant font-semibold">
                 SẢN PHẨM CỦA VUVINA // WINDOWS 10 &amp; 11 (64-BIT) · {APP_TAG}
               </span>
             </div>
@@ -133,22 +134,23 @@ export default function Home() {
                 </p>
               </div>
               <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">
+                <MobileShareCta className="sm:flex-1" />
                 <Link
                   href="/download"
-                  className="inline-flex items-center justify-between px-6 py-4 bg-ink-black hover:bg-midnight text-white font-heading text-xs uppercase tracking-widest font-semibold btn-offset-hover"
+                  className="hidden md:inline-flex items-center justify-between px-6 py-4 bg-ink-black hover:bg-midnight text-white font-heading text-xs uppercase tracking-widest font-semibold btn-offset-hover"
                 >
                   <span>
                     Tải Zalo Clean{" "}
                     <span className="font-mono opacity-75">(x64 · {INSTALLER_SIZE})</span>
                   </span>
-                  <span className="material-symbols-outlined text-[18px]">download</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-[18px]">download</span>
                 </Link>
                 <a
                   href="#pricing"
                   className="inline-flex items-center justify-between px-6 py-4 bg-surface-container-lowest hairline-all hover:bg-surface-container-high text-ink-black font-heading text-xs uppercase tracking-widest font-semibold transition-colors"
                 >
                   <span>Bảng giá trọn đời từ 29.000đ</span>
-                  <span className="material-symbols-outlined text-[18px] text-blue-electric">
+                  <span aria-hidden="true" className="material-symbols-outlined text-[18px] text-blue-electric">
                     arrow_downward
                   </span>
                 </a>
@@ -160,7 +162,7 @@ export default function Home() {
               <div className="p-6 lg:p-7 hover:bg-warm-paper transition-colors">
                 <div className="flex items-center justify-between mb-3">
                   <span className="font-heading text-2xl font-bold text-blue-electric">01</span>
-                  <span className="font-mono text-[10.5px] uppercase tracking-widest text-outline font-semibold">
+                  <span className="font-mono text-xs uppercase tracking-widest text-outline font-semibold">
                     XỬ LÝ CỤC BỘ
                   </span>
                 </div>
@@ -174,7 +176,7 @@ export default function Home() {
               <div className="p-6 lg:p-7 hover:bg-warm-paper transition-colors">
                 <div className="flex items-center justify-between mb-3">
                   <span className="font-heading text-2xl font-bold text-blue-electric">02</span>
-                  <span className="font-mono text-[10.5px] uppercase tracking-widest text-outline font-semibold">
+                  <span className="font-mono text-xs uppercase tracking-widest text-outline font-semibold">
                     XEM TRƯỚC MINH BẠCH
                   </span>
                 </div>
@@ -188,7 +190,7 @@ export default function Home() {
               <div className="p-6 lg:p-7 hover:bg-warm-paper transition-colors">
                 <div className="flex items-center justify-between mb-3">
                   <span className="font-heading text-2xl font-bold text-blue-electric">03</span>
-                  <span className="font-mono text-[10.5px] uppercase tracking-widest text-outline font-semibold">
+                  <span className="font-mono text-xs uppercase tracking-widest text-outline font-semibold">
                     BẢN QUYỀN TRỌN ĐỜI
                   </span>
                 </div>
@@ -204,7 +206,7 @@ export default function Home() {
             {/* Real App Screenshot in Architectural Frame */}
             <div className="max-w-5xl mx-auto">
               <div className="bg-surface-container-lowest hairline-all p-2 sm:p-3">
-                <div className="bg-midnight text-white px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 font-mono text-[11px]">
+                <div className="bg-midnight text-white px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 font-mono text-xs">
                   <span className="flex items-center gap-2">
                     <span className="w-2 h-2 bg-blue-electric inline-block" />
                     ZALO CLEAN — WINDOWS DESKTOP ({APP_TAG})
@@ -250,7 +252,7 @@ export default function Home() {
               <div className="card-arch bg-surface hairline-all p-7 flex flex-col justify-between">
                 <div>
                   <div className="w-11 h-11 bg-surface-container-lowest hairline-all text-blue-electric flex items-center justify-center mb-5">
-                    <span className="material-symbols-outlined text-[24px]">speed</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-[24px]">speed</span>
                   </div>
                   <h3 className="font-heading text-xl font-bold text-ink-black mb-2.5">
                     Quét nhanh &amp; An toàn
@@ -264,7 +266,7 @@ export default function Home() {
               <div className="card-arch bg-surface hairline-all p-7 flex flex-col justify-between">
                 <div>
                   <div className="w-11 h-11 bg-surface-container-lowest hairline-all text-blue-electric flex items-center justify-center mb-5">
-                    <span className="material-symbols-outlined text-[24px]">preview</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-[24px]">preview</span>
                   </div>
                   <h3 className="font-heading text-xl font-bold text-ink-black mb-2.5">
                     Xem trước theo media &amp; thời gian
@@ -278,7 +280,7 @@ export default function Home() {
               <div className="card-arch bg-surface hairline-all p-7 flex flex-col justify-between">
                 <div>
                   <div className="w-11 h-11 bg-surface-container-lowest hairline-all text-blue-electric flex items-center justify-center mb-5">
-                    <span className="material-symbols-outlined text-[24px]">restore_from_trash</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-[24px]">restore_from_trash</span>
                   </div>
                   <h3 className="font-heading text-xl font-bold text-ink-black mb-2.5">
                     Dọn nhanh hoặc Dọn an toàn
@@ -343,7 +345,7 @@ export default function Home() {
                     </h3>
                     <p className="text-sm text-on-surface-variant leading-relaxed">{step.body}</p>
                   </div>
-                  <div className="mt-6 pt-4 hairline-t flex items-center justify-between font-mono text-[11px] text-outline">
+                  <div className="mt-6 pt-4 hairline-t flex items-center justify-between font-mono text-xs text-outline">
                     <span>{step.tag}</span>
                     <span className="w-2 h-2 bg-blue-electric" />
                   </div>
@@ -355,7 +357,7 @@ export default function Home() {
             <div className="mt-8 bg-surface-container-lowest hairline-all p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="flex items-start sm:items-center gap-3.5">
                 <div className="w-10 h-10 bg-midnight text-white flex items-center justify-center shrink-0">
-                  <span className="material-symbols-outlined text-[20px] text-blue-electric">
+                  <span aria-hidden="true" className="material-symbols-outlined text-[20px] text-inverse-primary">
                     thumb_up
                   </span>
                 </div>
@@ -373,7 +375,7 @@ export default function Home() {
                 className="inline-flex items-center gap-2 font-heading text-xs uppercase tracking-widest font-semibold text-blue-electric hover:text-secondary-container shrink-0"
               >
                 <span>Trải nghiệm quét thử miễn phí</span>
-                <span className="material-symbols-outlined text-[16px]">arrow_forward</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-[16px]">arrow_forward</span>
               </Link>
             </div>
           </div>
@@ -402,12 +404,12 @@ export default function Home() {
                     <span className="font-mono text-xs uppercase tracking-widest text-blue-electric font-semibold">
                       PHƯƠNG THỨC 01
                     </span>
-                    <span className="px-2.5 py-1 bg-ink-black text-white font-mono text-[10px] uppercase tracking-wider font-semibold">
+                    <span className="px-2.5 py-1 bg-ink-black text-white font-mono text-xs uppercase tracking-wider font-semibold">
                       Giải phóng ngay
                     </span>
                   </div>
                   <h3 className="font-heading text-2xl font-bold text-ink-black mb-3 flex items-center gap-2">
-                    <span className="material-symbols-outlined text-blue-electric">bolt</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-blue-electric">bolt</span>
                     Dọn nhanh
                   </h3>
                   <p className="text-sm text-on-surface-variant mb-5 leading-relaxed">
@@ -415,19 +417,19 @@ export default function Home() {
                   </p>
                   <ul className="space-y-2.5 border-t border-outline-variant/40 pt-4 text-sm text-on-surface-variant">
                     <li className="flex items-start gap-2.5">
-                      <span className="material-symbols-outlined text-blue-electric text-[18px]">
+                      <span aria-hidden="true" className="material-symbols-outlined text-blue-electric text-[18px]">
                         check_circle
                       </span>
                       <span>Chỉ dọn đúng nhóm media bạn đã chọn.</span>
                     </li>
                     <li className="flex items-start gap-2.5">
-                      <span className="material-symbols-outlined text-blue-electric text-[18px]">
+                      <span aria-hidden="true" className="material-symbols-outlined text-blue-electric text-[18px]">
                         check_circle
                       </span>
                       <span>Không chuyển qua Thùng rác, giải phóng ổ C ngay.</span>
                     </li>
                     <li className="flex items-start gap-2.5 text-outline">
-                      <span className="material-symbols-outlined text-outline text-[18px]">info</span>
+                      <span aria-hidden="true" className="material-symbols-outlined text-outline text-[18px]">info</span>
                       <span>Không thể khôi phục từ Thùng rác sau khi dọn.</span>
                     </li>
                   </ul>
@@ -444,12 +446,12 @@ export default function Home() {
                     <span className="font-mono text-xs uppercase tracking-widest text-outline font-semibold">
                       PHƯƠNG THỨC 02
                     </span>
-                    <span className="px-2.5 py-1 bg-blue-electric/10 border border-blue-electric/30 text-secondary-container font-mono text-[10px] uppercase tracking-wider font-semibold">
+                    <span className="px-2.5 py-1 bg-blue-electric/10 border border-blue-electric/30 text-secondary-container font-mono text-xs uppercase tracking-wider font-semibold">
                       Có thể khôi phục
                     </span>
                   </div>
                   <h3 className="font-heading text-2xl font-bold text-ink-black mb-3 flex items-center gap-2">
-                    <span className="material-symbols-outlined text-ink-black">security</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-ink-black">security</span>
                     Dọn an toàn
                   </h3>
                   <p className="text-sm text-on-surface-variant mb-5 leading-relaxed">
@@ -457,19 +459,19 @@ export default function Home() {
                   </p>
                   <ul className="space-y-2.5 border-t border-outline-variant/40 pt-4 text-sm text-on-surface-variant">
                     <li className="flex items-start gap-2.5">
-                      <span className="material-symbols-outlined text-blue-electric text-[18px]">
+                      <span aria-hidden="true" className="material-symbols-outlined text-blue-electric text-[18px]">
                         check_circle
                       </span>
                       <span>Có thể khôi phục các tệp còn trong Thùng rác Windows.</span>
                     </li>
                     <li className="flex items-start gap-2.5">
-                      <span className="material-symbols-outlined text-blue-electric text-[18px]">
+                      <span aria-hidden="true" className="material-symbols-outlined text-blue-electric text-[18px]">
                         check_circle
                       </span>
                       <span>Dung lượng ổ đĩa được giải phóng khi bạn làm trống Thùng rác.</span>
                     </li>
                     <li className="flex items-start gap-2.5 text-outline">
-                      <span className="material-symbols-outlined text-outline text-[18px]">info</span>
+                      <span aria-hidden="true" className="material-symbols-outlined text-outline text-[18px]">info</span>
                       <span>Sau khi làm trống Thùng rác, không thể khôi phục từ đó.</span>
                     </li>
                   </ul>
@@ -507,12 +509,12 @@ export default function Home() {
                       className="bg-midnight text-white border-2 border-blue-electric p-7 flex flex-col justify-between relative shadow-2xl lg:-translate-y-2"
                     >
                       {tier.badge && (
-                        <div className="absolute -top-3.5 left-6 bg-blue-electric text-white font-mono text-[10px] uppercase tracking-widest font-bold px-3 py-1">
+                        <div className="absolute -top-3.5 left-6 bg-blue-electric text-white font-mono text-xs uppercase tracking-widest font-bold px-3 py-1">
                           {tier.badge}
                         </div>
                       )}
                       <div>
-                        <span className="font-mono text-[11px] uppercase tracking-widest text-blue-electric">
+                        <span className="font-mono text-xs uppercase tracking-widest text-inverse-primary">
                           {tier.kicker}
                         </span>
                         <h3 className="font-heading text-2xl font-bold text-white mt-1">
@@ -527,7 +529,7 @@ export default function Home() {
                         <ul className="space-y-3 text-sm text-white/85 border-t border-white/15 pt-5">
                           {tier.features.map((feat) => (
                             <li key={feat} className="flex items-start gap-2.5">
-                              <span className="material-symbols-outlined text-blue-electric text-[18px]">
+                              <span aria-hidden="true" className="material-symbols-outlined text-inverse-primary text-[18px]">
                                 check
                               </span>
                               <span>{feat}</span>
@@ -554,7 +556,7 @@ export default function Home() {
                     }`}
                   >
                     <div>
-                      <span className="font-mono text-[11px] uppercase tracking-widest text-outline">
+                      <span className="font-mono text-xs uppercase tracking-widest text-outline">
                         {tier.kicker}
                       </span>
                       <h3 className="font-heading text-2xl font-bold text-ink-black mt-1">
@@ -569,7 +571,7 @@ export default function Home() {
                       <ul className="space-y-3 text-sm text-on-surface-variant border-t border-outline-variant/40 pt-5">
                         {tier.features.map((feat) => (
                           <li key={feat} className="flex items-start gap-2.5">
-                            <span className="material-symbols-outlined text-blue-electric text-[18px]">
+                            <span aria-hidden="true" className="material-symbols-outlined text-blue-electric text-[18px]">
                               check
                             </span>
                             <span>{feat}</span>
@@ -596,7 +598,7 @@ export default function Home() {
             >
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 mb-6 hairline-b">
                 <div>
-                  <span className="font-mono text-[11px] uppercase tracking-widest text-blue-electric font-semibold">
+                  <span className="font-mono text-xs uppercase tracking-widest text-blue-electric font-semibold">
                     KÍCH HOẠT TRONG ỨNG DỤNG · VIETQR
                   </span>
                   <h3 className="font-heading text-xl font-bold text-ink-black mt-1">
@@ -608,7 +610,7 @@ export default function Home() {
                   aria-live="polite"
                 >
                   Đang chọn:{" "}
-                  <strong className="text-blue-electric">
+                  <strong className="text-inverse-primary">
                     {selectedTier.title} — {selectedTier.price}
                   </strong>
                 </div>
@@ -653,7 +655,7 @@ export default function Home() {
                   href="/download"
                   className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-ink-black hover:bg-midnight text-white font-heading text-xs uppercase tracking-widest font-semibold btn-offset-hover"
                 >
-                  <span className="material-symbols-outlined text-[16px]">download</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-[16px]">download</span>
                   <span>Tải bộ cài Zalo Clean ({APP_TAG})</span>
                 </Link>
               </div>
@@ -665,7 +667,7 @@ export default function Home() {
         <section id="security" className="py-16 lg:py-20 bg-midnight text-white">
           <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12">
             <div className="max-w-2xl mb-10">
-              <span className="font-mono text-xs uppercase tracking-widest text-blue-electric font-semibold">
+              <span className="font-mono text-xs uppercase tracking-widest text-inverse-primary font-semibold">
                 BẢO MẬT TỐI ĐA
               </span>
               <h2 className="font-heading text-3xl sm:text-4xl font-bold text-white mt-1 mb-3">
@@ -678,21 +680,21 @@ export default function Home() {
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="p-7 hairline-all-dark bg-white/5">
-                <div className="font-mono text-xs text-blue-electric mb-2.5">01 // LOCAL ONLY</div>
+                <div className="font-mono text-xs text-inverse-primary mb-2.5">01 // LOCAL ONLY</div>
                 <h3 className="font-heading text-xl font-bold mb-2">Dữ liệu xử lý trên máy</h3>
                 <p className="text-sm text-white/75 leading-relaxed">
                   Dữ liệu Zalo PC được quét và dọn trực tiếp trên máy tính của bạn, không upload lên máy chủ trung gian.
                 </p>
               </div>
               <div className="p-7 hairline-all-dark bg-white/5">
-                <div className="font-mono text-xs text-blue-electric mb-2.5">02 // NO LOGIN</div>
+                <div className="font-mono text-xs text-inverse-primary mb-2.5">02 // NO LOGIN</div>
                 <h3 className="font-heading text-xl font-bold mb-2">Không đọc tin nhắn &amp; danh bạ</h3>
                 <p className="text-sm text-white/75 leading-relaxed">
                   Bảo vệ tối đa quyền riêng tư. Không đọc tin nhắn văn bản, danh bạ hay lịch sử trò chuyện. Không yêu cầu đăng nhập Zalo.
                 </p>
               </div>
               <div className="p-7 hairline-all-dark bg-white/5">
-                <div className="font-mono text-xs text-blue-electric mb-2.5">03 // OFFLINE READY</div>
+                <div className="font-mono text-xs text-inverse-primary mb-2.5">03 // OFFLINE READY</div>
                 <h3 className="font-heading text-xl font-bold mb-2">Sử dụng hoàn toàn Offline</h3>
                 <p className="text-sm text-white/75 leading-relaxed">
                   Sau khi kích hoạt bản quyền, ứng dụng có thể tiếp tục quét và dọn offline mà không cần duy trì kết nối Internet.
@@ -726,7 +728,7 @@ export default function Home() {
                 >
                   <summary className="flex items-center justify-between cursor-pointer list-none font-heading text-base sm:text-lg font-bold text-ink-black gap-4">
                     <span>{item.question}</span>
-                    <span className="material-symbols-outlined text-blue-electric group-open:rotate-180 transition-transform shrink-0">
+                    <span aria-hidden="true" className="material-symbols-outlined text-blue-electric group-open:rotate-180 transition-transform shrink-0">
                       expand_more
                     </span>
                   </summary>
@@ -755,11 +757,12 @@ export default function Home() {
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 shrink-0">
+              <MobileShareCta className="sm:flex-1" />
               <Link
                 href="/download"
-                className="inline-flex items-center justify-center gap-2.5 px-6 py-4 bg-ink-black hover:bg-midnight text-white font-heading text-xs uppercase tracking-widest font-semibold btn-offset-hover whitespace-nowrap"
+                className="hidden md:inline-flex items-center justify-center gap-2.5 px-6 py-4 bg-ink-black hover:bg-midnight text-white font-heading text-xs uppercase tracking-widest font-semibold btn-offset-hover whitespace-nowrap"
               >
-                <span className="material-symbols-outlined text-[18px]">download</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-[18px]">download</span>
                 <span>Tải Zalo Clean ({APP_TAG})</span>
               </Link>
               <a
