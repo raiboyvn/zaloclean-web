@@ -10,7 +10,7 @@ const PAGE_MODIFIED = {
   home: "2026-11-28",
   download: "2026-11-28",
   privacy: "2026-10-09",
-  terms: "2026-10-09",
+  terms: "2026-11-28",
   disclaimer: "2026-10-09",
 };
 

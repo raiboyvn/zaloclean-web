@@ -6,6 +6,10 @@ export const absoluteUrl = (path: string) => `${SITE_URL}${path}`;
 export const NON_AFFILIATION_NOTICE =
   "Zalo Clean là phần mềm tiện ích độc lập, không phải sản phẩm chính thức của Zalo hoặc VNG, không đại diện và không được các đơn vị này tài trợ hoặc bảo chứng.";
 
+// Chủ thể cung cấp: dùng cùng một cách gọi ở /terms/, footer và JSON-LD.
+export const VUVINA_STATUS = "thương hiệu do cá nhân vận hành, chưa phải pháp nhân doanh nghiệp";
+export const PROVIDER_STATEMENT = `Zalo Clean được phát triển và cung cấp bởi VUVINA — ${VUVINA_STATUS}.`;
+
 export const ORGANIZATION_ID = "https://vuvina.vn/#organization";
 export const BRAND_ID = `${SITE_URL}/#brand`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
@@ -21,7 +25,7 @@ export const organizationRef = {
 export const siteJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    { ...organizationRef, brand: { "@id": BRAND_ID } },
+    { ...organizationRef, description: `VUVINA là ${VUVINA_STATUS}.`, brand: { "@id": BRAND_ID } },
     {
       "@type": "Brand",
       "@id": BRAND_ID,

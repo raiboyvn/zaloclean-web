@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { APP_TAG, SUPPORT_EMAIL } from "@/lib/release";
-import { NON_AFFILIATION_NOTICE } from "@/lib/seo";
+import { NON_AFFILIATION_NOTICE, VUVINA_STATUS } from "@/lib/seo";
 
 export default function Footer() {
   return (
@@ -40,7 +40,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-sm text-white/70 max-w-md leading-relaxed">
-              Zalo Clean là tiện ích quét, xem trước và dọn dẹp dữ liệu Zalo PC an toàn cho Windows — được phát triển trong hệ sinh thái sản phẩm số của{" "}
+              Zalo Clean là tiện ích quét, xem trước và dọn dẹp dữ liệu Zalo PC an toàn cho Windows, được phát triển và cung cấp bởi{" "}
               <a
                 href="https://vuvina.vn/"
                 target="_blank"
@@ -48,8 +48,8 @@ export default function Footer() {
                 className="text-white font-semibold hover:text-inverse-primary transition-colors"
               >
                 VUVINA
-              </a>
-              .
+              </a>{" "}
+              — {VUVINA_STATUS}.
             </p>
           </div>
 
