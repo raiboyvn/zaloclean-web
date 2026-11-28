@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import PolicyPage from "../PolicyPage";
-import { socialMetadata } from "@/lib/seo";
+import { PROVIDER_STATEMENT, socialMetadata } from "@/lib/seo";
 
 const title = "Điều khoản sử dụng Zalo Clean";
-const description = "Zalo Clean là phần mềm tiện ích độc lập dành cho Windows, được phát triển và vận hành bởi cá nhân dưới thương hiệu Zalo Clean.";
+const description = `Zalo Clean là phần mềm tiện ích độc lập dành cho Windows. ${PROVIDER_STATEMENT}`;
 
 export const metadata: Metadata = {
   title,
@@ -22,7 +22,7 @@ export default function Page() {
     <PolicyPage title="Điều khoản sử dụng Zalo Clean">
       <section className="space-y-4">
         <h2 className="text-headline-sm font-semibold md:text-headline-md">{"1. Giới thiệu"}</h2>
-        <p className="text-body-md leading-relaxed text-on-surface-variant">{"Zalo Clean là phần mềm tiện ích độc lập dành cho Windows, được phát triển và vận hành bởi cá nhân dưới thương hiệu Zalo Clean."}</p>
+        <p className="text-body-md leading-relaxed text-on-surface-variant">{description}</p>
       </section>
       <section className="space-y-4">
         <h2 className="text-headline-sm font-semibold md:text-headline-md">{"2. Phạm vi sử dụng"}</h2>

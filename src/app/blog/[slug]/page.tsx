@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAllPosts, getPostBySlug, getPostModifiedDate } from "@/data/blogPosts";
-import { absoluteUrl, organizationRef } from "@/lib/seo";
+import { absoluteUrl, faqPageJsonLd, ORGANIZATION_ID, organizationRef } from "@/lib/seo";
 import JsonLd from "../../components/JsonLd";
 import Header from "../../components/Header";
 import Footer from "../../components/Footer";
@@ -122,7 +122,14 @@ export default async function BlogPostPage({ params }: PageProps) {
       "@type": "WebPage",
       "@id": absoluteUrl(`/blog/${post.slug}/`),
     },
-    author: organizationRef,
+    author: post.author
+      ? {
+          "@type": "Organization",
+          name: post.author,
+          url: organizationRef.url,
+          parentOrganization: { "@id": ORGANIZATION_ID },
+        }
+      : organizationRef,
     publisher: organizationRef,
     image: absoluteUrl("/images/og-cover.png"),
   };
@@ -156,6 +163,9 @@ export default async function BlogPostPage({ params }: PageProps) {
     <div className="min-h-screen bg-background text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed flex flex-col justify-between">
       <JsonLd data={articleSchema} />
       <JsonLd data={breadcrumbSchema} />
+      {post.faqs && (
+        <JsonLd data={{ "@context": "https://schema.org", ...faqPageJsonLd(`/blog/${post.slug}/`, post.faqs) }} />
+      )}
 
       <Header activePath="blog" />
 
@@ -182,6 +192,7 @@ export default async function BlogPostPage({ params }: PageProps) {
             <span className="font-semibold px-2.5 py-1 bg-warm-paper hairline-all text-ink-black uppercase tracking-wider">
               {post.category}
             </span>
+            {post.author && <span className="text-outline">Tác giả: {post.author} ·</span>}
             <span className="text-outline">Xuất bản: {post.publishedAt}</span>
             {post.updatedAt && (
               <>
@@ -216,6 +227,43 @@ export default async function BlogPostPage({ params }: PageProps) {
                 </p>
               ))}
 
+              {section.table && (
+                <div className="overflow-x-auto hairline-all bg-surface-container-lowest" role="region" aria-label={section.table.caption} tabIndex={0}>
+                  <table className="w-full min-w-[560px] border-collapse text-left text-xs sm:text-sm">
+                    <caption className="sr-only">{section.table.caption}</caption>
+                    <thead className="bg-warm-paper">
+                      <tr>
+                        {section.table.headers.map((header) => (
+                          <th key={header} scope="col" className="p-3 align-top font-bold text-ink-black hairline-b">
+                            {header}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {section.table.rows.map(([rowHeader, ...cells]) => (
+                        <tr key={rowHeader} className="hairline-b">
+                          <th scope="row" className="p-3 align-top font-semibold text-ink-black">
+                            {renderTextWithLinks(rowHeader)}
+                          </th>
+                          {cells.map((cell, cIdx) => (
+                            <td key={cIdx} className="p-3 align-top">
+                              {renderTextWithLinks(cell)}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+
+              {section.code && (
+                <pre className="overflow-x-auto bg-midnight text-white p-4 font-mono text-xs leading-relaxed">
+                  <code>{section.code}</code>
+                </pre>
+              )}
+
               {section.list && (
                 <ul className="space-y-2 list-disc list-inside pl-1 text-ink-black">
                   {section.list.map((item, lIdx) => (
@@ -249,6 +297,30 @@ export default async function BlogPostPage({ params }: PageProps) {
             </section>
           ))}
         </article>
+
+        {post.faqs && (
+          <section className="mt-12" aria-labelledby="cau-hoi-thuong-gap">
+            <h2 id="cau-hoi-thuong-gap" className="font-heading text-xl sm:text-2xl font-bold text-ink-black mb-4">
+              Câu hỏi thường gặp
+            </h2>
+            <div className="space-y-3">
+              {post.faqs.map((faq) => (
+                <details
+                  key={faq.question}
+                  className="group bg-surface-container-lowest hairline-all p-5 open:bg-warm-paper"
+                >
+                  <summary className="flex items-center justify-between cursor-pointer list-none font-heading text-base font-bold text-ink-black gap-4">
+                    <span>{faq.question}</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-blue-electric group-open:rotate-180 transition-transform shrink-0">
+                      expand_more
+                    </span>
+                  </summary>
+                  <p className="mt-3 text-sm leading-relaxed text-on-surface-variant">{faq.answer}</p>
+                </details>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Soft CTA (Midnight Navy) */}
         <div className="mt-12 p-7 sm:p-8 bg-midnight text-white hairline-all-dark flex flex-col sm:flex-row sm:items-center justify-between gap-6">

@@ -1,8 +1,10 @@
 # Zalo Clean
 
-> Zalo Clean là phần mềm cho Windows 10/11 (64-bit), thuộc hệ sinh thái sản phẩm số của VUVINA, giúp quét, xem trước và dọn dữ liệu Zalo PC (ảnh, video, âm thanh) trực tiếp trên máy tính để giải phóng dung lượng ổ C.
+> Zalo Clean là phần mềm cho Windows 10/11 (64-bit), do VUVINA phát triển và cung cấp, giúp quét, xem trước và dọn dữ liệu Zalo PC (ảnh, video, âm thanh) trực tiếp trên máy tính để giải phóng dung lượng ổ C.
 
 Zalo Clean là phần mềm tiện ích độc lập, không phải sản phẩm chính thức của Zalo hoặc VNG, không đại diện và không được các đơn vị này tài trợ hoặc bảo chứng.
+
+Zalo Clean được phát triển và cung cấp bởi VUVINA — thương hiệu do cá nhân vận hành, chưa phải pháp nhân doanh nghiệp.
 
 ## Thông tin chính
 
@@ -20,6 +22,9 @@ Zalo Clean là phần mềm tiện ích độc lập, không phải sản phẩm
 ## Hướng dẫn
 
 - [Blog Zalo Clean](https://zaloclean.com/blog/)
+- [Xóa dữ liệu Zalo trên máy tính mà không mất tin nhắn](https://zaloclean.com/blog/xoa-du-lieu-zalo-tren-may-tinh-khong-mat-tin-nhan/): các cách xóa, bảng so sánh, rủi ro
+- [Chuyển dữ liệu Zalo PC sang ổ D](https://zaloclean.com/blog/chuyen-du-lieu-zalo-pc-sang-o-d/): tính năng chuyển dữ liệu trong Zalo PC, ưu nhược điểm các cách
+- [Thư mục dữ liệu Zalo PC nằm ở đâu trên Windows](https://zaloclean.com/blog/thu-muc-du-lieu-zalo-pc-nam-o-dau/): đường dẫn, thư mục con, cách đo dung lượng
 - [Zalo PC đầy bộ nhớ: nguyên nhân và cách dọn an toàn](https://zaloclean.com/blog/zalo-pc-day-bo-nho-nguyen-nhan-cach-don-an-toan/)
 - [Cache Zalo PC là gì? Có nên xóa không?](https://zaloclean.com/blog/cache-zalo-pc-la-gi-co-nen-xoa-khong/)
 - [Dọn nhanh và Dọn an toàn trong Zalo Clean khác nhau thế nào?](https://zaloclean.com/blog/don-nhanh-va-don-an-toan-khac-nhau-the-nao/)
