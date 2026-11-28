@@ -44,7 +44,7 @@ export default function Footer() {
                 href="https://vuvina.vn/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white font-semibold hover:text-blue-electric transition-colors"
+                className="text-white font-semibold hover:text-inverse-primary transition-colors"
               >
                 VUVINA
               </a>
@@ -54,7 +54,7 @@ export default function Footer() {
 
           {/* Col 2: Product & VUVINA Ecosystem */}
           <div className="md:col-span-3">
-            <div className="font-mono text-[11px] font-semibold uppercase tracking-widest text-blue-electric mb-3.5">
+            <div className="font-mono text-xs font-semibold uppercase tracking-widest text-inverse-primary mb-3.5">
               Sản phẩm &amp; Hệ sinh thái
             </div>
             <ul className="space-y-2.5 text-sm text-white/75">
@@ -93,7 +93,7 @@ export default function Footer() {
 
           {/* Col 3: Legal & Support */}
           <div className="md:col-span-4">
-            <div className="font-mono text-[11px] font-semibold uppercase tracking-widest text-blue-electric mb-3.5">
+            <div className="font-mono text-xs font-semibold uppercase tracking-widest text-inverse-primary mb-3.5">
               Pháp lý &amp; Hỗ trợ
             </div>
             <ul className="space-y-2.5 text-sm text-white/75 mb-4">
@@ -114,10 +114,10 @@ export default function Footer() {
               </li>
             </ul>
             <a
-              className="font-mono text-xs font-semibold text-blue-electric hover:underline inline-flex items-center gap-1.5 break-all"
+              className="font-mono text-xs font-semibold text-inverse-primary hover:underline inline-flex items-center gap-1.5 break-all"
               href={`mailto:${SUPPORT_EMAIL}`}
               dangerouslySetInnerHTML={{
-                __html: `<span class="material-symbols-outlined text-[15px]">mail</span><!--email_off-->${SUPPORT_EMAIL}<!--/email_off-->`,
+                __html: `<span aria-hidden="true" class="material-symbols-outlined text-[15px]">mail</span><!--email_off-->${SUPPORT_EMAIL}<!--/email_off-->`,
               }}
             />
           </div>

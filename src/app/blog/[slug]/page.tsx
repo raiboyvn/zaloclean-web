@@ -243,7 +243,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                   }`}
                 >
                   <div className="flex items-start gap-2.5">
-                    <span
+                    <span aria-hidden="true"
                       className={`material-symbols-outlined text-[18px] shrink-0 mt-0.5 ${
                         section.callout.type === "warning" ? "text-[#DC2626]" : "text-blue-electric"
                       }`}
@@ -261,7 +261,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         {/* Soft CTA (Midnight Navy) */}
         <div className="mt-12 p-7 sm:p-8 bg-midnight text-white hairline-all-dark flex flex-col sm:flex-row sm:items-center justify-between gap-6">
           <div>
-            <span className="font-mono text-[11px] uppercase tracking-widest text-blue-electric font-semibold">
+            <span className="font-mono text-xs uppercase tracking-widest text-inverse-primary font-semibold">
               ZALO CLEAN BY VUVINA
             </span>
             <h3 className="font-heading text-xl font-bold text-white mt-1 mb-2">
@@ -276,7 +276,7 @@ export default async function BlogPostPage({ params }: PageProps) {
               href="/download"
               className="inline-flex items-center justify-center gap-2 px-5 py-3.5 bg-blue-electric hover:bg-secondary-container text-white font-heading text-xs uppercase tracking-widest font-semibold btn-offset-hover whitespace-nowrap"
             >
-              <span className="material-symbols-outlined text-[16px]">download</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-[16px]">download</span>
               <span>Tải cho Windows</span>
             </Link>
             <Link
@@ -302,7 +302,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                   className="card-arch p-5 hairline-all bg-surface-container-lowest group flex flex-col justify-between"
                 >
                   <div>
-                    <span className="font-mono text-[11px] uppercase tracking-wider font-semibold text-blue-electric block mb-1.5">
+                    <span className="font-mono text-xs uppercase tracking-wider font-semibold text-blue-electric block mb-1.5">
                       {rel.category}
                     </span>
                     <h4 className="font-heading text-base font-bold text-ink-black group-hover:text-blue-electric transition-colors leading-snug">

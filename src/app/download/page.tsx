@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+import MobileShareCta from "../components/MobileShareCta";
 import { APP_TAG, APP_VERSION, DOWNLOAD_URL, INSTALLER_NAME, INSTALLER_SIZE, SUPPORT_EMAIL } from "@/lib/release";
 
 export const metadata: Metadata = {
@@ -101,12 +102,13 @@ export default function DownloadPage() {
               Quét và xem trước dữ liệu Zalo PC miễn phí. Kiểm tra kết quả, chọn phạm vi cần dọn và làm theo hướng dẫn trước khi xác nhận.
             </p>
 
+            <MobileShareCta className="mt-7" />
             <div className="mt-7 flex flex-col sm:flex-row sm:items-center gap-4">
               <a
                 href={DOWNLOAD_URL}
-                className="inline-flex items-center justify-center gap-2.5 bg-ink-black hover:bg-midnight text-white px-6 py-4 font-heading text-xs uppercase tracking-widest font-semibold btn-offset-hover"
+                className="hidden md:inline-flex items-center justify-center gap-2.5 bg-ink-black hover:bg-midnight text-white px-6 py-4 font-heading text-xs uppercase tracking-widest font-semibold btn-offset-hover"
               >
-                <span className="material-symbols-outlined text-[18px]">download</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-[18px]">download</span>
                 <span>Tải Zalo Clean cho Windows x64</span>
               </a>
               <div className="font-mono text-xs text-outline">
@@ -164,7 +166,7 @@ export default function DownloadPage() {
             className="scroll-mt-24 bg-warm-paper hairline-all p-6 sm:p-8"
           >
             <div className="flex items-center gap-2 mb-1.5">
-              <span className="material-symbols-outlined text-blue-electric text-[18px]">info</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-blue-electric text-[18px]">info</span>
               <p className="font-mono text-xs font-semibold uppercase tracking-widest text-blue-electric">
                 LƯU Ý KHI CÀI ĐẶT
               </p>
@@ -177,7 +179,7 @@ export default function DownloadPage() {
             </p>
             <ol className="mt-4 space-y-2.5 text-sm text-on-surface-variant">
               <li className="flex items-start gap-2.5">
-                <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center bg-ink-black text-white font-mono text-[11px] font-bold mt-0.5">
+                <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center bg-ink-black text-white font-mono text-xs font-bold mt-0.5">
                   1
                 </span>
                 <span>
@@ -185,7 +187,7 @@ export default function DownloadPage() {
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
-                <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center bg-ink-black text-white font-mono text-[11px] font-bold mt-0.5">
+                <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center bg-ink-black text-white font-mono text-xs font-bold mt-0.5">
                   2
                 </span>
                 <span>
@@ -194,7 +196,7 @@ export default function DownloadPage() {
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
-                <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center bg-ink-black text-white font-mono text-[11px] font-bold mt-0.5">
+                <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center bg-ink-black text-white font-mono text-xs font-bold mt-0.5">
                   3
                 </span>
                 <span>
@@ -223,14 +225,14 @@ export default function DownloadPage() {
                   className="w-full h-auto object-contain mx-auto max-w-[340px]"
                 />
               </div>
-              <p className="text-center font-mono text-[11px] text-outline mt-2">
+              <p className="text-center font-mono text-xs text-outline mt-2">
                 Hình minh họa thao tác trên Windows
               </p>
             </div>
 
             <div className="mt-5 pt-4 hairline-t flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 text-xs sm:text-sm text-on-surface-variant">
               <div className="flex items-center gap-1.5 font-medium text-ink-black">
-                <span className="material-symbols-outlined text-[16px] text-blue-electric">
+                <span aria-hidden="true" className="material-symbols-outlined text-[16px] text-blue-electric">
                   check_circle
                 </span>
                 <span>Không cần tắt Windows Defender hay SmartScreen.</span>
@@ -242,7 +244,7 @@ export default function DownloadPage() {
                 className="inline-flex items-center gap-1 text-blue-electric hover:underline font-medium"
               >
                 <span>Tìm hiểu thêm từ Microsoft</span>
-                <span className="material-symbols-outlined text-[14px]">open_in_new</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-[14px]">open_in_new</span>
               </a>
             </div>
           </section>
@@ -315,7 +317,7 @@ export default function DownloadPage() {
                 >
                   <summary className="flex items-center justify-between cursor-pointer font-heading text-base font-bold text-ink-black gap-4">
                     <span>{faq.question}</span>
-                    <span className="material-symbols-outlined text-blue-electric group-open:rotate-180 transition-transform shrink-0">
+                    <span aria-hidden="true" className="material-symbols-outlined text-blue-electric group-open:rotate-180 transition-transform shrink-0">
                       expand_more
                     </span>
                   </summary>
@@ -327,7 +329,7 @@ export default function DownloadPage() {
 
           {/* Support Callout (Midnight Navy) */}
           <section className="bg-midnight text-white p-6 sm:p-8 hairline-all-dark">
-            <span className="font-mono text-xs uppercase tracking-widest text-blue-electric font-semibold">
+            <span className="font-mono text-xs uppercase tracking-widest text-inverse-primary font-semibold">
               HỖ TRỢ KỸ THUẬT
             </span>
             <h2 className="font-heading text-xl sm:text-2xl font-bold mt-1">
@@ -337,7 +339,7 @@ export default function DownloadPage() {
               Gửi câu hỏi tới{" "}
               <a
                 href={`mailto:${SUPPORT_EMAIL}`}
-                className="font-mono font-semibold text-blue-electric hover:underline break-all"
+                className="font-mono font-semibold text-inverse-primary hover:underline break-all"
               >
                 {SUPPORT_EMAIL}
               </a>
