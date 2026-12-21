@@ -9,14 +9,14 @@ import { absoluteUrl, BRAND_ID, faqPageJsonLd, organizationRef, SOFTWARE_ID } fr
 export const metadata: Metadata = {
   title: "Zalo Clean — Phần mềm dọn dẹp Zalo PC, giải phóng dung lượng ổ C",
   description:
-    "Tiện ích quét, xem trước và dọn dẹp dữ liệu Zalo PC trực tiếp trên máy tính Windows. Dọn dung lượng Zalo máy tính và giải phóng ổ C an toàn.",
+    "Phần mềm quét và dọn dữ liệu Zalo PC trên Windows: dọn miễn phí bộ nhớ tạm, ảnh xem trước, bản Zalo cũ; dọn sâu ảnh, video, file cũ theo tháng. Không đọc tin nhắn, giải phóng ổ C an toàn.",
   alternates: {
     canonical: "https://zaloclean.com/",
   },
   openGraph: {
     title: "Zalo Clean — Phần mềm dọn dẹp Zalo PC, giải phóng dung lượng ổ C",
     description:
-      "Tiện ích quét, xem trước và dọn dẹp dữ liệu Zalo PC trực tiếp trên máy tính Windows. Dọn dung lượng Zalo máy tính và giải phóng ổ C an toàn.",
+      "Phần mềm quét và dọn dữ liệu Zalo PC trên Windows: dọn miễn phí bộ nhớ tạm, ảnh xem trước, bản Zalo cũ; dọn sâu ảnh, video, file cũ theo tháng. Không đọc tin nhắn, giải phóng ổ C an toàn.",
     url: "https://zaloclean.com/",
     siteName: "Zalo Clean",
     locale: "vi_VN",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Zalo Clean — Phần mềm dọn dẹp Zalo PC, giải phóng dung lượng ổ C",
     description:
-      "Tiện ích quét, xem trước và dọn dẹp dữ liệu Zalo PC trực tiếp trên máy tính Windows. Dọn dung lượng Zalo máy tính và giải phóng ổ C an toàn.",
+      "Phần mềm quét và dọn dữ liệu Zalo PC trên Windows: dọn miễn phí bộ nhớ tạm, ảnh xem trước, bản Zalo cũ; dọn sâu ảnh, video, file cũ theo tháng. Không đọc tin nhắn, giải phóng ổ C an toàn.",
     images: ["/images/og-cover.png"],
   },
   robots: {
@@ -74,7 +74,20 @@ const jsonLd = {
         url: absoluteUrl("/#pricing"),
       })),
       description:
-        "Tiện ích tối ưu hóa bộ nhớ và dọn dẹp dung lượng Zalo PC trên hệ điều hành Windows, quét và dọn dữ liệu trực tiếp trên máy.",
+        "Phần mềm Windows quét và dọn dữ liệu Zalo PC trực tiếp trên máy: dọn miễn phí bộ nhớ tạm, nhật ký lỗi, ảnh xem trước, bản Zalo cũ; có license thì dọn ảnh, video, tin nhắn thoại, file đã nhận theo mốc tháng và tài khoản Zalo không còn dùng. Không đọc tin nhắn, không sửa cơ sở dữ liệu Zalo, chỉ dọn khi Zalo đã thoát.",
+      featureList: [
+        "Quét dung lượng Zalo PC theo loại dữ liệu và theo tháng",
+        "Danh sách file lớn nhất",
+        "Dọn miễn phí: bộ nhớ tạm, nhật ký lỗi, ảnh xem trước, gói cập nhật và bản Zalo cũ",
+        "Dọn ảnh, video, tin nhắn thoại, file đã nhận, giữ lại 3, 6, 12 hoặc 24 tháng gần nhất",
+        "Dọn ảnh, video bị lưu hai lần",
+        "Dọn tài khoản Zalo khác không còn dùng trên máy, chọn từng tài khoản",
+        "Xoá hẳn hoặc đưa vào Thùng rác Windows",
+        "Không dọn khi Zalo đang mở",
+      ],
+      isAccessibleForFree: true,
+      releaseNotes: absoluteUrl("/download/"),
+      datePublished: "2026-12-21",
     },
     faqPageJsonLd("/", homeFaqs),
   ],

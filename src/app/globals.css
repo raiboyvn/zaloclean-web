@@ -39,10 +39,10 @@
   --color-outline: #6B6C72;
   --color-outline-variant: #C6C6CD;
 
-  --font-heading: var(--font-space-grotesk), "Space Grotesk", "Segoe UI", sans-serif;
-  --font-display: var(--font-space-grotesk), "Space Grotesk", "Segoe UI", sans-serif;
-  --font-body: var(--font-be-vietnam-pro), "Be Vietnam Pro", "Segoe UI", sans-serif;
-  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-heading: "Space Grotesk", "Segoe UI", sans-serif;
+  --font-display: "Space Grotesk", "Segoe UI", sans-serif;
+  --font-body: "Be Vietnam Pro", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   --spacing-space-xs: 0.25rem;
   --spacing-space-sm: 0.5rem;

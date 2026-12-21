@@ -42,3 +42,19 @@ export const pricingTiers = [
     ],
   },
 ];
+
+// Khớp màn Bản quyền trong app (src/renderer/screens/License.tsx của repo zaloclean).
+export const freeFeatures = [
+  "Quét toàn bộ dữ liệu Zalo PC, biểu đồ theo tháng, danh sách file lớn nhất",
+  "Bộ nhớ tạm, nhật ký lỗi của Zalo",
+  "Ảnh xem trước (bản thu nhỏ Zalo tự tạo)",
+  "Gói cập nhật và bản Zalo cũ còn sót lại",
+];
+
+export const paidFeatures = [
+  "Mọi mục của bản miễn phí",
+  "Ảnh, video, tin nhắn thoại đã gửi và nhận, giữ lại 3–24 tháng gần nhất",
+  "File đã nhận qua Zalo, theo mốc tháng",
+  "Ảnh, video bị lưu hai lần",
+  "Tài khoản Zalo khác không còn dùng trên máy, chọn từng tài khoản",
+];

@@ -1,38 +1,25 @@
 import type { Metadata } from "next";
-import { Be_Vietnam_Pro, JetBrains_Mono, Space_Grotesk } from "next/font/google";
+// Font tự lưu trong repo (gói @fontsource), không tải từ Google lúc build:
+// build Cloudflare Pages từng hỏng khi không lấy được Google Fonts.
+import "@fontsource/be-vietnam-pro/400.css";
+import "@fontsource/be-vietnam-pro/500.css";
+import "@fontsource/be-vietnam-pro/600.css";
+import "@fontsource/be-vietnam-pro/700.css";
+import "@fontsource/space-grotesk/500.css";
+import "@fontsource/space-grotesk/600.css";
+import "@fontsource/space-grotesk/700.css";
+import "@fontsource/jetbrains-mono/400.css";
+import "@fontsource/jetbrains-mono/500.css";
+import "@fontsource/jetbrains-mono/600.css";
 import "./globals.css";
 import JsonLd from "./components/JsonLd";
 import { siteJsonLd } from "@/lib/seo";
-
-const beVietnamPro = Be_Vietnam_Pro({
-  subsets: ["vietnamese", "latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-  variable: "--font-be-vietnam-pro",
-  fallback: ["Segoe UI", "Arial", "sans-serif"],
-});
-
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["vietnamese", "latin"],
-  weight: ["500", "600", "700"],
-  display: "swap",
-  variable: "--font-space-grotesk",
-  fallback: ["Segoe UI", "Arial", "sans-serif"],
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["vietnamese", "latin"],
-  weight: ["400", "500", "600"],
-  display: "swap",
-  variable: "--font-jetbrains-mono",
-  fallback: ["Consolas", "monospace"],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://zaloclean.com"),
   title: "Zalo Clean by VUVINA — Dọn Zalo PC gọn hơn, an toàn hơn",
   description:
-    "Tiện ích quét, xem trước và dọn dữ liệu Zalo PC trực tiếp trên máy tính Windows. Bảo vệ tin nhắn, giải phóng dung lượng ổ C.",
+    "Phần mềm quét và dọn dữ liệu Zalo PC trực tiếp trên máy tính Windows. Không đọc tin nhắn, giải phóng dung lượng ổ C.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
@@ -61,10 +48,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="vi"
-      className={`${beVietnamPro.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
-    >
+    <html lang="vi">
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />

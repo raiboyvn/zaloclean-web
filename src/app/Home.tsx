@@ -7,7 +7,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import MobileShareCta from "./components/MobileShareCta";
 import { homeFaqs } from "@/data/faqs";
-import { pricingTiers } from "@/data/pricing";
+import { freeFeatures, paidFeatures, pricingTiers } from "@/data/pricing";
 import { APP_TAG, INSTALLER_SIZE } from "@/lib/release";
 
 export default function Home() {
@@ -53,7 +53,7 @@ export default function Home() {
                   An toàn hơn<span className="text-blue-electric">.</span>
                 </h1>
                 <p className="text-base sm:text-lg text-on-surface-variant max-w-2xl leading-relaxed">
-                  Quét dung lượng cache và xem trước dữ liệu media (ảnh, video, âm thanh) Zalo PC trực tiếp trên máy tính Windows. Giải phóng từ vài GB đến hàng chục GB media tùy dữ liệu trên máy.
+                  Quét dữ liệu Zalo PC trên máy tính Windows, xem dung lượng theo từng mục và theo tháng. Dọn miễn phí bộ nhớ tạm, ảnh xem trước và bản Zalo cũ; có bản quyền thì dọn thêm ảnh, video, file đã nhận từ lâu và tài khoản Zalo không còn dùng.
                 </p>
               </div>
               <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">
@@ -104,10 +104,10 @@ export default function Home() {
                   </span>
                 </div>
                 <h2 className="font-heading text-lg font-bold text-ink-black mb-1.5">
-                  Chọn đúng media &amp; mốc thời gian
+                  Chọn đúng mục &amp; mốc tháng
                 </h2>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  Phân loại Ảnh, Video &amp; Âm thanh theo mốc 30 ngày, 90 ngày, 1 năm và xem dung lượng ước tính trước khi dọn.
+                  Xem dung lượng từng mục trước khi dọn. Ảnh, video và file đã nhận: chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất cho riêng từng mục.
                 </p>
               </div>
               <div className="p-6 lg:p-7 hover:bg-warm-paper transition-colors">
@@ -118,10 +118,10 @@ export default function Home() {
                   </span>
                 </div>
                 <h2 className="font-heading text-lg font-bold text-ink-black mb-1.5">
-                  Quét miễn phí · Dùng offline
+                  Dọn cơ bản miễn phí · Dùng offline
                 </h2>
                 <p className="text-sm text-on-surface-variant leading-relaxed">
-                  Tải và quét xem trước miễn phí. Mua license 1 lần qua VietQR, tự động kích hoạt ngay trong ứng dụng.
+                  Quét và dọn cơ bản không mất phí. Mua license 1 lần qua VietQR để mở phần dọn sâu, kích hoạt ngay trong ứng dụng.
                 </p>
               </div>
             </div>
@@ -139,16 +139,16 @@ export default function Home() {
                 <div className="border-t border-outline-variant/30 bg-surface-container-lowest">
                   <Image
                     src="/images/zalo-clean-app.png"
-                    alt="Ảnh chụp thực tế giao diện ứng dụng Zalo Clean trên Windows"
-                    width={1768}
-                    height={1248}
+                    alt="Giao diện Zalo Clean 1.0 trên Windows: dung lượng Zalo PC đang chiếm, phần sẽ dọn và danh sách mục dọn"
+                    width={2172}
+                    height={1314}
                     priority
                     className="w-full h-auto object-contain block"
                   />
                 </div>
               </div>
               <p className="text-center font-mono text-xs text-outline mt-3">
-                Ảnh chụp thực tế giao diện ứng dụng Zalo Clean trên Windows
+                Giao diện Zalo Clean {APP_TAG} trên Windows (số liệu minh hoạ)
               </p>
             </div>
           </div>
@@ -181,7 +181,7 @@ export default function Home() {
                     Quét nhanh &amp; An toàn
                   </h3>
                   <p className="text-sm text-on-surface-variant leading-relaxed">
-                    Tự động tìm kiếm và thống kê dung lượng media (ảnh, video, âm thanh) cùng bộ nhớ cache Zalo PC trên Windows mà không ảnh hưởng đến ứng dụng.
+                    Quét một lần toàn bộ dữ liệu Zalo PC: ảnh, video, tin nhắn thoại, file đã nhận, bộ nhớ tạm, bản Zalo cũ. Có biểu đồ theo tháng và danh sách file lớn nhất.
                   </p>
                 </div>
               </div>
@@ -192,10 +192,10 @@ export default function Home() {
                     <span aria-hidden="true" className="material-symbols-outlined text-[24px]">preview</span>
                   </div>
                   <h3 className="font-heading text-xl font-bold text-ink-black mb-2.5">
-                    Xem trước theo media &amp; thời gian
+                    Xem trước theo mục &amp; tháng
                   </h3>
                   <p className="text-sm text-on-surface-variant leading-relaxed">
-                    Phân loại rõ ràng theo Hình ảnh, Video &amp; Âm thanh; chọn mốc thời gian giữ lại (30 ngày, 90 ngày, 1 năm...) và xem dung lượng ước tính có thể dọn.
+                    Mỗi mục ghi rõ sẽ dọn gì và dung lượng ước tính. Mục theo thời gian ghi thẳng mốc, ví dụ dọn những file từ trước tháng 07/2026.
                   </p>
                 </div>
               </div>
@@ -206,10 +206,10 @@ export default function Home() {
                     <span aria-hidden="true" className="material-symbols-outlined text-[24px]">restore_from_trash</span>
                   </div>
                   <h3 className="font-heading text-xl font-bold text-ink-black mb-2.5">
-                    Dọn nhanh hoặc Dọn an toàn
+                    Xoá hẳn hoặc Đưa vào Thùng rác
                   </h3>
                   <p className="text-sm text-on-surface-variant leading-relaxed">
-                    Linh hoạt chọn xóa trực tiếp để giải phóng ổ cứng ngay lập tức, hoặc chuyển vào Thùng rác Windows để giữ cơ hội khôi phục khi cần.
+                    Xoá hẳn để ổ đĩa trống ngay, hoặc đưa vào Thùng rác Windows để còn lấy lại được khi cần.
                   </p>
                 </div>
               </div>
@@ -230,7 +230,7 @@ export default function Home() {
                 </h2>
               </div>
               <p className="text-sm text-on-surface-variant max-w-md">
-                Quét dung lượng, xem kết quả theo nhóm dữ liệu và chọn chế độ dọn phù hợp. Bạn luôn xác nhận trước khi bắt đầu dọn.
+                Quét dung lượng, chọn mục cần dọn và cách dọn. Bạn luôn xác nhận trước khi dọn.
               </p>
             </div>
 
@@ -239,19 +239,19 @@ export default function Home() {
                 {
                   num: "01",
                   title: "Quét dung lượng đang chiếm",
-                  body: "Kiểm tra dung lượng dữ liệu media và bộ nhớ cache Zalo PC trên máy tính Windows.",
+                  body: "Xem Zalo PC đang chiếm bao nhiêu, chia theo loại dữ liệu và theo tháng.",
                   tag: "QUÉT MIỄN PHÍ",
                 },
                 {
                   num: "02",
-                  title: "Xem trước theo nhóm dữ liệu",
-                  body: "Chọn ảnh hoặc video & âm thanh cùng mốc thời gian giữ lại; xem dung lượng ước tính có thể dọn.",
+                  title: "Chọn mục cần dọn",
+                  body: "Tích các mục muốn dọn, chọn số tháng giữ lại cho từng mục; dung lượng ước tính cập nhật ngay.",
                   tag: "KHÔNG CHẠM TIN NHẮN",
                 },
                 {
                   num: "03",
-                  title: "Chọn dọn nhanh hoặc an toàn",
-                  body: "Dọn nhanh để xóa trực tiếp hoặc Dọn an toàn để chuyển media đã chọn vào Thùng rác Windows.",
+                  title: "Thoát Zalo rồi xác nhận",
+                  body: "Thoát hẳn Zalo PC, chọn Xoá hẳn hoặc Đưa vào Thùng rác rồi bấm Dọn ngay. Zalo Clean tự nhận ra khi Zalo đã thoát.",
                   tag: "XÁC NHẬN TRƯỚC KHI DỌN",
                 },
               ].map((step) => (
@@ -289,7 +289,7 @@ export default function Home() {
                     Xem trước rồi mới quyết định
                   </div>
                   <div className="text-xs sm:text-sm text-on-surface-variant">
-                    Xem dung lượng ước tính theo từng nhóm media trước khi bạn quyết định dọn.
+                    Xem dung lượng ước tính từng mục trước khi bạn quyết định dọn.
                   </div>
                 </div>
               </div>
@@ -297,7 +297,7 @@ export default function Home() {
                 href="/download"
                 className="inline-flex items-center gap-2 font-heading text-xs uppercase tracking-widest font-semibold text-blue-electric hover:text-secondary-container shrink-0"
               >
-                <span>Trải nghiệm quét thử miễn phí</span>
+                <span>Tải và quét miễn phí</span>
                 <span aria-hidden="true" className="material-symbols-outlined text-[16px]">arrow_forward</span>
               </Link>
             </div>
@@ -315,7 +315,7 @@ export default function Home() {
                 Chọn cách dọn phù hợp với bạn
               </h2>
               <p className="text-sm text-on-surface-variant">
-                Zalo Clean mang đến 2 phương thức dọn dẹp linh hoạt tùy theo mức độ quan trọng của tệp dữ liệu.
+                Zalo Clean có 2 cách dọn, bạn chọn ở bước xác nhận trước khi dọn.
               </p>
             </div>
 
@@ -328,32 +328,32 @@ export default function Home() {
                       PHƯƠNG THỨC 01
                     </span>
                     <span className="px-2.5 py-1 bg-ink-black text-white font-mono text-xs uppercase tracking-wider font-semibold">
-                      Giải phóng ngay
+                      Ổ đĩa trống ngay
                     </span>
                   </div>
                   <h3 className="font-heading text-2xl font-bold text-ink-black mb-3 flex items-center gap-2">
                     <span aria-hidden="true" className="material-symbols-outlined text-blue-electric">bolt</span>
-                    Dọn nhanh
+                    Xoá hẳn
                   </h3>
                   <p className="text-sm text-on-surface-variant mb-5 leading-relaxed">
-                    Xóa vĩnh viễn ảnh, video và âm thanh đã chọn theo mốc thời gian để giải phóng dung lượng ổ đĩa ngay lập tức.
+                    Xoá vĩnh viễn những mục đã chọn, ổ đĩa trống ngay sau khi dọn.
                   </p>
                   <ul className="space-y-2.5 border-t border-outline-variant/40 pt-4 text-sm text-on-surface-variant">
                     <li className="flex items-start gap-2.5">
                       <span aria-hidden="true" className="material-symbols-outlined text-blue-electric text-[18px]">
                         check_circle
                       </span>
-                      <span>Chỉ dọn đúng nhóm media bạn đã chọn.</span>
+                      <span>Chỉ dọn đúng những mục bạn đã tích.</span>
                     </li>
                     <li className="flex items-start gap-2.5">
                       <span aria-hidden="true" className="material-symbols-outlined text-blue-electric text-[18px]">
                         check_circle
                       </span>
-                      <span>Không chuyển qua Thùng rác, giải phóng ổ C ngay.</span>
+                      <span>Không qua Thùng rác, ổ C trống ngay.</span>
                     </li>
                     <li className="flex items-start gap-2.5 text-outline">
                       <span aria-hidden="true" className="material-symbols-outlined text-outline text-[18px]">info</span>
-                      <span>Không thể khôi phục từ Thùng rác sau khi dọn.</span>
+                      <span>Không lấy lại được sau khi dọn.</span>
                     </li>
                   </ul>
                 </div>
@@ -370,37 +370,37 @@ export default function Home() {
                       PHƯƠNG THỨC 02
                     </span>
                     <span className="px-2.5 py-1 bg-blue-electric/10 border border-blue-electric/30 text-secondary-container font-mono text-xs uppercase tracking-wider font-semibold">
-                      Có thể khôi phục
+                      Lấy lại được
                     </span>
                   </div>
                   <h3 className="font-heading text-2xl font-bold text-ink-black mb-3 flex items-center gap-2">
                     <span aria-hidden="true" className="material-symbols-outlined text-ink-black">security</span>
-                    Dọn an toàn
+                    Đưa vào Thùng rác
                   </h3>
                   <p className="text-sm text-on-surface-variant mb-5 leading-relaxed">
-                    Chuyển media đã chọn vào Thùng rác Windows thay vì xóa vĩnh viễn để bạn giữ cơ hội khôi phục.
+                    Chuyển những mục đã chọn vào Thùng rác Windows thay vì xoá vĩnh viễn, để bạn còn lấy lại được.
                   </p>
                   <ul className="space-y-2.5 border-t border-outline-variant/40 pt-4 text-sm text-on-surface-variant">
                     <li className="flex items-start gap-2.5">
                       <span aria-hidden="true" className="material-symbols-outlined text-blue-electric text-[18px]">
                         check_circle
                       </span>
-                      <span>Có thể khôi phục các tệp còn trong Thùng rác Windows.</span>
+                      <span>Lấy lại được các file còn trong Thùng rác Windows.</span>
                     </li>
                     <li className="flex items-start gap-2.5">
                       <span aria-hidden="true" className="material-symbols-outlined text-blue-electric text-[18px]">
                         check_circle
                       </span>
-                      <span>Dung lượng ổ đĩa được giải phóng khi bạn làm trống Thùng rác.</span>
+                      <span>Ổ đĩa chỉ trống sau khi bạn dọn Thùng rác.</span>
                     </li>
                     <li className="flex items-start gap-2.5 text-outline">
                       <span aria-hidden="true" className="material-symbols-outlined text-outline text-[18px]">info</span>
-                      <span>Sau khi làm trống Thùng rác, không thể khôi phục từ đó.</span>
+                      <span>Sau khi dọn Thùng rác thì không lấy lại được nữa.</span>
                     </li>
                   </ul>
                 </div>
                 <div className="mt-6 pt-4 hairline-t font-mono text-xs text-on-surface-variant">
-                  Dành cho: Khi bạn muốn giữ thêm lớp dự phòng trước khi xóa hẳn.
+                  Dành cho: Khi bạn muốn giữ thêm một lớp dự phòng trước khi xoá hẳn.
                 </div>
               </div>
             </div>
@@ -418,8 +418,32 @@ export default function Home() {
                 License trọn đời — Mua một lần, dùng vĩnh viễn
               </h2>
               <p className="text-sm text-on-surface-variant">
-                Không phí gia hạn định kỳ hàng tháng hay hàng năm. Kích hoạt tự động qua VietQR ngay trong ứng dụng.
+                Phần dọn cơ bản luôn miễn phí. License mở phần dọn sâu, không phí gia hạn hàng tháng hay hàng năm, kích hoạt tự động qua VietQR ngay trong ứng dụng.
               </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+              {[
+                { title: "Miễn phí, không cần license", kicker: "BẢN MIỄN PHÍ", items: freeFeatures },
+                { title: "Có license: dọn sâu", kicker: "BẢN ĐẦY ĐỦ", items: paidFeatures },
+              ].map((col) => (
+                <div key={col.kicker} className="bg-surface-container-lowest hairline-all p-6">
+                  <span className="font-mono text-xs uppercase tracking-widest text-blue-electric font-semibold">
+                    {col.kicker}
+                  </span>
+                  <h3 className="font-heading text-xl font-bold text-ink-black mt-1 mb-4">{col.title}</h3>
+                  <ul className="space-y-2.5 text-sm text-on-surface-variant">
+                    {col.items.map((item) => (
+                      <li key={item} className="flex items-start gap-2.5">
+                        <span aria-hidden="true" className="material-symbols-outlined text-blue-electric text-[18px]">
+                          check
+                        </span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
@@ -550,7 +574,7 @@ export default function Home() {
                   <strong className="block font-mono text-xs text-blue-electric mb-1.5">
                     02 // MỞ KÍCH HOẠT
                   </strong>
-                  Mở ứng dụng, nhấn <strong className="text-ink-black">&quot;Kích hoạt bản quyền&quot;</strong> ở góc trên hoặc sau khi quét dữ liệu.
+                  Mở ứng dụng, bấm <strong className="text-ink-black">&quot;Nâng cấp&quot;</strong> ở cột bên trái rồi chọn <strong className="text-ink-black">&quot;Mua bản quyền&quot;</strong>.
                 </li>
                 <li className="bg-warm-paper hairline-all p-4">
                   <strong className="block font-mono text-xs text-blue-electric mb-1.5">
@@ -559,8 +583,8 @@ export default function Home() {
                   Chọn gói{" "}
                   <strong className="text-ink-black">
                     {selectedTier.title} ({selectedTier.price})
-                  </strong>{" "}
-                  và quét mã bằng ứng dụng ngân hàng.
+                  </strong>
+                  , nhập email nhận mã rồi quét mã bằng ứng dụng ngân hàng.
                 </li>
                 <li className="bg-warm-paper hairline-all p-4">
                   <strong className="block font-mono text-xs text-blue-electric mb-1.5">
@@ -572,7 +596,7 @@ export default function Home() {
 
               <div className="mt-6 pt-5 hairline-t flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <span className="text-xs text-outline">
-                  Chưa có ứng dụng trên máy? Quét &amp; xem trước miễn phí trước khi mua.
+                  Chưa có ứng dụng trên máy? Tải về quét và dọn cơ bản miễn phí trước khi mua.
                 </span>
                 <Link
                   href="/download"
@@ -601,7 +625,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
               <div className="p-7 hairline-all-dark bg-white/5">
                 <div className="font-mono text-xs text-inverse-primary mb-2.5">01 // LOCAL ONLY</div>
                 <h3 className="font-heading text-xl font-bold mb-2">Dữ liệu xử lý trên máy</h3>
@@ -617,7 +641,14 @@ export default function Home() {
                 </p>
               </div>
               <div className="p-7 hairline-all-dark bg-white/5">
-                <div className="font-mono text-xs text-inverse-primary mb-2.5">03 // OFFLINE READY</div>
+                <div className="font-mono text-xs text-inverse-primary mb-2.5">03 // SAFE DELETE</div>
+                <h3 className="font-heading text-xl font-bold mb-2">Chỉ xoá đúng chỗ</h3>
+                <p className="text-sm text-white/75 leading-relaxed">
+                  Không dọn khi Zalo đang mở. Chỉ xoá trong thư mục dữ liệu Zalo, kiểm tra lại từng file ngay trước khi xoá. Không sửa cơ sở dữ liệu tin nhắn; tài khoản đang dùng và thư mục Zalo Received Files không bao giờ bị dọn.
+                </p>
+              </div>
+              <div className="p-7 hairline-all-dark bg-white/5">
+                <div className="font-mono text-xs text-inverse-primary mb-2.5">04 // OFFLINE READY</div>
                 <h3 className="font-heading text-xl font-bold mb-2">Sử dụng hoàn toàn Offline</h3>
                 <p className="text-sm text-white/75 leading-relaxed">
                   Sau khi kích hoạt bản quyền, ứng dụng có thể tiếp tục quét và dọn offline mà không cần duy trì kết nối Internet.
@@ -676,7 +707,7 @@ export default function Home() {
               </h2>
               <p className="text-sm sm:text-base text-on-surface-variant leading-relaxed">
                 Dung lượng {INSTALLER_SIZE} · Dành cho Windows 10 &amp; 11{" "}
-                <span className="whitespace-nowrap">(64-bit)</span> · Quét và xem trước miễn phí.
+                <span className="whitespace-nowrap">(64-bit)</span> · Quét và dọn cơ bản miễn phí.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 shrink-0">

@@ -11,12 +11,12 @@ import { APP_TAG, APP_VERSION, DOWNLOAD_URL, INSTALLER_NAME, INSTALLER_SIZE, SUP
 export const metadata: Metadata = {
   title: "Tải Zalo Clean cho Windows — Phần mềm dọn dẹp Zalo PC an toàn",
   description:
-    "Tải Zalo Clean cho Windows 10/11 x64. Phần mềm dọn dẹp Zalo PC, hỗ trợ quét và xem trước miễn phí, dọn dung lượng Zalo máy tính và giải phóng ổ C an toàn.",
+    "Tải Zalo Clean 1.0 cho Windows 10/11 x64. Phần mềm dọn dẹp Zalo PC: quét và dọn cơ bản miễn phí, dọn sâu ảnh, video, file cũ theo tháng, giải phóng ổ C an toàn.",
   alternates: { canonical: "https://zaloclean.com/download/" },
   openGraph: {
     title: "Tải Zalo Clean cho Windows — Phần mềm dọn dẹp Zalo PC an toàn",
     description:
-      "Tải Zalo Clean cho Windows 10/11 x64. Phần mềm dọn dẹp Zalo PC, hỗ trợ quét và xem trước miễn phí, dọn dung lượng Zalo máy tính và giải phóng ổ C an toàn.",
+      "Tải Zalo Clean 1.0 cho Windows 10/11 x64. Phần mềm dọn dẹp Zalo PC: quét và dọn cơ bản miễn phí, dọn sâu ảnh, video, file cũ theo tháng, giải phóng ổ C an toàn.",
     url: "https://zaloclean.com/download/",
     siteName: "Zalo Clean",
     locale: "vi_VN",
@@ -44,19 +44,19 @@ const installationSteps = [
 const usageSteps = [
   {
     title: "Quét dữ liệu",
-    text: "Mở Zalo Clean và bắt đầu quét để kiểm tra dung lượng media và bộ nhớ cache Zalo PC trên máy.",
+    text: "Mở Zalo Clean và bấm quét. Ứng dụng cho biết Zalo PC đang chiếm bao nhiêu, chia theo loại dữ liệu và theo tháng.",
   },
   {
-    title: "Xem trước kết quả",
-    text: "Xem kết quả quét và dung lượng ước tính. Quét và xem trước miễn phí giúp bạn kiểm tra trước khi quyết định dọn.",
+    title: "Chọn mục cần dọn",
+    text: "Tích các mục muốn dọn. Ảnh, video và file đã nhận: chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất cho từng mục. Dung lượng ước tính cập nhật ngay.",
   },
   {
-    title: "Chọn dữ liệu cần dọn",
-    text: "Chọn nhóm dữ liệu (Ảnh, Video & Âm thanh) và mốc thời gian giữ lại. Kiểm tra kỹ trước khi xác nhận.",
+    title: "Thoát hẳn Zalo PC",
+    text: "Zalo Clean không dọn khi Zalo đang mở. Thoát hẳn Zalo (cả biểu tượng ở góc dưới màn hình); ứng dụng tự nhận ra khi Zalo đã thoát.",
   },
   {
-    title: "Chọn phương thức dọn",
-    text: "Đọc sự khác nhau giữa Dọn nhanh và Dọn an toàn bên dưới. Dung lượng có thể giải phóng phụ thuộc dữ liệu được chọn và phương thức dọn.",
+    title: "Chọn cách dọn và xác nhận",
+    text: "Chọn Xoá hẳn hoặc Đưa vào Thùng rác (xem khác nhau bên dưới), kiểm tra lại rồi bấm Dọn ngay. Lịch sử dọn được lưu trong ứng dụng.",
   },
 ];
 
@@ -94,7 +94,7 @@ export default function DownloadPage() {
               Tải Zalo Clean cho Windows<span className="text-blue-electric">.</span>
             </h1>
             <p className="mt-4 max-w-2xl text-base sm:text-lg text-on-surface-variant leading-relaxed">
-              Quét và xem trước dữ liệu Zalo PC miễn phí. Kiểm tra kết quả, chọn phạm vi cần dọn và làm theo hướng dẫn trước khi xác nhận.
+              Quét và dọn cơ bản dữ liệu Zalo PC miễn phí. Xem dung lượng từng mục, chọn mục cần dọn và xác nhận trước khi dọn.
             </p>
 
             <MobileShareCta className="mt-7" />
@@ -113,7 +113,7 @@ export default function DownloadPage() {
             </div>
 
             <p className="mt-4 text-xs sm:text-sm text-on-surface-variant">
-              Bản thử nghiệm. Ứng dụng hiện chưa có chữ ký số; hãy đọc hướng dẫn SmartScreen bên dưới trước khi mở bộ cài.
+              Bản chính thức {APP_VERSION}. Ứng dụng hiện chưa có chữ ký số; hãy đọc hướng dẫn SmartScreen bên dưới trước khi mở bộ cài.
             </p>
             <p className="mt-2 max-w-2xl text-xs text-on-surface-variant leading-relaxed">
               {NON_AFFILIATION_NOTICE}
@@ -276,24 +276,24 @@ export default function DownloadPage() {
             <div className="mt-6 grid gap-4 md:grid-cols-2">
               <div className="bg-surface-container-lowest border-2 border-ink-black p-6">
                 <h3 className="font-heading text-lg font-bold text-ink-black">
-                  Dọn nhanh · Xóa trực tiếp
+                  Xoá hẳn
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-on-surface-variant">
-                  Xóa trực tiếp dữ liệu đã chọn, không chuyển qua Thùng rác. Chỉ xác nhận khi bạn đã kiểm tra và chắc chắn không cần giữ lại.
+                  Xoá vĩnh viễn những mục đã chọn, không qua Thùng rác, ổ đĩa trống ngay. Chỉ chọn khi bạn đã kiểm tra và chắc chắn không cần giữ lại.
                 </p>
                 <p className="mt-3 font-mono text-xs font-semibold text-ink-black">
-                  Không thể khôi phục từ Thùng rác sau khi dọn.
+                  Không lấy lại được sau khi dọn.
                 </p>
               </div>
               <div className="bg-surface-container-lowest hairline-all p-6">
                 <h3 className="font-heading text-lg font-bold text-blue-electric">
-                  Dọn an toàn · Thùng rác
+                  Đưa vào Thùng rác
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-on-surface-variant">
-                  Chuyển dữ liệu đã chọn vào Thùng rác Windows. Bạn có thể khôi phục các tệp còn trong Thùng rác trước khi làm trống.
+                  Chuyển những mục đã chọn vào Thùng rác Windows. Bạn lấy lại được các file còn trong Thùng rác.
                 </p>
                 <p className="mt-3 font-mono text-xs font-semibold text-on-surface-variant">
-                  Dung lượng ổ đĩa chỉ được giải phóng sau khi làm trống Thùng rác.
+                  Ổ đĩa chỉ trống sau khi bạn dọn Thùng rác.
                 </p>
               </div>
             </div>
