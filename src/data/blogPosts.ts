@@ -31,6 +31,264 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "zalo-clean-khac-gi-quan-ly-du-lieu-zalo-pc",
+    title: "Zalo Clean khác gì mục Quản lý dữ liệu có sẵn trong Zalo PC?",
+    description:
+      "So sánh mục Quản lý dữ liệu của Zalo PC với Zalo Clean: dọn theo cuộc trò chuyện hay theo mốc tháng, những gì mỗi bên dọn được, khả năng lấy lại và chi phí.",
+    publishedAt: "2026-12-21",
+    author: "Đội ngũ VUVINA",
+    readingTime: "5 phút",
+    category: "Tính năng sản phẩm",
+    content: {
+      lead:
+        "Zalo PC có sẵn mục Quản lý dữ liệu để dọn theo từng cuộc trò chuyện, dọn bộ nhớ đệm và dữ liệu của tài khoản khác, miễn phí và do chính Zalo làm. Zalo Clean là phần mềm độc lập, dọn theo mục và theo mốc tháng trên tất cả cuộc trò chuyện cùng lúc, cho xem dung lượng trước, và cho chọn đưa vào Thùng rác. Nếu chỉ cần dọn vài cuộc trò chuyện lớn, dùng Zalo PC là đủ; nếu muốn dọn mọi thứ cũ hơn một mốc tháng, Zalo Clean nhanh hơn.",
+      sections: [
+        {
+          heading: "1. Mục Quản lý dữ liệu của Zalo PC làm được gì",
+          paragraphs: [
+            "Theo [hướng dẫn của Zalo Help](https://help.zalo.me/huong-dan/chuyen-muc/zalo-cong-viec/giai-quyet-van-de-day-dung-luong-o-cung-khi-dung-zalo-pc/), bạn vào Cài đặt > Quản lý dữ liệu. Tên mục có thể khác theo phiên bản Zalo PC.",
+          ],
+          list: [
+            "Tin nhắn media: xem dung lượng media của từng cuộc trò chuyện, chọn cuộc trò chuyện rồi bấm Xóa dữ liệu.",
+            "Bộ nhớ đệm: dọn bằng nút Dọn dẹp.",
+            "Tài khoản khác: xóa dữ liệu của các tài khoản Zalo khác từng đăng nhập trên máy.",
+            "Vị trí lưu trữ: chuyển dữ liệu sang ổ khác, xem bài [chuyển dữ liệu Zalo PC sang ổ D](/blog/chuyen-du-lieu-zalo-pc-sang-o-d).",
+          ],
+        },
+        {
+          heading: "2. Zalo Clean làm được gì",
+          paragraphs: [
+            "[Zalo Clean](/) quét toàn bộ dữ liệu Zalo PC trên máy một lần, cho biết dung lượng theo từng mục và theo tháng, rồi dọn theo những mục bạn tích:",
+          ],
+          list: [
+            "Miễn phí: bộ nhớ tạm, nhật ký lỗi, ảnh xem trước (bản thu nhỏ Zalo tự tạo), gói cập nhật và bản Zalo cũ còn sót lại sau khi cập nhật.",
+            "Có license: ảnh, video, tin nhắn thoại và file đã nhận từ trước một mốc tháng, trên mọi cuộc trò chuyện; ảnh, video bị lưu hai lần; tài khoản Zalo khác không còn dùng, chọn từng tài khoản.",
+            "Chọn Xoá hẳn hoặc Đưa vào Thùng rác trước khi dọn; chỉ dọn khi Zalo đã thoát hẳn.",
+          ],
+        },
+        {
+          heading: "So sánh nhanh",
+          paragraphs: ["Bảng dưới tóm tắt khác biệt chính:"],
+          table: {
+            caption: "Quản lý dữ liệu của Zalo PC và Zalo Clean",
+            headers: ["Tiêu chí", "Quản lý dữ liệu (Zalo PC)", "Zalo Clean"],
+            rows: [
+              ["Chọn dữ liệu", "Theo từng cuộc trò chuyện", "Theo mục, mốc 3, 6, 12, 24 tháng, trên mọi cuộc trò chuyện"],
+              ["Xem trước", "Dung lượng từng cuộc trò chuyện", "Dung lượng từng mục, biểu đồ theo tháng, file lớn nhất"],
+              ["Lấy lại sau khi dọn", "Zalo Help không nêu cách khôi phục", "Lấy lại được nếu chọn Đưa vào Thùng rác"],
+              ["Bản Zalo cũ, gói cập nhật, nhật ký lỗi", "Không có trong hướng dẫn của Zalo Help", "Có (miễn phí)"],
+              ["Ảnh, video bị lưu hai lần", "Không có trong hướng dẫn của Zalo Help", "Có (license), chỉ xoá bản thừa có nội dung giống hệt"],
+              ["Tài khoản khác trên máy", "Có", "Có (license), chỉ tài khoản không dùng 6 tháng, chọn từng tài khoản"],
+              ["Người làm", "Zalo", "VUVINA, phần mềm độc lập"],
+              ["Chi phí", "Miễn phí", "Dọn cơ bản miễn phí; dọn sâu cần license trọn đời từ 29.000đ"],
+            ],
+          },
+          callout: {
+            type: "note",
+            text:
+              "Zalo Clean không phải sản phẩm của Zalo hay VNG. Ứng dụng không đọc tin nhắn và không sửa cơ sở dữ liệu của Zalo.",
+          },
+        },
+        {
+          heading: "3. Nên dùng cách nào",
+          paragraphs: [
+            "Hai cách không loại trừ nhau. Một gợi ý thực tế:",
+          ],
+          list: [
+            "Chỉ vài cuộc trò chuyện chiếm nhiều chỗ: dọn trong Quản lý dữ liệu của Zalo PC.",
+            "Muốn giữ lại ảnh, video, file gần đây và bỏ phần cũ trên mọi cuộc trò chuyện: dùng Zalo Clean với mốc tháng.",
+            "Máy có bản Zalo cũ, gói cập nhật thừa hoặc ảnh lưu hai lần: Zalo Clean dọn được phần này.",
+            "Ổ C vẫn chật sau khi dọn: chuyển dữ liệu sang ổ D bằng tính năng có sẵn của Zalo PC.",
+          ],
+          callout: {
+            type: "tip",
+            text:
+              "[Tải Zalo Clean](/download) để quét miễn phí và xem từng mục chiếm bao nhiêu trước khi quyết định.",
+          },
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "Đã có Quản lý dữ liệu trong Zalo PC thì có cần Zalo Clean không?",
+        answer:
+          "Không bắt buộc. Zalo Clean hữu ích khi bạn muốn dọn theo mốc tháng trên mọi cuộc trò chuyện cùng lúc, xem dung lượng trước, đưa vào Thùng rác để còn lấy lại, hoặc dọn bản Zalo cũ và ảnh lưu hai lần.",
+      },
+      {
+        question: "Dùng cả hai có xung đột không?",
+        answer:
+          "Không. Zalo Clean chỉ dọn khi Zalo đã thoát và kiểm tra lại từng file ngay trước khi xoá; file đã xoá bằng Zalo PC thì đơn giản là không còn để dọn. Nên bấm Kiểm tra lại trong Zalo Clean sau khi dọn bằng Zalo PC để số liệu khớp.",
+      },
+    ],
+    relatedSlugs: [
+      "xoa-du-lieu-zalo-tren-may-tinh-khong-mat-tin-nhan",
+      "xoa-anh-video-file-zalo-cu-theo-thang",
+      "xoa-du-lieu-tai-khoan-zalo-cu-tren-may-tinh",
+    ],
+  },
+  {
+    slug: "xoa-du-lieu-tai-khoan-zalo-cu-tren-may-tinh",
+    title: "Xoá dữ liệu tài khoản Zalo cũ trên máy tính: cách làm an toàn",
+    description:
+      "Máy tính từng đăng nhập nhiều tài khoản Zalo vẫn giữ ảnh, video, file của từng tài khoản. Cách nhận ra tài khoản không còn dùng và xoá dữ liệu của nó mà không ảnh hưởng tài khoản đang dùng.",
+    publishedAt: "2026-12-21",
+    author: "Đội ngũ VUVINA",
+    readingTime: "4 phút",
+    category: "Tối ưu dung lượng",
+    content: {
+      lead:
+        "Mỗi tài khoản Zalo từng đăng nhập trên máy có một thư mục riêng trong dữ liệu Zalo PC, và ảnh, video, file của tài khoản đó vẫn nằm lại sau khi bạn đăng xuất. Bạn có thể xoá dữ liệu này bằng mục Tài khoản khác trong Quản lý dữ liệu của Zalo PC, hoặc bằng Zalo Clean: ứng dụng chỉ đề xuất những tài khoản không có file mới trong 6 tháng, không bao giờ đụng tài khoản dùng gần nhất, và cho chọn từng tài khoản.",
+      sections: [
+        {
+          heading: "1. Vì sao máy còn dữ liệu của tài khoản cũ",
+          paragraphs: [
+            "Máy dùng chung trong văn phòng, máy cũ của người khác, hoặc bạn từng đổi số điện thoại: mỗi lần đăng nhập một tài khoản Zalo mới, Zalo PC tạo một thư mục đặt tên bằng dãy số trong thư mục media. Xem vị trí thư mục trong bài [thư mục dữ liệu Zalo PC nằm ở đâu](/blog/thu-muc-du-lieu-zalo-pc-nam-o-dau).",
+            "Không nên tự xoá các thư mục dãy số này bằng tay: nhìn tên thư mục không biết được tài khoản nào đang dùng.",
+          ],
+        },
+        {
+          heading: "2. Cách 1: Dùng mục Tài khoản khác trong Zalo PC",
+          paragraphs: [
+            "Theo [Zalo Help](https://help.zalo.me/huong-dan/chuyen-muc/zalo-cong-viec/giai-quyet-van-de-day-dung-luong-o-cung-khi-dung-zalo-pc/), mục Quản lý dữ liệu có phần xoá dữ liệu của tài khoản khác từng đăng nhập trên máy. Chỉ làm khi bạn chắc chắn không cần dữ liệu đó nữa; hướng dẫn của Zalo không nêu cách khôi phục.",
+          ],
+        },
+        {
+          heading: "3. Cách 2: Dùng Zalo Clean",
+          paragraphs: [
+            "Trong [Zalo Clean](/), mục \"Tài khoản Zalo khác không còn dùng trên máy này\" nằm trong nhóm dọn sâu và cần license. Cách ứng dụng chọn tài khoản:",
+          ],
+          list: [
+            "Tài khoản được coi là không còn dùng khi file mới nhất của nó cũ hơn 6 tháng.",
+            "Tài khoản có file mới nhất trên máy (thường là tài khoản bạn đang dùng) không bao giờ bị dọn, kể cả khi đã lâu không mở Zalo.",
+            "Mỗi tài khoản hiện thành một dòng: \"Tài khoản 1: không dùng từ MM/YYYY\", kèm dùng từ tháng nào, số cuộc trò chuyện, số ảnh, video, tin nhắn thoại và dung lượng. Tên và ảnh đại diện nằm trong dữ liệu đã mã hoá của Zalo nên ứng dụng không hiển thị.",
+            "Bạn bỏ tích những tài khoản muốn giữ; chỉ tài khoản đang tích mới bị dọn.",
+            "Ứng dụng dọn ảnh, video, tin nhắn thoại, file nhận và ảnh xem trước của tài khoản đó; không sửa cơ sở dữ liệu tin nhắn.",
+          ],
+          callout: {
+            type: "warning",
+            text:
+              "Sau khi dọn, ảnh, video, file của tài khoản đó không mở lại được trong Zalo trên máy này. Nếu còn cần, hãy chọn Đưa vào Thùng rác thay vì Xoá hẳn, hoặc lưu riêng trước.",
+          },
+        },
+        {
+          heading: "4. Các bước trong Zalo Clean",
+          paragraphs: ["Quy trình gồm bốn bước:"],
+          list: [
+            "Bước 1: [Tải Zalo Clean](/download), mở và quét.",
+            "Bước 2: Ở nhóm dọn sâu, mở mục tài khoản không còn dùng, xem danh sách và bỏ tích tài khoản muốn giữ.",
+            "Bước 3: Thoát hẳn Zalo PC.",
+            "Bước 4: Chọn Đưa vào Thùng rác hoặc Xoá hẳn, rồi bấm Dọn ngay.",
+          ],
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "Xoá dữ liệu tài khoản cũ có ảnh hưởng tài khoản đang dùng không?",
+        answer:
+          "Không. Zalo Clean chỉ dọn tài khoản không có file mới trong 6 tháng và không bao giờ dọn tài khoản có file mới nhất trên máy.",
+      },
+      {
+        question: "Đăng nhập lại tài khoản cũ thì còn tin nhắn không?",
+        answer:
+          "Zalo Clean không xoá cơ sở dữ liệu tin nhắn. Ảnh, video, file đã dọn thì không mở lại được từ máy này.",
+      },
+      {
+        question: "Vì sao không thấy tên tài khoản?",
+        answer:
+          "Tên và ảnh đại diện nằm trong dữ liệu đã mã hoá của Zalo. Zalo Clean không giải mã dữ liệu của Zalo, nên chỉ hiển thị mốc thời gian, số cuộc trò chuyện và dung lượng để bạn nhận ra.",
+      },
+    ],
+    relatedSlugs: [
+      "thu-muc-du-lieu-zalo-pc-nam-o-dau",
+      "zalo-clean-khac-gi-quan-ly-du-lieu-zalo-pc",
+      "xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao",
+    ],
+  },
+  {
+    slug: "xoa-anh-video-file-zalo-cu-theo-thang",
+    title: "Xoá ảnh, video, file Zalo cũ theo tháng trên máy tính",
+    description:
+      "Cách giữ lại ảnh, video, file Zalo PC của vài tháng gần nhất và xoá phần cũ hơn trên mọi cuộc trò chuyện, mốc tháng được tính thế nào và cần lưu ý gì.",
+    publishedAt: "2026-12-21",
+    author: "Đội ngũ VUVINA",
+    readingTime: "4 phút",
+    category: "Hướng dẫn",
+    content: {
+      lead:
+        "Muốn giữ ảnh, video, file Zalo của mấy tháng gần đây và bỏ phần cũ hơn, bạn chọn mốc giữ lại 3, 6, 12 hoặc 24 tháng cho từng mục trong Zalo Clean. Ứng dụng ghi thẳng sẽ dọn những file từ trước tháng nào, cho xem dung lượng trước, và chỉ dọn khi Zalo đã thoát hẳn. File đã dọn không mở lại được trong cuộc trò chuyện, nên hãy lưu riêng file quan trọng trước.",
+      sections: [
+        {
+          heading: "1. Những mục dọn được theo tháng",
+          paragraphs: ["Trong [Zalo Clean](/), hai mục sau có mốc tháng riêng và cần license:"],
+          list: [
+            "Ảnh, video, tin nhắn thoại đã gửi và nhận.",
+            "File đã nhận qua Zalo: tài liệu, file nén… nhận trong trò chuyện. Thư mục Zalo Received Files, nơi bạn chủ động lưu file về, không bao giờ bị dọn.",
+          ],
+        },
+        {
+          heading: "2. Mốc tháng được tính thế nào",
+          paragraphs: [
+            "\"Giữ lại 6 tháng gần nhất\" tính cả tháng hiện tại. Ví dụ đang là tháng 12/2026: giữ từ tháng 07/2026 đến nay, dọn những file từ trước tháng 07/2026. Ứng dụng ghi thẳng mốc này dưới tên mục để bạn khỏi phải tính.",
+            "Thời điểm của file là ngày file được lưu xuống máy (ngày sửa đổi mà Windows ghi nhận), thường là lúc bạn gửi hoặc nhận.",
+          ],
+          table: {
+            caption: "Ví dụ mốc dọn khi đang là tháng 12/2026",
+            headers: ["Chọn giữ lại", "Giữ file từ", "Dọn file từ trước"],
+            rows: [
+              ["3 tháng gần nhất", "10/2026", "tháng 10/2026"],
+              ["6 tháng gần nhất", "07/2026", "tháng 07/2026"],
+              ["12 tháng gần nhất", "01/2026", "tháng 01/2026"],
+              ["24 tháng gần nhất", "01/2025", "tháng 01/2025"],
+            ],
+          },
+          callout: {
+            type: "tip",
+            text:
+              "Mỗi mục có mốc riêng: ví dụ giữ ảnh, video 12 tháng nhưng file đã nhận chỉ 6 tháng. Nếu một mục báo không có file nào cũ hơn mốc đã chọn, hãy chọn giữ ít tháng hơn.",
+          },
+        },
+        {
+          heading: "3. Các bước",
+          paragraphs: ["Quy trình gồm năm bước:"],
+          list: [
+            "Bước 1: [Tải Zalo Clean](/download), mở và quét. Biểu đồ theo tháng cho thấy dữ liệu dồn vào giai đoạn nào.",
+            "Bước 2: Ở nhóm dọn sâu, tích mục ảnh, video hoặc file đã nhận.",
+            "Bước 3: Chọn số tháng giữ lại cho từng mục, xem dung lượng sẽ dọn.",
+            "Bước 4: Thoát hẳn Zalo PC.",
+            "Bước 5: Chọn Đưa vào Thùng rác (lấy lại được) hoặc Xoá hẳn (ổ đĩa trống ngay), rồi bấm Dọn ngay.",
+          ],
+        },
+        {
+          heading: "4. Cần lưu ý",
+          paragraphs: ["Trước khi dọn theo tháng, nên kiểm tra mấy điều sau:"],
+          list: [
+            "Ảnh, video, file đã dọn không mở lại được trong cuộc trò chuyện Zalo; tin nhắn chữ vẫn còn.",
+            "Nếu dùng zCloud, đọc [lưu ý của Zalo về zCloud](https://help.zalo.me/huong-dan/chuyen-muc/dich-vu-nang-cao/giai-dap-ve-zcloud/cach-giai-phong-bo-nho-zalo-hieu-qua-voi-zcloud/) trước khi xoá dữ liệu trong trò chuyện.",
+            "Lần đầu dọn, nên chọn Đưa vào Thùng rác, mở Zalo kiểm tra vài ngày rồi mới dọn Thùng rác.",
+          ],
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "Dọn ảnh cũ theo tháng có mất tin nhắn không?",
+        answer:
+          "Không. Zalo Clean không đọc và không sửa cơ sở dữ liệu tin nhắn. Chỉ ảnh, video, file đã dọn là không mở lại được trong cuộc trò chuyện.",
+      },
+      {
+        question: "Có chọn được giữ 30 ngày không?",
+        answer:
+          "Bản 1.0 có các mốc 3, 6, 12 và 24 tháng. Trước bản 1.0, các bản thử nghiệm dùng mốc 30 ngày, 90 ngày và 1 năm.",
+      },
+    ],
+    relatedSlugs: [
+      "xoa-du-lieu-zalo-tren-may-tinh-khong-mat-tin-nhan",
+      "zalo-clean-khac-gi-quan-ly-du-lieu-zalo-pc",
+      "xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao",
+    ],
+  },
+  {
     slug: "xoa-du-lieu-zalo-tren-may-tinh-khong-mat-tin-nhan",
     title: "Xóa dữ liệu Zalo trên máy tính mà không mất tin nhắn",
     description:
@@ -164,10 +422,10 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     relatedSlugs: [
+      "xoa-anh-video-file-zalo-cu-theo-thang",
+      "zalo-clean-khac-gi-quan-ly-du-lieu-zalo-pc",
       "thu-muc-du-lieu-zalo-pc-nam-o-dau",
-      "chuyen-du-lieu-zalo-pc-sang-o-d",
       "xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao",
-      "cache-zalo-pc-la-gi-co-nen-xoa-khong",
     ],
   },
   {

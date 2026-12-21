@@ -332,7 +332,7 @@ export default async function BlogPostPage({ params }: PageProps) {
               Kiểm tra dung lượng Zalo PC trên máy tính của bạn
             </h3>
             <p className="text-sm text-white/75 max-w-md">
-              Quét và xem trước dữ liệu media hoàn toàn miễn phí. Xử lý trực tiếp trên máy, bảo vệ quyền riêng tư.
+              Quét và dọn cơ bản miễn phí: bộ nhớ tạm, ảnh xem trước, bản Zalo cũ. Xử lý trực tiếp trên máy, không đọc tin nhắn.
             </p>
           </div>
           <div className="flex flex-col gap-2.5 shrink-0">
@@ -344,10 +344,10 @@ export default async function BlogPostPage({ params }: PageProps) {
               <span>Tải cho Windows</span>
             </Link>
             <Link
-              href="/#comparison"
+              href="/#pricing"
               className="inline-flex items-center justify-center px-5 py-3 bg-white/10 hover:bg-white/15 hairline-all-dark text-white font-heading text-xs uppercase tracking-widest font-semibold whitespace-nowrap transition-colors"
             >
-              So sánh 2 chế độ
+              Xem bảng giá
             </Link>
           </div>
         </div>
