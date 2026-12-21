@@ -20,6 +20,8 @@ export interface BlogPost {
         rows: string[][];
       };
       code?: string;
+      // Hình minh hoạ đặt sau đoạn văn. Ảnh trong public/images/blog/, ghi rõ nguồn trong caption.
+      figures?: { src: string; alt: string; caption: string; width: number; height: number }[];
       callout?: {
         type: "tip" | "warning" | "note";
         text: string;
@@ -221,6 +223,9 @@ export const blogPosts: BlogPost[] = [
         {
           heading: "1. Những mục dọn được theo tháng",
           paragraphs: ["Trong [Zalo Clean](/), hai mục sau có mốc tháng riêng và cần license:"],
+          figures: [
+            { src: "/images/blog/zalo-clean-giu-lai-theo-thang.png", alt: "Mục Ảnh, video, tin nhắn thoại trong Zalo Clean với ô chọn Giữ lại 6 tháng gần nhất và mốc từ trước tháng 07/2026", caption: "Mục ảnh, video trong Zalo Clean 1.0: chọn số tháng giữ lại, ứng dụng ghi thẳng mốc sẽ dọn (số liệu minh hoạ).", width: 1612, height: 300 },
+          ],
           list: [
             "Ảnh, video, tin nhắn thoại đã gửi và nhận.",
             "File đã nhận qua Zalo: tài liệu, file nén… nhận trong trò chuyện. Thư mục Zalo Received Files, nơi bạn chủ động lưu file về, không bao giờ bị dọn.",
@@ -231,6 +236,9 @@ export const blogPosts: BlogPost[] = [
           paragraphs: [
             "\"Giữ lại 6 tháng gần nhất\" tính cả tháng hiện tại. Ví dụ đang là tháng 12/2026: giữ từ tháng 07/2026 đến nay, dọn những file từ trước tháng 07/2026. Ứng dụng ghi thẳng mốc này dưới tên mục để bạn khỏi phải tính.",
             "Thời điểm của file là ngày file được lưu xuống máy (ngày sửa đổi mà Windows ghi nhận), thường là lúc bạn gửi hoặc nhận.",
+          ],
+          figures: [
+            { src: "/images/blog/moc-giu-lai-6-thang.svg", alt: "Sơ đồ: giữ lại 6 tháng gần nhất khi đang là tháng 12/2026 thì giữ từ 07/2026, dọn file từ trước tháng 07/2026", caption: "Giữ lại 6 tháng gần nhất: tháng hiện tại tính là 1 trong 6 tháng.", width: 1200, height: 400 },
           ],
           table: {
             caption: "Ví dụ mốc dọn khi đang là tháng 12/2026",
@@ -251,6 +259,9 @@ export const blogPosts: BlogPost[] = [
         {
           heading: "3. Các bước",
           paragraphs: ["Quy trình gồm năm bước:"],
+          figures: [
+            { src: "/images/blog/zalo-clean-cach-don.png", alt: "Màn Xác nhận dọn của Zalo Clean với hai lựa chọn Xoá hẳn và Đưa vào Thùng rác", caption: "Bước cuối: chọn Xoá hẳn hoặc Đưa vào Thùng rác trước khi bấm dọn.", width: 1612, height: 342 },
+          ],
           list: [
             "Bước 1: [Tải Zalo Clean](/download), mở và quét. Biểu đồ theo tháng cho thấy dữ liệu dồn vào giai đoạn nào.",
             "Bước 2: Ở nhóm dọn sâu, tích mục ảnh, video hoặc file đã nhận.",

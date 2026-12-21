@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAllPosts, getPostBySlug, getPostModifiedDate } from "@/data/blogPosts";
@@ -225,6 +226,24 @@ export default async function BlogPostPage({ params }: PageProps) {
                 <p key={pIdx} className="leading-relaxed">
                   {renderTextWithLinks(p)}
                 </p>
+              ))}
+
+              {section.figures?.map((fig) => (
+                <figure key={fig.src} className="my-6">
+                  <div className="bg-surface-container-lowest hairline-all p-2 sm:p-3">
+                    <Image
+                      src={fig.src}
+                      alt={fig.alt}
+                      width={fig.width}
+                      height={fig.height}
+                      sizes="(min-width: 768px) 720px, 100vw"
+                      className="w-full h-auto block"
+                    />
+                  </div>
+                  <figcaption className="mt-2 text-center font-mono text-xs text-outline leading-relaxed">
+                    {fig.caption}
+                  </figcaption>
+                </figure>
               ))}
 
               {section.table && (
