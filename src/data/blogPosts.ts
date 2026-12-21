@@ -33,6 +33,247 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "man-hinh-zalo-pc-bi-phong-to-cach-chinh-lai",
+    title: "Màn hình Zalo PC bị phóng to trên máy tính: nguyên nhân và cách chỉnh lại",
+    description:
+      "Zalo trên máy tính bỗng to bất thường, chữ và cửa sổ tràn màn hình? Kiểm tra Kính lúp, tỷ lệ hiển thị, cỡ chữ của Windows và máy hai màn hình theo thứ tự, từ cách dễ nhất.",
+    publishedAt: "2026-12-21",
+    author: "Đội ngũ VUVINA",
+    readingTime: "4 phút",
+    category: "Hướng dẫn",
+    content: {
+      lead:
+        "Khi Zalo PC bỗng to bất thường, nguyên nhân thường nằm ở Windows chứ không phải ở Zalo: Kính lúp đang bật, tỷ lệ hiển thị hoặc cỡ chữ của Windows đã bị tăng, hoặc cửa sổ Zalo vừa chuyển sang màn hình khác tỷ lệ. Trên Zalo PC 26.12.10 chúng tôi dùng thử, phần Cài đặt không có mục chỉnh cỡ chữ hay thu phóng, nên hãy kiểm tra Windows theo thứ tự dưới đây.",
+      sections: [
+        {
+          heading: "1. Kiểm tra nhanh theo thứ tự",
+          paragraphs: [
+            "Làm lần lượt, dừng lại ở bước nào Zalo trở về bình thường. Các bước đầu không đổi cài đặt lâu dài của máy.",
+          ],
+          figures: [
+            { src: "/images/blog/zalo-phong-to-kiem-tra.svg", alt: "Sơ đồ 5 bước kiểm tra khi Zalo PC bị phóng to: tắt Kính lúp, thu phóng lại cửa sổ, kiểm tra Tỷ lệ và Độ phân giải, kiểm tra cỡ chữ, cài đặt tương thích DPI", caption: "Thứ tự kiểm tra, từ dễ đến khó.", width: 1200, height: 640 },
+          ],
+        },
+        {
+          heading: "2. Kính lúp (Magnifier) đang bật",
+          paragraphs: [
+            "Nếu không chỉ Zalo mà cả màn hình, kể cả thanh tác vụ, đều to và di theo con trỏ chuột, gần như chắc chắn Kính lúp của Windows đang bật. Phím Windows cùng dấu cộng sẽ bật Kính lúp, nên rất dễ bấm nhầm.",
+          ],
+          list: [
+            "Nhấn phím Windows + Esc để tắt Kính lúp.",
+            "Nếu chỉ muốn thu nhỏ lại, nhấn phím Windows + dấu trừ.",
+          ],
+        },
+        {
+          heading: "3. Máy có hai màn hình khác tỷ lệ",
+          paragraphs: [
+            "Laptop cắm thêm màn hình rời, hoặc hai màn hình có tỷ lệ hiển thị khác nhau: khi kéo cửa sổ Zalo từ màn này sang màn kia, Windows vẽ lại cửa sổ theo tỷ lệ của màn mới, nên Zalo có thể trông to hơn hẳn hoặc tràn ra ngoài.",
+          ],
+          list: [
+            "Kéo Zalo về màn hình bạn hay dùng.",
+            "Nhấn đúp vào thanh tiêu đề Zalo, hoặc nhấn phím Windows + mũi tên lên để phóng cửa sổ vừa màn hình.",
+            "Vẫn chưa đúng: thoát hẳn Zalo rồi mở lại trên màn hình đó.",
+          ],
+        },
+        {
+          heading: "4. Tỷ lệ hiển thị và độ phân giải của Windows",
+          paragraphs: [
+            "Nếu mọi ứng dụng (trình duyệt, File Explorer, Zalo) đều to hơn trước, Windows đang dùng tỷ lệ hoặc độ phân giải khác mức khuyến nghị. Việc này hay xảy ra sau khi cập nhật driver màn hình, cắm màn hình mới hoặc có người chỉnh giúp.",
+          ],
+          list: [
+            "Mở Cài đặt > Hệ thống > Màn hình (Settings > System > Display).",
+            "Ở Tỷ lệ (Scale), chọn mức có ghi Khuyến nghị (Recommended).",
+            "Ở Độ phân giải màn hình (Display resolution), cũng chọn mức Khuyến nghị.",
+            "Máy hai màn hình: bấm chọn từng màn ở hình phía trên rồi kiểm tra riêng.",
+          ],
+        },
+        {
+          heading: "5. Cỡ chữ của Windows đã bị tăng",
+          paragraphs: [
+            "Khác với Tỷ lệ, cỡ chữ chỉ làm chữ to lên. Nếu chữ trong Zalo và các ứng dụng khác to bất thường nhưng biểu tượng vẫn bình thường, hãy kiểm tra mục này.",
+          ],
+          list: [
+            "Mở Cài đặt > Trợ năng > Kích cỡ văn bản (Settings > Accessibility > Text size).",
+            "Kéo thanh trượt về 100% rồi bấm Áp dụng.",
+          ],
+        },
+        {
+          heading: "6. Zalo PC không có mục chỉnh cỡ chữ",
+          paragraphs: [
+            "Chúng tôi đã kiểm tra trên Zalo PC 26.12.10: trong Cài đặt, mục Giao diện chỉ có chế độ Sáng, Tối, Hệ thống và tuỳ chọn hình nền chat; không có mục chỉnh cỡ chữ hay thu phóng. Trên máy thử, các phím Ctrl + dấu cộng và Ctrl + dấu trừ cũng không làm giao diện Zalo thay đổi.",
+            "Nếu bạn dùng Zalo Web (chat.zalo.me) trên trình duyệt thì khác: trang có thể bị phóng to bằng Ctrl + dấu cộng hoặc Ctrl + lăn chuột. Nhấn Ctrl + 0 để trả trang về 100%.",
+          ],
+        },
+        {
+          heading: "7. Cách cuối: cài đặt tương thích DPI",
+          paragraphs: [
+            "Chỉ thử khi các bước trên không giúp được và Zalo vẫn bị mờ hoặc sai kích thước riêng trên máy bạn. Đây là cài đặt của Windows cho từng ứng dụng, không phải của Zalo.",
+          ],
+          list: [
+            "Thoát hẳn Zalo PC.",
+            "Nhấn chuột phải vào biểu tượng Zalo trên màn hình nền, chọn Properties, mở thẻ Compatibility.",
+            "Bấm Change high DPI settings, đánh dấu Override high DPI scaling behavior, chọn Application, bấm OK.",
+            "Mở lại Zalo. Nếu không khá hơn, vào lại đúng chỗ đó và bỏ dấu để trả về như cũ.",
+          ],
+          callout: {
+            type: "note",
+            text:
+              "Cài đặt này gắn với tệp Zalo.exe. Khi Zalo cập nhật lên phiên bản mới, có thể bạn phải đặt lại.",
+          },
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "Vì sao cả màn hình bị phóng to và di theo chuột?",
+        answer:
+          "Đó là Kính lúp (Magnifier) của Windows. Nhấn phím Windows + Esc để tắt.",
+      },
+      {
+        question: "Zalo PC có chỉnh được cỡ chữ không?",
+        answer:
+          "Trên Zalo PC 26.12.10 chúng tôi kiểm tra, Cài đặt không có mục chỉnh cỡ chữ. Kích thước chữ của Zalo đi theo Tỷ lệ và Kích cỡ văn bản của Windows.",
+      },
+      {
+        question: "Ctrl + 0 có đưa Zalo về bình thường không?",
+        answer:
+          "Ctrl + 0 dùng cho Zalo Web trên trình duyệt. Trên Zalo PC 26.12.10, máy thử của chúng tôi không thấy phím thu phóng có tác dụng; hãy kiểm tra Kính lúp và tỷ lệ hiển thị của Windows.",
+      },
+    ],
+    relatedSlugs: [
+      "zalo-pc-day-bo-nho-nguyen-nhan-cach-don-an-toan",
+      "giai-phong-dung-luong-zalo-tren-may-tinh",
+      "thu-muc-du-lieu-zalo-pc-nam-o-dau",
+    ],
+  },
+  {
+    slug: "giai-phong-dung-luong-zalo-tren-may-tinh",
+    title: "Giải phóng dung lượng Zalo trên máy tính: kiểm tra và dọn từng phần",
+    description:
+      "Zalo PC chiếm hàng chục GB ổ cứng? Cách xem Zalo đang chiếm bao nhiêu, phần nào dọn được ngay, phần nào cần cân nhắc, và thứ tự dọn để không mất tin nhắn.",
+    publishedAt: "2026-12-21",
+    author: "Đội ngũ VUVINA",
+    readingTime: "6 phút",
+    category: "Tối ưu dung lượng",
+    content: {
+      lead:
+        "Dung lượng Zalo PC gồm nhiều phần: bộ nhớ đệm, ảnh xem trước, bản Zalo cũ, ảnh, video, file trong các cuộc trò chuyện, dữ liệu của tài khoản cũ và cơ sở dữ liệu tin nhắn. Muốn giải phóng nhiều mà không mất tin nhắn, hãy xem trước Zalo đang chiếm bao nhiêu, dọn phần an toàn trước, sau đó mới tới ảnh, video, file cũ.",
+      sections: [
+        {
+          heading: "1. Xem Zalo đang chiếm bao nhiêu",
+          paragraphs: [
+            "Trong Zalo PC, bấm biểu tượng bánh răng ở góc dưới bên trái, chọn Cài đặt rồi Quản lý dữ liệu. Màn này cho biết tổng dung lượng Zalo, ổ đang lưu và ba phần chính.",
+          ],
+          figures: [
+            { src: "/images/blog/zalo-pc-quan-ly-du-lieu.png", alt: "Màn Quản lý dữ liệu của Zalo PC với tổng dung lượng, vị trí lưu trữ, Tin nhắn media, Bộ nhớ đệm và Dữ liệu hệ thống", caption: "Cài đặt > Quản lý dữ liệu trong Zalo PC 26.12.10. Trên máy thử ngày 21/12/2026, ảnh, video, file (Tin nhắn media) chiếm phần lớn.", width: 1098, height: 978 },
+          ],
+          list: [
+            "Tin nhắn media: ảnh, video, file, tin nhắn thoại đã lưu trên máy. Thường là phần lớn nhất.",
+            "Bộ nhớ đệm: dữ liệu tạm, có nút thùng rác để dọn.",
+            "Dữ liệu hệ thống: tin nhắn văn bản và dữ liệu để Zalo chạy. Không dọn phần này.",
+          ],
+        },
+        {
+          heading: "2. Phần nào dọn được, phần nào không",
+          paragraphs: [
+            "Mỗi phần có mức rủi ro khác nhau. Sơ đồ cho biết vị trí từng phần; bảng tóm tắt dọn xong mất gì, theo cách Zalo Clean 1.0 phân loại.",
+          ],
+          table: {
+            caption: "Các phần trong dữ liệu Zalo PC và mức an toàn khi dọn",
+            headers: ["Phần", "Dọn xong mất gì", "Công cụ"],
+            rows: [
+              ["Bộ nhớ đệm, nhật ký lỗi", "Không mất gì; Zalo tự tạo lại", "Zalo PC; Zalo Clean (miễn phí)"],
+              ["Ảnh xem trước (bản thu nhỏ)", "Ảnh gốc vẫn còn; Zalo tạo lại khi mở cuộc trò chuyện", "Zalo Clean (miễn phí)"],
+              ["Bản Zalo cũ sau khi cập nhật", "Không; bản đang dùng được giữ", "Zalo Clean (miễn phí)"],
+              ["Dữ liệu tài khoản Zalo không còn dùng", "Ảnh, video, file của tài khoản đó trên máy", "Zalo Clean (license)"],
+              ["Ảnh, video, file cũ", "Không mở lại được từ máy này", "Zalo PC theo cuộc trò chuyện; Zalo Clean theo tháng (license)"],
+              ["Cơ sở dữ liệu tin nhắn", "Tin nhắn văn bản", "Không dọn"],
+            ],
+          },
+          figures: [
+            { src: "/images/blog/cay-thu-muc-zalo-pc.svg", alt: "Sơ đồ thư mục dữ liệu Zalo PC và phần Zalo Clean dọn", caption: "Vị trí từng phần trong thư mục dữ liệu Zalo PC.", width: 1200, height: 738 },
+          ],
+        },
+        {
+          heading: "3. Thứ tự dọn nên làm",
+          paragraphs: [
+            "Đi từ phần không mất gì đến phần cần cân nhắc. Nhiều máy chỉ cần hai bước đầu là đủ chỗ trống.",
+          ],
+          figures: [
+            { src: "/images/blog/giai-phong-dung-luong-thu-tu.svg", alt: "Sơ đồ 5 bước giải phóng dung lượng Zalo PC", caption: "Thứ tự dọn đề xuất.", width: 1200, height: 640 },
+          ],
+        },
+        {
+          heading: "4. Dọn phần an toàn trước",
+          paragraphs: [
+            "Trong Quản lý dữ liệu của Zalo PC, bấm biểu tượng thùng rác ở dòng Bộ nhớ đệm. Phần này thường chỉ vài GB.",
+            "Ảnh xem trước và bản Zalo cũ còn sót lại sau mỗi lần cập nhật không có nút dọn trong Zalo PC. [Zalo Clean](/download) dọn các phần này miễn phí, kèm bộ nhớ tạm và nhật ký lỗi.",
+          ],
+          figures: [
+            { src: "/images/blog/zalo-clean-don-mien-phi.png", alt: "Các mục dọn miễn phí trong Zalo Clean: ảnh xem trước, bản Zalo cũ", caption: "Mục dọn miễn phí trong Zalo Clean 1.0 (số liệu minh hoạ).", width: 1612, height: 360 },
+          ],
+        },
+        {
+          heading: "5. Dọn ảnh, video, file cũ",
+          paragraphs: [
+            "Đây thường là phần lớn nhất, nhưng dọn xong thì không mở lại được ảnh, video, file đó trong Zalo trên máy này. Hãy lưu riêng những file còn cần trước.",
+            "Có hai cách. Mục Tin nhắn media trong Zalo PC cho chọn cuộc trò chuyện rồi xoá toàn bộ media của cuộc trò chuyện đó. Zalo Clean thì dọn theo mốc tháng trên mọi cuộc trò chuyện: bạn chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất. Xem cách tính mốc trong bài [xoá ảnh, video, file Zalo cũ theo tháng](/blog/xoa-anh-video-file-zalo-cu-theo-thang).",
+          ],
+          figures: [
+            { src: "/images/blog/zalo-clean-giu-lai-theo-thang.png", alt: "Mục ảnh, video trong Zalo Clean với ô chọn số tháng giữ lại", caption: "Chọn số tháng giữ lại cho từng mục trong Zalo Clean 1.0 (số liệu minh hoạ).", width: 1612, height: 300 },
+          ],
+          callout: {
+            type: "tip",
+            text:
+              "Chưa chắc chắn thì chọn Đưa vào Thùng rác thay vì Xoá hẳn: ổ C chưa trống ngay, nhưng lấy lại được khi cần. Xem [so sánh hai cách](/blog/xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao).",
+          },
+        },
+        {
+          heading: "6. Máy từng đăng nhập nhiều tài khoản",
+          paragraphs: [
+            "Máy dùng chung hoặc máy cũ của người khác thường còn dữ liệu của những tài khoản không ai dùng nữa. Zalo Clean liệt kê từng tài khoản không có file mới trong 6 tháng để bạn chọn, và không bao giờ đụng tài khoản dùng gần nhất. Chi tiết trong bài [xoá dữ liệu tài khoản Zalo cũ](/blog/xoa-du-lieu-tai-khoan-zalo-cu-tren-may-tinh).",
+          ],
+        },
+        {
+          heading: "7. Vẫn chật: chuyển dữ liệu sang ổ khác",
+          paragraphs: [
+            "Nếu cần giữ toàn bộ ảnh, video, file, hãy chuyển dữ liệu Zalo sang ổ D hoặc ổ còn trống bằng nút Thay đổi ở phần Vị trí lưu trữ trong Quản lý dữ liệu. Xem hướng dẫn [chuyển dữ liệu Zalo PC sang ổ D](/blog/chuyen-du-lieu-zalo-pc-sang-o-d).",
+          ],
+        },
+        {
+          heading: "8. Những việc không nên làm",
+          paragraphs: ["Một số cách hay được chia sẻ nhưng dễ gây mất dữ liệu:"],
+          list: [
+            "Xoá cả thư mục ZaloData hoặc các thư mục dãy số bằng tay: có thể mất tin nhắn hoặc dữ liệu của tài khoản đang dùng.",
+            "Dọn khi Zalo đang mở: file đang dùng có thể bị lỗi. Hãy thoát hẳn Zalo trước khi dọn bằng bất kỳ công cụ nào ngoài Zalo.",
+          ],
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "Giải phóng dung lượng Zalo có mất tin nhắn không?",
+        answer:
+          "Không, nếu bạn không đụng tới Dữ liệu hệ thống (cơ sở dữ liệu tin nhắn). Dọn bộ nhớ đệm, ảnh xem trước, bản Zalo cũ không mất gì; dọn ảnh, video, file thì không mở lại được các file đó từ máy này.",
+      },
+      {
+        question: "Phần nào trong Zalo PC chiếm nhiều dung lượng nhất?",
+        answer:
+          "Thường là Tin nhắn media: ảnh, video, file, tin nhắn thoại đã lưu trên máy. Xem con số cụ thể trong Cài đặt > Quản lý dữ liệu.",
+      },
+      {
+        question: "Dọn được bao nhiêu mà không mất ảnh, video?",
+        answer:
+          "Tuỳ máy. Bộ nhớ đệm, ảnh xem trước và bản Zalo cũ dọn được mà không mất ảnh, video, file; Zalo Clean quét miễn phí và cho biết con số trước khi dọn.",
+      },
+    ],
+    relatedSlugs: [
+      "xoa-anh-video-file-zalo-cu-theo-thang",
+      "zalo-clean-khac-gi-quan-ly-du-lieu-zalo-pc",
+      "chuyen-du-lieu-zalo-pc-sang-o-d",
+    ],
+  },
+  {
     slug: "zalo-clean-khac-gi-quan-ly-du-lieu-zalo-pc",
     title: "Zalo Clean khác gì mục Quản lý dữ liệu có sẵn trong Zalo PC?",
     description:

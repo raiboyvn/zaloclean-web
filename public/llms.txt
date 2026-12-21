@@ -27,6 +27,8 @@ Zalo Clean được phát triển và cung cấp bởi VUVINA — thương hiệ
 ## Hướng dẫn
 
 - [Blog Zalo Clean](https://zaloclean.com/blog/)
+- [Giải phóng dung lượng Zalo trên máy tính](https://zaloclean.com/blog/giai-phong-dung-luong-zalo-tren-may-tinh/): phần nào dọn được, thứ tự dọn, việc không nên làm
+- [Màn hình Zalo PC bị phóng to](https://zaloclean.com/blog/man-hinh-zalo-pc-bi-phong-to-cach-chinh-lai/): Kính lúp, tỷ lệ hiển thị, cỡ chữ Windows, máy hai màn hình
 - [Zalo Clean khác gì mục Quản lý dữ liệu có sẵn trong Zalo PC?](https://zaloclean.com/blog/zalo-clean-khac-gi-quan-ly-du-lieu-zalo-pc/): bảng so sánh, nên dùng cách nào
 - [Xoá dữ liệu tài khoản Zalo cũ trên máy tính](https://zaloclean.com/blog/xoa-du-lieu-tai-khoan-zalo-cu-tren-may-tinh/): cách nhận ra tài khoản không còn dùng, cách xoá an toàn
 - [Xoá ảnh, video, file Zalo cũ theo tháng](https://zaloclean.com/blog/xoa-anh-video-file-zalo-cu-theo-thang/): mốc giữ lại 3, 6, 12, 24 tháng được tính thế nào
