@@ -50,10 +50,13 @@ export const blogPosts: BlogPost[] = [
           paragraphs: [
             "Theo [hướng dẫn của Zalo Help](https://help.zalo.me/huong-dan/chuyen-muc/zalo-cong-viec/giai-quyet-van-de-day-dung-luong-o-cung-khi-dung-zalo-pc/), bạn vào Cài đặt > Quản lý dữ liệu. Tên mục có thể khác theo phiên bản Zalo PC.",
           ],
+          figures: [
+            { src: "/images/blog/zalo-pc-quan-ly-du-lieu.png", alt: "Màn Quản lý dữ liệu của Zalo PC", caption: "Cài đặt > Quản lý dữ liệu trong Zalo PC 26.12.10 (ảnh chụp trên máy thử ngày 21/12/2026).", width: 1098, height: 978 },
+          ],
           list: [
-            "Tin nhắn media: xem dung lượng media của từng cuộc trò chuyện, chọn cuộc trò chuyện rồi bấm Xóa dữ liệu.",
-            "Bộ nhớ đệm: dọn bằng nút Dọn dẹp.",
-            "Tài khoản khác: xóa dữ liệu của các tài khoản Zalo khác từng đăng nhập trên máy.",
+            "Tin nhắn media: bấm vào để xem dung lượng media của từng cuộc trò chuyện, chọn cuộc trò chuyện rồi bấm Xóa dữ liệu.",
+            "Bộ nhớ đệm: bấm biểu tượng thùng rác bên cạnh để dọn.",
+            "Tài khoản khác: theo Zalo Help, xóa dữ liệu của các tài khoản Zalo khác từng đăng nhập trên máy. Trên máy thử chỉ có một tài khoản, mục này không hiện.",
             "Vị trí lưu trữ: chuyển dữ liệu sang ổ khác, xem bài [chuyển dữ liệu Zalo PC sang ổ D](/blog/chuyen-du-lieu-zalo-pc-sang-o-d).",
           ],
         },
@@ -61,6 +64,9 @@ export const blogPosts: BlogPost[] = [
           heading: "2. Zalo Clean làm được gì",
           paragraphs: [
             "[Zalo Clean](/) quét toàn bộ dữ liệu Zalo PC trên máy một lần, cho biết dung lượng theo từng mục và theo tháng, rồi dọn theo những mục bạn tích:",
+          ],
+          figures: [
+            { src: "/images/zalo-clean-app.png", alt: "Màn Tổng quan của Zalo Clean", caption: "Màn Tổng quan của Zalo Clean 1.0 (số liệu minh hoạ).", width: 2172, height: 1314 },
           ],
           list: [
             "Miễn phí: bộ nhớ tạm, nhật ký lỗi, ảnh xem trước (bản thu nhỏ Zalo tự tạo), gói cập nhật và bản Zalo cũ còn sót lại sau khi cập nhật.",
@@ -151,13 +157,16 @@ export const blogPosts: BlogPost[] = [
         {
           heading: "2. Cách 1: Dùng mục Tài khoản khác trong Zalo PC",
           paragraphs: [
-            "Theo [Zalo Help](https://help.zalo.me/huong-dan/chuyen-muc/zalo-cong-viec/giai-quyet-van-de-day-dung-luong-o-cung-khi-dung-zalo-pc/), mục Quản lý dữ liệu có phần xoá dữ liệu của tài khoản khác từng đăng nhập trên máy. Chỉ làm khi bạn chắc chắn không cần dữ liệu đó nữa; hướng dẫn của Zalo không nêu cách khôi phục.",
+            "Theo [Zalo Help](https://help.zalo.me/huong-dan/chuyen-muc/zalo-cong-viec/giai-quyet-van-de-day-dung-luong-o-cung-khi-dung-zalo-pc/), mục Quản lý dữ liệu có phần xoá dữ liệu của tài khoản khác từng đăng nhập trên máy. Chỉ làm khi bạn chắc chắn không cần dữ liệu đó nữa; hướng dẫn của Zalo không nêu cách khôi phục. Trên máy thử chỉ đăng nhập một tài khoản (Zalo PC 26.12.10), chúng tôi không thấy mục này trong Quản lý dữ liệu.",
           ],
         },
         {
           heading: "3. Cách 2: Dùng Zalo Clean",
           paragraphs: [
             "Trong [Zalo Clean](/), mục \"Tài khoản Zalo khác không còn dùng trên máy này\" nằm trong nhóm dọn sâu và cần license. Cách ứng dụng chọn tài khoản:",
+          ],
+          figures: [
+            { src: "/images/blog/zalo-clean-tai-khoan-khong-dung.png", alt: "Mục tài khoản Zalo không còn dùng trong Zalo Clean, mỗi tài khoản một dòng có mốc thời gian và dung lượng", caption: "Mỗi tài khoản cũ một dòng, chọn riêng từng tài khoản (số liệu minh hoạ).", width: 1612, height: 380 },
           ],
           list: [
             "Tài khoản được coi là không còn dùng khi file mới nhất của nó cũ hơn 6 tháng.",
@@ -329,10 +338,13 @@ export const blogPosts: BlogPost[] = [
           paragraphs: [
             "Theo [hướng dẫn của Zalo Help](https://help.zalo.me/huong-dan/chuyen-muc/zalo-cong-viec/giai-quyet-van-de-day-dung-luong-o-cung-khi-dung-zalo-pc/), bạn bấm biểu tượng bánh răng, chọn Cài đặt, rồi mở mục Quản lý dữ liệu. Tên nút có thể thay đổi theo phiên bản Zalo PC.",
           ],
+          figures: [
+            { src: "/images/blog/zalo-pc-quan-ly-du-lieu.png", alt: "Màn Quản lý dữ liệu của Zalo PC gồm Tin nhắn media, Bộ nhớ đệm và Dữ liệu hệ thống", caption: "Cài đặt > Quản lý dữ liệu trong Zalo PC 26.12.10 (ảnh chụp trên máy thử ngày 21/12/2026).", width: 1098, height: 978 },
+          ],
           list: [
             "Tin nhắn media: Zalo tính dung lượng media của từng cuộc trò chuyện. Chọn cuộc trò chuyện cần dọn rồi bấm Xóa dữ liệu.",
             "Bộ nhớ đệm: bấm biểu tượng thùng rác ở mục này, sau đó bấm Dọn dẹp.",
-            "Tài khoản khác: xóa dữ liệu còn lại của những tài khoản Zalo khác từng đăng nhập trên máy, nếu bạn chắc chắn không cần nữa.",
+            "Tài khoản khác: theo Zalo Help, xóa dữ liệu còn lại của những tài khoản Zalo khác từng đăng nhập trên máy, nếu bạn chắc chắn không cần nữa. Trên máy thử chỉ đăng nhập một tài khoản (Zalo PC 26.12.10), màn này chỉ có Tin nhắn media, Bộ nhớ đệm và Dữ liệu hệ thống.",
           ],
           callout: {
             type: "note",
@@ -344,6 +356,9 @@ export const blogPosts: BlogPost[] = [
           heading: "3. Cách 2: Dọn theo mốc tháng bằng Zalo Clean",
           paragraphs: [
             "[Zalo Clean](/) là phần mềm độc lập cho Windows, quét và xử lý dữ liệu ngay trên máy. Bản miễn phí dọn bộ nhớ tạm, nhật ký lỗi, ảnh xem trước (bản thu nhỏ Zalo tự tạo), gói cập nhật và bản Zalo cũ. Có license thì dọn thêm ảnh, video, tin nhắn thoại, file đã nhận theo mốc tháng, ảnh bị lưu hai lần và tài khoản Zalo khác không còn dùng. Ứng dụng không đọc nội dung tin nhắn, không sửa cơ sở dữ liệu tin nhắn và chỉ dọn khi Zalo đã thoát hẳn.",
+          ],
+          figures: [
+            { src: "/images/blog/zalo-clean-giu-lai-theo-thang.png", alt: "Mục ảnh, video trong Zalo Clean với ô chọn số tháng giữ lại", caption: "Zalo Clean 1.0: chọn số tháng giữ lại cho từng mục (số liệu minh hoạ).", width: 1612, height: 300 },
           ],
           list: [
             "Bước 1: [Tải Zalo Clean cho Windows](/download), mở ứng dụng và quét. Quét và dọn cơ bản miễn phí.",
@@ -469,6 +484,9 @@ export const blogPosts: BlogPost[] = [
           heading: "2. Cách 1: Dùng tính năng chuyển dữ liệu của Zalo PC",
           paragraphs: [
             "Các bước dưới đây theo [bài hướng dẫn của Zalo Help](https://help.zalo.me/huong-dan/chuyen-muc/zalo-cong-viec/giai-quyet-van-de-day-dung-luong-o-cung-khi-dung-zalo-pc/). Zalo ghi rõ cách này chỉ áp dụng cho hệ điều hành Windows.",
+          ],
+          figures: [
+            { src: "/images/blog/zalo-pc-quan-ly-du-lieu.png", alt: "Màn Quản lý dữ liệu của Zalo PC với phần Vị trí lưu trữ và nút Thay đổi", caption: "Nút Thay đổi ở phần Vị trí lưu trữ, trong Cài đặt > Quản lý dữ liệu (Zalo PC 26.12.10, máy thử ngày 21/12/2026).", width: 1098, height: 978 },
           ],
           list: [
             "Bước 1: Mở Zalo PC, bấm biểu tượng bánh răng và chọn Cài đặt.",
@@ -642,6 +660,9 @@ export const blogPosts: BlogPost[] = [
             "Mỗi tài khoản có một thư mục đặt tên bằng dãy số trong media. Zalo bản mới lưu tệp của từng cuộc trò chuyện trong ZaloDownloads\\resource, gồm picture (ảnh), video, voice (tin nhắn thoại), file và fileNoise (file nhận), richThumb và Cache (ảnh xem trước). Các thư mục picture, video bên ngoài resource thường là bản lưu hai lần của cùng một file. Bản cũ hơn có thể đặt tệp trực tiếp trong ZaloData\\media.",
             "Trên máy thử, ZaloDownloads chiếm 117,22 GB theo cách Windows tính. Nhiều tệp trong picture, video, Cache, fileNoise, richThumb là cùng một file với bản trong resource (Windows gọi là hard link), nên cộng dung lượng từng thư mục sẽ ra số lớn hơn thực tế. Zalo Clean nhận ra các file này, chỉ tính dung lượng một lần và chỉ xoá khi xoá được cùng lúc mọi tên của file.",
           ],
+          figures: [
+            { src: "/images/blog/cay-thu-muc-zalo-pc.svg", alt: "Sơ đồ thư mục dữ liệu Zalo PC: media, resource, message, AppData và Programs, kèm phần Zalo Clean dọn", caption: "Các thư mục chính của Zalo PC và phần Zalo Clean 1.0 dọn.", width: 1200, height: 738 },
+          ],
           table: {
             caption: "Các thư mục con trong ZaloDownloads đo trên một máy thử",
             headers: ["Thư mục con", "Đo trên một máy thử", "Zalo Clean 1.0 dọn thế nào"],
@@ -746,6 +767,9 @@ export const blogPosts: BlogPost[] = [
             "Để giải quyết bài toán dung lượng mà vẫn đảm bảo an toàn cho máy tính, bạn có thể [tải Zalo Clean cho Windows](/download): quét và dọn cơ bản (bộ nhớ tạm, ảnh xem trước, bản Zalo cũ) hoàn toàn miễn phí.",
             "Zalo Clean hoạt động cục bộ trực tiếp trên máy tính Windows, không can thiệp vào nội dung tin nhắn văn bản hay thông tin tài khoản. Quy trình dọn dẹp diễn ra minh bạch qua các bước:",
           ],
+          figures: [
+            { src: "/images/zalo-clean-app.png", alt: "Màn Tổng quan của Zalo Clean: dung lượng Zalo đang chiếm, phần sẽ dọn và danh sách mục", caption: "Màn Tổng quan của Zalo Clean 1.0 (số liệu minh hoạ).", width: 2172, height: 1314 },
+          ],
           list: [
             "Bước 1: Quét để xem Zalo PC đang chiếm bao nhiêu, chia theo ảnh, video, file nhận, bộ nhớ tạm, bản cài Zalo và theo tháng.",
             "Bước 2: Tích các mục muốn dọn; với ảnh, video và file đã nhận, chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất cho từng mục.",
@@ -758,6 +782,9 @@ export const blogPosts: BlogPost[] = [
             "Zalo Clean có hai cách dọn, bạn chọn ở bước xác nhận:",
             "1. Xoá hẳn: Xoá vĩnh viễn những mục đã chọn, ổ C trống ngay. Không lấy lại được.",
             "2. Đưa vào Thùng rác: Chuyển những mục đã chọn vào Thùng rác (Recycle Bin) của Windows, lấy lại được cho tới khi bạn dọn Thùng rác. Ổ đĩa chỉ trống sau khi dọn Thùng rác.",
+          ],
+          figures: [
+            { src: "/images/blog/zalo-clean-cach-don.png", alt: "Hai lựa chọn Xoá hẳn và Đưa vào Thùng rác trong Zalo Clean", caption: "Chọn cách dọn ở bước xác nhận.", width: 1612, height: 342 },
           ],
           callout: {
             type: "tip",
@@ -802,6 +829,9 @@ export const blogPosts: BlogPost[] = [
             "Câu trả lời là KHÔNG. Việc xóa bộ nhớ đệm cache thuần túy không làm mất lịch sử tin nhắn văn bản hay danh bạ của bạn, vì các nội dung trò chuyện được lưu trữ trong cơ sở dữ liệu riêng biệt của ứng dụng.",
             "Tuy nhiên, việc can thiệp vào cache thường không mang lại hiệu quả lâu dài. Trên hệ điều hành Windows, cache sẽ tự động tái tạo khi bạn tiếp tục mở ứng dụng và nhắn tin. Vì vậy, chỉ xóa cache sẽ không giải quyết triệt để tình trạng ổ C bị đầy dung lượng.",
           ],
+          figures: [
+            { src: "/images/blog/zalo-pc-quan-ly-du-lieu.png", alt: "Màn Quản lý dữ liệu của Zalo PC, mục Bộ nhớ đệm có nút thùng rác để dọn", caption: "Mục Bộ nhớ đệm trong Cài đặt > Quản lý dữ liệu, tách riêng với Dữ liệu hệ thống chứa tin nhắn (Zalo PC 26.12.10).", width: 1098, height: 978 },
+          ],
           callout: {
             type: "note",
             text:
@@ -821,6 +851,9 @@ export const blogPosts: BlogPost[] = [
             "Để giải phóng dung lượng Zalo PC hiệu quả và bền vững, phương pháp tối ưu là giữ nguyên cơ sở dữ liệu tin nhắn, kiểm tra dung lượng cache để nắm tổng thể, và tập trung lọc dọn kho media cũ theo mốc thời gian.",
             "Ứng dụng Zalo Clean trên Windows được phát triển để thực hiện chính xác quy trình này. Bạn có thể [tải Zalo Clean cho Windows](/download) để quét toàn bộ dữ liệu Zalo PC và dọn bộ nhớ tạm, ảnh xem trước miễn phí.",
             "Với Zalo Clean, bạn xem dung lượng từng mục, chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất cho ảnh, video, file đã nhận, và chọn giữa Xoá hẳn (ổ C trống ngay) hoặc Đưa vào Thùng rác (lấy lại được khi cần).",
+          ],
+          figures: [
+            { src: "/images/blog/zalo-clean-don-mien-phi.png", alt: "Các mục dọn miễn phí trong Zalo Clean: ảnh xem trước, bản Zalo cũ", caption: "Các mục dọn miễn phí trong Zalo Clean 1.0 (số liệu minh hoạ).", width: 1612, height: 360 },
           ],
           callout: {
             type: "tip",
@@ -865,6 +898,9 @@ export const blogPosts: BlogPost[] = [
           paragraphs: [
             "Để đảm bảo an toàn tuyệt đối cho máy tính của bạn, hãy tuân thủ 3 bước tiêu chuẩn:",
           ],
+          figures: [
+            { src: "/images/smartscreen-guide-desktop.svg", alt: "Minh hoạ hai bước bấm More info rồi Run anyway trên cảnh báo SmartScreen", caption: "Hình minh hoạ thao tác trên Windows.", width: 820, height: 280 },
+          ],
           list: [
             "Bước 1: Đảm bảo bạn tải ứng dụng từ website chính thức zaloclean.com, trỏ tới kho phát hành chính thức của dự án.",
             "Bước 2: Nếu tin tưởng nguồn tải, bấm vào dòng chữ 'More info' (Thông tin thêm), sau đó chọn nút 'Run anyway' (Vẫn chạy) khi Windows hiển thị tùy chọn này.",
@@ -908,6 +944,9 @@ export const blogPosts: BlogPost[] = [
           paragraphs: [
             "Xoá hẳn là lựa chọn mặc định, dành cho khi bạn đã xem lại và chắc chắn không cần giữ những mục đã chọn.",
             "Đặc điểm chính của Xoá hẳn:",
+          ],
+          figures: [
+            { src: "/images/blog/zalo-clean-cach-don.png", alt: "Màn Xác nhận dọn của Zalo Clean với hai lựa chọn Xoá hẳn và Đưa vào Thùng rác", caption: "Hai cách dọn ở bước xác nhận trong Zalo Clean 1.0.", width: 1612, height: 342 },
           ],
           list: [
             "Cơ chế: Xoá vĩnh viễn các file thuộc những mục bạn đã tích (và cũ hơn số tháng giữ lại, với mục theo thời gian).",
