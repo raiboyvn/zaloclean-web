@@ -30,7 +30,7 @@ Zalo Clean được phát triển và cung cấp bởi VUVINA — thương hiệ
 - [Thư mục dữ liệu Zalo PC nằm ở đâu trên Windows](https://zaloclean.com/blog/thu-muc-du-lieu-zalo-pc-nam-o-dau/): đường dẫn, thư mục con, cách đo dung lượng
 - [Zalo PC đầy bộ nhớ: nguyên nhân và cách dọn an toàn](https://zaloclean.com/blog/zalo-pc-day-bo-nho-nguyen-nhan-cach-don-an-toan/)
 - [Cache Zalo PC là gì? Có nên xóa không?](https://zaloclean.com/blog/cache-zalo-pc-la-gi-co-nen-xoa-khong/)
-- [Dọn nhanh và Dọn an toàn trong Zalo Clean khác nhau thế nào?](https://zaloclean.com/blog/don-nhanh-va-don-an-toan-khac-nhau-the-nao/)
+- [Xoá hẳn và Đưa vào Thùng rác trong Zalo Clean khác nhau thế nào?](https://zaloclean.com/blog/xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao/)
 - [SmartScreen là gì? Cách xử lý khi tải Zalo Clean](https://zaloclean.com/blog/smartscreen-la-gi-cach-xu-ly-khi-tai-zalo-clean/)
 
 ## Pháp lý

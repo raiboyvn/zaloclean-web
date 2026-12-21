@@ -36,12 +36,13 @@ export const blogPosts: BlogPost[] = [
     description:
       "Cách xóa dữ liệu Zalo trên máy tính theo từng nhóm tệp, giữ nguyên cơ sở dữ liệu tin nhắn: dùng Quản lý dữ liệu của Zalo PC hoặc Zalo Clean.",
     publishedAt: "2026-11-28",
+    updatedAt: "2026-12-21",
     author: "Đội ngũ VUVINA",
     readingTime: "5 phút",
     category: "Tối ưu dung lượng",
     content: {
       lead:
-        "Muốn giảm dung lượng mà vẫn giữ tin nhắn, hãy chỉ xóa bộ nhớ đệm và tệp ảnh, video, âm thanh; đừng xóa cả thư mục dữ liệu Zalo vì cơ sở dữ liệu tin nhắn cũng nằm trong đó. Bạn có thể làm trong Zalo PC tại Cài đặt > Quản lý dữ liệu, hoặc dùng Zalo Clean để lọc media theo mốc thời gian rồi chọn Dọn an toàn hoặc Dọn nhanh. Ảnh, video đã xóa khỏi máy có thể không còn mở được trong cuộc trò chuyện, nên hãy lưu riêng những tệp quan trọng trước.",
+        "Muốn giảm dung lượng mà vẫn giữ tin nhắn, hãy chỉ xóa bộ nhớ đệm và tệp ảnh, video, âm thanh; đừng xóa cả thư mục dữ liệu Zalo vì cơ sở dữ liệu tin nhắn cũng nằm trong đó. Bạn có thể làm trong Zalo PC tại Cài đặt > Quản lý dữ liệu, hoặc dùng Zalo Clean để dọn ảnh, video, file cũ hơn số tháng bạn chọn giữ lại, rồi chọn Đưa vào Thùng rác hoặc Xoá hẳn. Ảnh, video đã xóa khỏi máy có thể không còn mở được trong cuộc trò chuyện, nên hãy lưu riêng những tệp quan trọng trước.",
       sections: [
         {
           heading: "1. Chuẩn bị trước khi xóa",
@@ -71,25 +72,25 @@ export const blogPosts: BlogPost[] = [
           },
         },
         {
-          heading: "3. Cách 2: Lọc media theo thời gian bằng Zalo Clean",
+          heading: "3. Cách 2: Dọn theo mốc tháng bằng Zalo Clean",
           paragraphs: [
-            "[Zalo Clean](/) là phần mềm độc lập cho Windows, quét và xử lý dữ liệu ngay trên máy. Ứng dụng dọn ba nhóm tệp là ảnh, video và âm thanh; không đọc nội dung tin nhắn và không xóa cơ sở dữ liệu tin nhắn. Các thư mục khác trong dữ liệu Zalo không thuộc phạm vi dọn media, nên dung lượng giải phóng được có thể nhỏ hơn tổng dung lượng Zalo đang chiếm.",
+            "[Zalo Clean](/) là phần mềm độc lập cho Windows, quét và xử lý dữ liệu ngay trên máy. Bản miễn phí dọn bộ nhớ tạm, nhật ký lỗi, ảnh xem trước (bản thu nhỏ Zalo tự tạo), gói cập nhật và bản Zalo cũ. Có license thì dọn thêm ảnh, video, tin nhắn thoại, file đã nhận theo mốc tháng, ảnh bị lưu hai lần và tài khoản Zalo khác không còn dùng. Ứng dụng không đọc nội dung tin nhắn, không sửa cơ sở dữ liệu tin nhắn và chỉ dọn khi Zalo đã thoát hẳn.",
           ],
           list: [
-            "Bước 1: [Tải Zalo Clean cho Windows](/download), mở ứng dụng và quét. Quét và xem trước miễn phí.",
-            "Bước 2: Chọn nhóm tệp và mốc thời gian muốn giữ lại, ví dụ 30 ngày, 90 ngày hoặc 1 năm gần nhất.",
-            "Bước 3: Xem dung lượng ước tính, chọn Dọn an toàn (chuyển vào Thùng rác Windows) hoặc Dọn nhanh (xóa vĩnh viễn), rồi xác nhận.",
+            "Bước 1: [Tải Zalo Clean cho Windows](/download), mở ứng dụng và quét. Quét và dọn cơ bản miễn phí.",
+            "Bước 2: Tích các mục muốn dọn. Với ảnh, video và file đã nhận, chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất cho từng mục; ứng dụng ghi rõ sẽ dọn những file từ trước tháng nào.",
+            "Bước 3: Thoát hẳn Zalo PC, chọn Đưa vào Thùng rác (lấy lại được) hoặc Xoá hẳn (xoá vĩnh viễn), rồi bấm Dọn ngay.",
           ],
           callout: {
             type: "tip",
             text:
-              "Chưa chắc nên chọn chế độ nào? Xem [Dọn nhanh và Dọn an toàn khác nhau thế nào](/blog/don-nhanh-va-don-an-toan-khac-nhau-the-nao). Dọn an toàn chỉ giải phóng dung lượng sau khi bạn làm trống Thùng rác.",
+              "Chưa chắc nên chọn cách nào? Xem [Xoá hẳn và Đưa vào Thùng rác khác nhau thế nào](/blog/xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao). Đưa vào Thùng rác chỉ trống ổ đĩa sau khi bạn dọn Thùng rác.",
           },
         },
         {
           heading: "So sánh: xóa thủ công và dùng Zalo Clean",
           paragraphs: [
-            "Bảng dưới so sánh ba cách tự làm và hai chế độ của Zalo Clean:",
+            "Bảng dưới so sánh hai cách tự làm và hai cách dọn của Zalo Clean:",
           ],
           table: {
             caption: "So sánh các cách xóa dữ liệu Zalo trên máy tính",
@@ -110,18 +111,18 @@ export const blogPosts: BlogPost[] = [
                 "Miễn phí",
               ],
               [
-                "Zalo Clean: Dọn an toàn",
-                "Ảnh, video, âm thanh theo mốc thời gian",
-                "Khôi phục từ Thùng rác trước khi làm trống",
-                "Chưa giải phóng dung lượng cho đến khi làm trống Thùng rác",
-                "Quét miễn phí; license trọn đời từ 29.000đ",
+                "Zalo Clean: Đưa vào Thùng rác",
+                "Theo mục (bộ nhớ tạm, ảnh, video, file đã nhận…), mốc 3–24 tháng",
+                "Lấy lại từ Thùng rác trước khi dọn Thùng rác",
+                "Ổ đĩa chỉ trống sau khi dọn Thùng rác",
+                "Dọn cơ bản miễn phí; dọn sâu cần license trọn đời từ 29.000đ",
               ],
               [
-                "Zalo Clean: Dọn nhanh",
-                "Ảnh, video, âm thanh theo mốc thời gian",
-                "Không khôi phục được từ Thùng rác",
-                "Giải phóng dung lượng ngay, cần kiểm tra kỹ trước",
-                "Quét miễn phí; license trọn đời từ 29.000đ",
+                "Zalo Clean: Xoá hẳn",
+                "Theo mục (bộ nhớ tạm, ảnh, video, file đã nhận…), mốc 3–24 tháng",
+                "Không lấy lại được",
+                "Ổ đĩa trống ngay, cần kiểm tra kỹ trước",
+                "Dọn cơ bản miễn phí; dọn sâu cần license trọn đời từ 29.000đ",
               ],
             ],
           },
@@ -154,18 +155,18 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Zalo Clean có xóa tài liệu như Word, Excel hay PDF không?",
         answer:
-          "Zalo Clean tập trung vào ba nhóm media là ảnh, video và âm thanh. Với tài liệu đính kèm, bạn tự kiểm tra và quản lý trong Zalo PC.",
+          "Có, nếu bạn chọn. Từ bản 1.0, mục \"File đã nhận qua Zalo\" (tài liệu, file nén… nhận trong trò chuyện) dọn được theo mốc tháng, cần license. Thư mục Zalo Received Files, nơi bạn chủ động lưu file về, không bao giờ bị dọn.",
       },
       {
         question: "Đã xóa nhầm ảnh, video thì lấy lại được không?",
         answer:
-          "Nếu tệp được chuyển vào Thùng rác Windows, ví dụ khi dùng Dọn an toàn, bạn có thể khôi phục trước khi Thùng rác bị làm trống. Tệp đã xóa vĩnh viễn, kể cả bằng Dọn nhanh, không lấy lại được từ Thùng rác.",
+          "Nếu bạn chọn Đưa vào Thùng rác, file nằm trong Thùng rác Windows và lấy lại được cho tới khi bạn dọn Thùng rác. File đã Xoá hẳn thì không lấy lại được.",
       },
     ],
     relatedSlugs: [
       "thu-muc-du-lieu-zalo-pc-nam-o-dau",
       "chuyen-du-lieu-zalo-pc-sang-o-d",
-      "don-nhanh-va-don-an-toan-khac-nhau-the-nao",
+      "xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao",
       "cache-zalo-pc-la-gi-co-nen-xoa-khong",
     ],
   },
@@ -175,6 +176,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Hướng dẫn chuyển dữ liệu Zalo PC sang ổ D bằng tính năng có sẵn trên Windows, so sánh với zCloud và việc dọn bớt dữ liệu, kèm lưu ý an toàn.",
     publishedAt: "2026-11-28",
+    updatedAt: "2026-12-21",
     author: "Đội ngũ VUVINA",
     readingTime: "5 phút",
     category: "Hướng dẫn",
@@ -253,7 +255,7 @@ export const blogPosts: BlogPost[] = [
           callout: {
             type: "tip",
             text:
-              "Có thể kết hợp: [dọn media cũ không cần nữa](/blog/xoa-du-lieu-zalo-tren-may-tinh-khong-mat-tin-nhan) trước, rồi chuyển phần còn lại sang ổ D để rút ngắn thời gian chuyển. [Zalo Clean](/) giúp xem trước ảnh, video, âm thanh theo mốc thời gian; [tải cho Windows](/download) để quét miễn phí.",
+              "Có thể kết hợp: [dọn media cũ không cần nữa](/blog/xoa-du-lieu-zalo-tren-may-tinh-khong-mat-tin-nhan) trước, rồi chuyển phần còn lại sang ổ D để rút ngắn thời gian chuyển. [Zalo Clean](/) cho xem dung lượng từng mục và dọn ảnh, video, file cũ theo mốc tháng; [tải cho Windows](/download) để quét miễn phí.",
           },
         },
       ],
@@ -285,6 +287,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Đường dẫn thư mục dữ liệu Zalo PC trên Windows, các thư mục con chiếm dung lượng, cách kiểm tra bằng File Explorer hoặc PowerShell và thư mục không nên xóa.",
     publishedAt: "2026-11-28",
+    updatedAt: "2026-12-21",
     author: "Đội ngũ VUVINA",
     readingTime: "5 phút",
     category: "Kiến thức kỹ thuật",
@@ -321,7 +324,7 @@ export const blogPosts: BlogPost[] = [
               ],
               [
                 "Zalo Data\\media",
-                "Tệp theo từng tài khoản, gồm ảnh, video, âm thanh trong ZaloDownloads",
+                "Tệp theo từng tài khoản: ảnh, video, tin nhắn thoại, file nhận trong ZaloDownloads",
                 "117,58 GB (khoảng 94% Zalo Data)",
                 "Dọn có chọn lọc",
               ],
@@ -335,7 +338,7 @@ export const blogPosts: BlogPost[] = [
                 "%APPDATA%\\ZaloData",
                 "Cấu hình, nhật ký, bộ nhớ đệm",
                 "0,68 GB",
-                "Không xóa cả thư mục",
+                "Không xóa cả thư mục; Zalo Clean dọn riêng nhật ký và bộ nhớ đệm",
               ],
               [
                 "ZaloData\\Partitions",
@@ -353,7 +356,7 @@ export const blogPosts: BlogPost[] = [
                 "%LOCALAPPDATA%\\Programs\\Zalo",
                 "Chương trình Zalo, trên máy thử còn 3 thư mục phiên bản",
                 "1,76 GB",
-                "Không xóa tay",
+                "Không xóa tay; Zalo Clean dọn bản cũ, giữ bản đang dùng",
               ],
               [
                 "%LOCALAPPDATA%\\zalo-updater",
@@ -367,27 +370,27 @@ export const blogPosts: BlogPost[] = [
         {
           heading: "3. Bên trong thư mục media",
           paragraphs: [
-            "Với cấu trúc theo tài khoản mà Zalo Clean nhận diện, mỗi tài khoản có một thư mục đặt tên bằng dãy số trong media. Ứng dụng xử lý ba thư mục picture (ảnh), video (video) và voice (âm thanh) bên trong ZaloDownloads. Bản cũ hơn có thể đặt tệp trực tiếp trong ZaloData\\media.",
-            "Trên máy thử, ZaloDownloads chiếm 117,22 GB, trong đó picture, video và voice cộng lại khoảng 47,96 GB. Thư mục lớn nhất là resource. Chúng tôi chỉ đo dung lượng, không mở tệp, nên không kết luận bên trong các thư mục còn lại chứa gì.",
+            "Mỗi tài khoản có một thư mục đặt tên bằng dãy số trong media. Zalo bản mới lưu tệp của từng cuộc trò chuyện trong ZaloDownloads\\resource, gồm picture (ảnh), video, voice (tin nhắn thoại), file và fileNoise (file nhận), richThumb và Cache (ảnh xem trước). Các thư mục picture, video bên ngoài resource thường là bản lưu hai lần của cùng một file. Bản cũ hơn có thể đặt tệp trực tiếp trong ZaloData\\media.",
+            "Trên máy thử, ZaloDownloads chiếm 117,22 GB theo cách Windows tính. Nhiều tệp trong picture, video, Cache, fileNoise, richThumb là cùng một file với bản trong resource (Windows gọi là hard link), nên cộng dung lượng từng thư mục sẽ ra số lớn hơn thực tế. Zalo Clean nhận ra các file này, chỉ tính dung lượng một lần và chỉ xoá khi xoá được cùng lúc mọi tên của file.",
           ],
           table: {
             caption: "Các thư mục con trong ZaloDownloads đo trên một máy thử",
-            headers: ["Thư mục con", "Đo trên một máy thử", "Zalo Clean có dọn không"],
+            headers: ["Thư mục con", "Đo trên một máy thử", "Zalo Clean 1.0 dọn thế nào"],
             rows: [
-              ["resource", "65,62 GB", "Không"],
-              ["picture", "29,35 GB", "Có (ảnh)"],
-              ["video", "18,59 GB", "Có (video)"],
-              ["Cache", "2,01 GB", "Không"],
-              ["fileNoise", "0,81 GB", "Không"],
-              ["richThumb", "0,79 GB", "Không"],
-              ["file", "0,03 GB", "Không"],
-              ["voice", "0,02 GB", "Có (âm thanh)"],
+              ["resource", "65,62 GB", "Ảnh, video, tin nhắn thoại, file nhận theo mốc tháng (license)"],
+              ["picture", "29,35 GB", "Bản ảnh lưu hai lần (license)"],
+              ["video", "18,59 GB", "Bản video lưu hai lần (license)"],
+              ["Cache", "2,01 GB", "Ảnh xem trước (miễn phí)"],
+              ["fileNoise", "0,81 GB", "File đã nhận theo mốc tháng (license)"],
+              ["richThumb", "0,79 GB", "Ảnh xem trước (miễn phí)"],
+              ["file", "0,03 GB", "File đã nhận theo mốc tháng (license)"],
+              ["voice", "0,02 GB", "Tin nhắn thoại theo mốc tháng (license)"],
             ],
           },
           callout: {
             type: "note",
             text:
-              "Vì vậy dung lượng Zalo Clean ước tính có thể dọn thường nhỏ hơn tổng thư mục dữ liệu. Đừng tự xóa thư mục resource khi chưa biết nội dung của nó.",
+              "Số đo theo thư mục ở bảng trên lấy từ File Explorer nên có phần trùng nhau; Zalo Clean hiển thị dung lượng thật sau khi bỏ phần trùng. Đừng tự xóa thư mục resource bằng tay: tin nhắn vẫn còn nhưng ảnh, video trong đó sẽ không mở lại được.",
           },
         },
         {
@@ -399,7 +402,7 @@ export const blogPosts: BlogPost[] = [
             '"{0:N2} GB" -f ((Get-ChildItem "$env:APPDATA\\ZaloData" -Recurse -File -Force -ErrorAction SilentlyContinue | Measure-Object -Property Length -Sum).Sum / 1GB)',
           list: [
             "Đổi đường dẫn trong lệnh nếu dữ liệu của bạn nằm ở ổ khác. Thư mục nhiều tệp có thể mất vài phút để tính.",
-            "[Zalo Clean](/) cho phép quét và xem trước dung lượng media theo nhóm miễn phí; [tải cho Windows](/download).",
+            "[Zalo Clean](/) quét miễn phí và cho biết dung lượng từng mục, theo tháng; [tải cho Windows](/download).",
           ],
           callout: {
             type: "warning",
@@ -413,7 +416,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Thư mục Zalo Received Files là gì?",
         answer:
-          "Đây là thư mục có thể xuất hiện trong Documents của người dùng. Trên máy thử của chúng tôi thư mục này đang trống. Hãy mở và kiểm tra trước khi xóa bất cứ thứ gì trong đó.",
+          "Đây là thư mục có thể xuất hiện trong Documents của người dùng, chứa file bạn chủ động lưu về từ Zalo. Zalo Clean không bao giờ dọn thư mục này. Hãy tự mở và kiểm tra trước khi xóa bất cứ thứ gì trong đó.",
       },
       {
         question: "Có xóa được thư mục ZaloData không?",
@@ -435,9 +438,9 @@ export const blogPosts: BlogPost[] = [
     slug: "zalo-pc-day-bo-nho-nguyen-nhan-cach-don-an-toan",
     title: "Zalo PC đầy bộ nhớ: nguyên nhân và cách dọn an toàn",
     description:
-      "Tìm hiểu nguyên nhân Zalo PC làm đầy ổ C và hướng dẫn cách quét, xem trước dữ liệu media để dọn dung lượng an toàn trên máy tính Windows.",
+      "Tìm hiểu nguyên nhân Zalo PC làm đầy ổ C và cách quét, chọn mục và dọn dung lượng an toàn trên máy tính Windows bằng Zalo Clean.",
     publishedAt: "2026-10-12",
-    updatedAt: "2026-10-18",
+    updatedAt: "2026-12-21",
     readingTime: "4 phút",
     category: "Tối ưu dung lượng",
     content: {
@@ -471,33 +474,33 @@ export const blogPosts: BlogPost[] = [
         {
           heading: "3. Cách kiểm tra và dọn dẹp dữ liệu an toàn với Zalo Clean",
           paragraphs: [
-            "Để giải quyết bài toán dung lượng mà vẫn đảm bảo an toàn cho máy tính, bạn có thể [tải Zalo Clean cho Windows](/download) để quét và xem trước dữ liệu media hoàn toàn miễn phí.",
+            "Để giải quyết bài toán dung lượng mà vẫn đảm bảo an toàn cho máy tính, bạn có thể [tải Zalo Clean cho Windows](/download): quét và dọn cơ bản (bộ nhớ tạm, ảnh xem trước, bản Zalo cũ) hoàn toàn miễn phí.",
             "Zalo Clean hoạt động cục bộ trực tiếp trên máy tính Windows, không can thiệp vào nội dung tin nhắn văn bản hay thông tin tài khoản. Quy trình dọn dẹp diễn ra minh bạch qua các bước:",
           ],
           list: [
-            "Bước 1: Quét kiểm tra dung lượng media (ảnh, video, âm thanh) và đo lường dung lượng cache hiện có trên máy tính.",
-            "Bước 2: Xem trước danh sách tệp theo từng nhóm và chủ động chọn mốc thời gian giữ lại (ví dụ: giữ lại dữ liệu trong 30 ngày, 90 ngày hoặc 1 năm gần nhất).",
-            "Bước 3: Chọn phương thức xử lý phù hợp và xác nhận dọn dẹp.",
+            "Bước 1: Quét để xem Zalo PC đang chiếm bao nhiêu, chia theo ảnh, video, file nhận, bộ nhớ tạm, bản cài Zalo và theo tháng.",
+            "Bước 2: Tích các mục muốn dọn; với ảnh, video và file đã nhận, chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất cho từng mục.",
+            "Bước 3: Thoát hẳn Zalo PC, chọn Xoá hẳn hoặc Đưa vào Thùng rác rồi bấm Dọn ngay.",
           ],
         },
         {
-          heading: "4. Lựa chọn giữa Dọn nhanh và Dọn an toàn",
+          heading: "4. Lựa chọn giữa Xoá hẳn và Đưa vào Thùng rác",
           paragraphs: [
-            "Zalo Clean cung cấp hai phương thức dọn dẹp rõ ràng để người dùng lựa chọn tùy theo nhu cầu:",
-            "1. Dọn nhanh (Khuyên dùng): Xóa trực tiếp các tệp media đã chọn ngoài mốc thời gian giữ lại, giúp giải phóng dung lượng ổ C ngay lập tức.",
-            "2. Dọn an toàn: Chuyển các tệp media đã chọn vào Thùng rác (Recycle Bin) của Windows. Phương thức này giúp bạn có cơ hội kiểm tra lại và khôi phục tệp nếu cần trước khi dọn sạch Thùng rác.",
+            "Zalo Clean có hai cách dọn, bạn chọn ở bước xác nhận:",
+            "1. Xoá hẳn: Xoá vĩnh viễn những mục đã chọn, ổ C trống ngay. Không lấy lại được.",
+            "2. Đưa vào Thùng rác: Chuyển những mục đã chọn vào Thùng rác (Recycle Bin) của Windows, lấy lại được cho tới khi bạn dọn Thùng rác. Ổ đĩa chỉ trống sau khi dọn Thùng rác.",
           ],
           callout: {
             type: "tip",
             text:
-              "Bạn có thể truy cập trang [Tải Zalo Clean cho Windows](/download) để trải nghiệm chức năng quét và xem trước dữ liệu media miễn phí trước khi quyết định dọn dẹp.",
+              "Bạn có thể truy cập trang [Tải Zalo Clean cho Windows](/download) để quét và dọn cơ bản miễn phí trước khi quyết định mua license.",
           },
         },
       ],
     },
     relatedSlugs: [
       "cache-zalo-pc-la-gi-co-nen-xoa-khong",
-      "don-nhanh-va-don-an-toan-khac-nhau-the-nao",
+      "xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao",
     ],
   },
   {
@@ -506,7 +509,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Tìm hiểu bản chất bộ nhớ cache Zalo PC, sự khác biệt giữa cache và media, giải đáp thắc mắc xóa cache có mất tin nhắn không và hướng dẫn dọn dung lượng an toàn.",
     publishedAt: "2026-10-12",
-    updatedAt: "2026-10-18",
+    updatedAt: "2026-12-21",
     readingTime: "4 phút",
     category: "Kiến thức kỹ thuật",
     content: {
@@ -547,8 +550,8 @@ export const blogPosts: BlogPost[] = [
           heading: "4. Giải pháp tối ưu dung lượng thực tế và an toàn",
           paragraphs: [
             "Để giải phóng dung lượng Zalo PC hiệu quả và bền vững, phương pháp tối ưu là giữ nguyên cơ sở dữ liệu tin nhắn, kiểm tra dung lượng cache để nắm tổng thể, và tập trung lọc dọn kho media cũ theo mốc thời gian.",
-            "Ứng dụng Zalo Clean trên Windows được phát triển để thực hiện chính xác quy trình này. Bạn có thể [tải Zalo Clean cho Windows](/download) để kiểm tra dung lượng cache và quét toàn bộ ảnh, video Zalo PC trên máy tính hoàn toàn miễn phí.",
-            "Với Zalo Clean, bạn xem trước được dữ liệu, chủ động chọn mốc thời gian muốn giữ lại (30 ngày, 90 ngày, 1 năm...) và chọn giữa Dọn nhanh (xóa trực tiếp giải phóng ổ C) hoặc Dọn an toàn (chuyển vào Thùng rác để kiểm tra lại).",
+            "Ứng dụng Zalo Clean trên Windows được phát triển để thực hiện chính xác quy trình này. Bạn có thể [tải Zalo Clean cho Windows](/download) để quét toàn bộ dữ liệu Zalo PC và dọn bộ nhớ tạm, ảnh xem trước miễn phí.",
+            "Với Zalo Clean, bạn xem dung lượng từng mục, chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất cho ảnh, video, file đã nhận, và chọn giữa Xoá hẳn (ổ C trống ngay) hoặc Đưa vào Thùng rác (lấy lại được khi cần).",
           ],
           callout: {
             type: "tip",
@@ -560,7 +563,7 @@ export const blogPosts: BlogPost[] = [
     },
     relatedSlugs: [
       "zalo-pc-day-bo-nho-nguyen-nhan-cach-don-an-toan",
-      "don-nhanh-va-don-an-toan-khac-nhau-the-nao",
+      "xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao",
     ],
   },
   {
@@ -569,6 +572,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Hiểu đúng về cảnh báo Microsoft Defender SmartScreen khi tải ứng dụng Windows chưa có chữ ký số và 3 bước xử lý an toàn từ zaloclean.com.",
     publishedAt: "2026-10-12",
+    updatedAt: "2026-12-21",
     readingTime: "4 phút",
     category: "Bảo mật & Cài đặt",
     content: {
@@ -579,7 +583,7 @@ export const blogPosts: BlogPost[] = [
           heading: "1. Microsoft Defender SmartScreen là gì?",
           paragraphs: [
             "Microsoft Defender SmartScreen là tính năng bảo mật tích hợp sẵn trong Windows nhằm ngăn chặn các tệp thực thi chưa rõ nguồn gốc hoặc chưa có đủ độ uy tín (reputation) tải xuống trên hệ thống của Microsoft.",
-            "Hiện tại, Zalo Clean đang ở phiên bản beta và chưa trang bị chứng chỉ chữ ký số doanh nghiệp (EV Code Signing). Do đó, Windows sẽ hiển thị cảnh báo để nhắc nhở người dùng tự kiểm tra nguồn gốc trước khi chạy.",
+            "Zalo Clean 1.0 chưa có chữ ký số (code signing). Do đó, Windows có thể hiển thị cảnh báo để nhắc người dùng tự kiểm tra nguồn gốc trước khi chạy.",
           ],
           callout: {
             type: "note",
@@ -614,59 +618,60 @@ export const blogPosts: BlogPost[] = [
     },
     relatedSlugs: [
       "zalo-pc-day-bo-nho-nguyen-nhan-cach-don-an-toan",
-      "don-nhanh-va-don-an-toan-khac-nhau-the-nao",
+      "xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao",
     ],
   },
   {
-    slug: "don-nhanh-va-don-an-toan-khac-nhau-the-nao",
-    title: "Dọn nhanh và Dọn an toàn trong Zalo Clean khác nhau thế nào?",
+    slug: "xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao",
+    title: "Xoá hẳn và Đưa vào Thùng rác trong Zalo Clean khác nhau thế nào?",
     description:
-      "So sánh chi tiết 2 phương thức dọn media trong Zalo Clean: Dọn nhanh (xóa vĩnh viễn, khuyên dùng) và Dọn an toàn (chuyển vào Thùng rác Windows).",
+      "So sánh 2 cách dọn trong Zalo Clean: Xoá hẳn (ổ đĩa trống ngay, không lấy lại được) và Đưa vào Thùng rác (lấy lại được, ổ đĩa trống sau khi dọn Thùng rác).",
     publishedAt: "2026-10-12",
+    updatedAt: "2026-12-21",
     readingTime: "4 phút",
     category: "Tính năng sản phẩm",
     content: {
       lead:
-        "Khi thực hiện dọn dẹp dữ liệu media Zalo PC trên Zalo Clean, ứng dụng cung cấp hai phương thức xử lý riêng biệt: Dọn nhanh và Dọn an toàn. Hiểu rõ sự khác biệt giữa hai chế độ này giúp bạn lựa chọn phương án tối ưu nhất.",
+        "Ở bước xác nhận trước khi dọn, Zalo Clean cho bạn chọn một trong hai cách: Xoá hẳn hoặc Đưa vào Thùng rác. Hiểu rõ khác biệt giúp bạn chọn đúng cách cho mình. (Trước bản 1.0, hai cách này được gọi là Dọn nhanh và Dọn an toàn.)",
       sections: [
         {
-          heading: "1. Phương thức 1: Dọn nhanh (Khuyên dùng)",
+          heading: "1. Xoá hẳn",
           paragraphs: [
-            "Dọn nhanh là chế độ mặc định và được khuyên dùng trong Zalo Clean dành cho những trường hợp bạn đã xem trước và chắc chắn không cần giữ lại các tệp media cũ.",
-            "Đặc điểm chính của Dọn nhanh:",
+            "Xoá hẳn là lựa chọn mặc định, dành cho khi bạn đã xem lại và chắc chắn không cần giữ những mục đã chọn.",
+            "Đặc điểm chính của Xoá hẳn:",
           ],
           list: [
-            "Cơ chế: Xóa trực tiếp các tệp hình ảnh, video và âm thanh đã chọn theo mốc thời gian lọc.",
-            "Tác động dung lượng: Giải phóng dung lượng ổ cứng ngay lập tức sau khi hoàn tất.",
-            "Khả năng khôi phục: Tệp không chuyển qua Thùng rác Windows, do đó không thể phục hồi từ Thùng rác sau khi đã dọn.",
+            "Cơ chế: Xoá vĩnh viễn các file thuộc những mục bạn đã tích (và cũ hơn số tháng giữ lại, với mục theo thời gian).",
+            "Tác động dung lượng: Ổ đĩa trống ngay sau khi dọn xong.",
+            "Khả năng khôi phục: Không qua Thùng rác Windows nên không lấy lại được.",
           ],
         },
         {
-          heading: "2. Phương thức 2: Dọn an toàn (Có thể khôi phục)",
+          heading: "2. Đưa vào Thùng rác",
           paragraphs: [
-            "Dọn an toàn là lựa chọn thận trọng dành cho người dùng muốn có thêm cơ hội kiểm tra lại các tệp sau khi dọn.",
-            "Đặc điểm chính của Dọn an toàn:",
+            "Đưa vào Thùng rác là lựa chọn thận trọng, dành cho khi bạn muốn còn cơ hội lấy lại file sau khi dọn.",
+            "Đặc điểm chính của Đưa vào Thùng rác:",
           ],
           list: [
-            "Cơ chế: Chuyển các tệp media đã chọn vào Thùng rác (Recycle Bin) của hệ điều hành Windows thay vì xóa vĩnh viễn.",
-            "Tác động dung lượng: Dung lượng ổ cứng chưa được giải phóng ngay; dung lượng chỉ thực sự được giải phóng khi bạn làm trống Thùng rác.",
-            "Khả năng khôi phục: Bạn có thể mở Thùng rác và khôi phục lại bất kỳ tệp nào trước khi thực hiện dọn dẹp Thùng rác.",
+            "Cơ chế: Chuyển các file đã chọn vào Thùng rác (Recycle Bin) của Windows thay vì xoá vĩnh viễn.",
+            "Tác động dung lượng: Ổ đĩa chưa trống ngay; chỉ trống sau khi bạn dọn Thùng rác.",
+            "Khả năng khôi phục: Mở Thùng rác và khôi phục file bất kỳ, cho tới khi bạn dọn Thùng rác.",
           ],
           callout: {
             type: "tip",
             text:
-              "Tóm tắt: Chọn Dọn nhanh khi bạn cần lấy lại dung lượng ổ C ngay lập tức; chọn Dọn an toàn khi bạn muốn giữ bước kiểm tra dự phòng trong Thùng rác.",
+              "Tóm tắt: Chọn Xoá hẳn khi cần ổ C trống ngay; chọn Đưa vào Thùng rác khi muốn giữ một lớp dự phòng.",
           },
         },
         {
           heading: "3. Điểm chung của cả hai phương thức",
           paragraphs: [
-            "Dù chọn Dọn nhanh hay Dọn an toàn, Zalo Clean đều tuân thủ các nguyên tắc bảo vệ dữ liệu nghiêm ngặt:",
+            "Dù chọn cách nào, Zalo Clean đều giữ các nguyên tắc sau:",
           ],
           list: [
-            "Chỉ tác động lên các nhóm media (ảnh, video, âm thanh) và mốc thời gian bạn đã chủ động tích chọn.",
+            "Chỉ dọn những mục và mốc tháng bạn đã chủ động chọn; chỉ dọn khi Zalo đã thoát hẳn.",
             "Quá trình quét và dọn diễn ra 100% cục bộ trên máy tính, không gửi dữ liệu lên máy chủ.",
-            "Không đọc nội dung tin nhắn văn bản, danh bạ hay can thiệp vào tài khoản Zalo của bạn.",
+            "Không đọc nội dung tin nhắn, không sửa cơ sở dữ liệu Zalo; tài khoản đang dùng không bao giờ bị dọn.",
           ],
         },
       ],
