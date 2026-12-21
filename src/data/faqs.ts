@@ -2,6 +2,12 @@
 
 export const homeFaqs = [
   {
+    id: "faq-0",
+    question: "Zalo Clean là gì?",
+    answer:
+      "Zalo Clean là phần mềm cho Windows 10/11 (64-bit), do VUVINA phát triển, giúp quét và dọn dữ liệu Zalo PC ngay trên máy để giải phóng ổ C. Bản miễn phí dọn bộ nhớ tạm, nhật ký lỗi, ảnh xem trước và bản Zalo cũ; license trọn đời từ 29.000đ mở phần dọn ảnh, video, file cũ theo mốc tháng và tài khoản Zalo không còn dùng. Ứng dụng không đọc tin nhắn và không phải sản phẩm của Zalo hay VNG.",
+  },
+  {
     id: "faq-1",
     question: "Zalo Clean có gửi dữ liệu của tôi lên mạng không?",
     answer:

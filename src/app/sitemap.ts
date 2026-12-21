@@ -12,6 +12,8 @@ const PAGE_MODIFIED = {
   privacy: "2026-10-09",
   terms: "2026-11-28",
   disclaimer: "2026-10-09",
+  about: "2026-12-21",
+  versions: "2026-12-21",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -22,6 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl("/"), lastModified: PAGE_MODIFIED.home, changeFrequency: "weekly", priority: 1 },
     { url: absoluteUrl("/download/"), lastModified: PAGE_MODIFIED.download, changeFrequency: "weekly", priority: 0.9 },
     { url: absoluteUrl("/blog/"), lastModified: latestPostDate, changeFrequency: "weekly", priority: 0.8 },
+    { url: absoluteUrl("/gioi-thieu/"), lastModified: PAGE_MODIFIED.about, changeFrequency: "monthly", priority: 0.6 },
+    { url: absoluteUrl("/phien-ban/"), lastModified: PAGE_MODIFIED.versions, changeFrequency: "monthly", priority: 0.6 },
     ...posts.map((post) => ({
       url: absoluteUrl(`/blog/${post.slug}/`),
       lastModified: getPostModifiedDate(post),

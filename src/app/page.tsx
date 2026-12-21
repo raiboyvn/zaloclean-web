@@ -86,7 +86,7 @@ const jsonLd = {
         "Không dọn khi Zalo đang mở",
       ],
       isAccessibleForFree: true,
-      releaseNotes: absoluteUrl("/download/"),
+      releaseNotes: absoluteUrl("/phien-ban/"),
       datePublished: "2026-12-21",
     },
     faqPageJsonLd("/", homeFaqs),

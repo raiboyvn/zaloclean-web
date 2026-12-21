@@ -113,7 +113,7 @@ export default function DownloadPage() {
             </div>
 
             <p className="mt-4 text-xs sm:text-sm text-on-surface-variant">
-              Bản chính thức {APP_VERSION}. Ứng dụng hiện chưa có chữ ký số; hãy đọc hướng dẫn SmartScreen bên dưới trước khi mở bộ cài.
+              Bản chính thức {APP_VERSION} (<a href="/phien-ban/" className="underline underline-offset-4">xem thay đổi</a>). Ứng dụng hiện chưa có chữ ký số; hãy đọc hướng dẫn SmartScreen bên dưới trước khi mở bộ cài.
             </p>
             <p className="mt-2 max-w-2xl text-xs text-on-surface-variant leading-relaxed">
               {NON_AFFILIATION_NOTICE}

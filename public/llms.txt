@@ -21,6 +21,8 @@ Zalo Clean được phát triển và cung cấp bởi VUVINA — thương hiệ
 
 - [Trang chủ](https://zaloclean.com/): tính năng, so sánh Xoá hẳn và Đưa vào Thùng rác, bản miễn phí và bản có license, bảng giá, câu hỏi thường gặp
 - [Tải Zalo Clean cho Windows](https://zaloclean.com/download/): bộ cài, hướng dẫn cài đặt và sử dụng, xử lý SmartScreen
+- [Giới thiệu Zalo Clean](https://zaloclean.com/gioi-thieu/): ai phát triển, cách hoạt động, những gì ứng dụng không làm, giới hạn, liên hệ
+- [Các phiên bản](https://zaloclean.com/phien-ban/): nhật ký thay đổi, bản 1.0.0 và các bản thử nghiệm
 
 ## Hướng dẫn
 

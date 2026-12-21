@@ -2,7 +2,15 @@ import type { ReactNode } from "react";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 
-export default function PolicyPage({ title, children }: { title: string; children: ReactNode }) {
+export default function PolicyPage({
+  title,
+  children,
+  kicker = "PHÁP LÝ & CHÍNH SÁCH // ZALO CLEAN BY VUVINA",
+}: {
+  title: string;
+  children: ReactNode;
+  kicker?: string;
+}) {
   return (
     <div className="min-h-screen flex flex-col bg-surface text-on-surface">
       <Header activePath="policy" />
@@ -10,7 +18,7 @@ export default function PolicyPage({ title, children }: { title: string; childre
         <article className="bg-surface-container-lowest hairline-all p-6 sm:p-10 space-y-8">
           <div className="pb-6 hairline-b">
             <span className="font-mono text-xs uppercase tracking-widest text-blue-electric font-semibold">
-              PHÁP LÝ &amp; CHÍNH SÁCH // ZALO CLEAN BY VUVINA
+              {kicker}
             </span>
             <h1 className="font-heading text-2xl sm:text-4xl font-bold text-ink-black mt-2">
               {title}

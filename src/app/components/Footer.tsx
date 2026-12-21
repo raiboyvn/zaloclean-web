@@ -70,6 +70,16 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link className="hover:text-white transition-colors" href="/gioi-thieu">
+                  Giới thiệu Zalo Clean
+                </Link>
+              </li>
+              <li>
+                <Link className="hover:text-white transition-colors" href="/phien-ban">
+                  Các phiên bản
+                </Link>
+              </li>
+              <li>
                 <a
                   className="hover:text-white transition-colors"
                   href="https://vuvina.vn/"
