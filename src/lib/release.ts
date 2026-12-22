@@ -1,4 +1,4 @@
-export const APP_VERSION = "1.0.0";
+export const APP_VERSION = "1.0.1";
 export const APP_TAG = `v${APP_VERSION}`;
 export const INSTALLER_NAME = `Zalo.Clean.Setup.${APP_VERSION}.exe`;
 export const DOWNLOAD_URL = `https://github.com/raiboyvn/zaloclean-releases/releases/download/${APP_TAG}/${INSTALLER_NAME}`;

@@ -1,6 +1,6 @@
 # Zalo Clean
 
-> Zalo Clean là phần mềm cho Windows 10/11 (64-bit), do VUVINA phát triển và cung cấp, giúp quét và dọn dữ liệu Zalo PC trực tiếp trên máy tính để giải phóng dung lượng ổ C. Bản hiện tại: 1.0.0 (chính thức, phát hành 21/12/2026).
+> Zalo Clean là phần mềm cho Windows 10/11 (64-bit), do VUVINA phát triển và cung cấp, giúp quét và dọn dữ liệu Zalo PC trực tiếp trên máy tính để giải phóng dung lượng ổ C. Bản hiện tại: 1.0.1 (phát hành 22/12/2026).
 
 Zalo Clean là phần mềm tiện ích độc lập, không phải sản phẩm chính thức của Zalo hoặc VNG, không đại diện và không được các đơn vị này tài trợ hoặc bảo chứng.
 
@@ -8,21 +8,21 @@ Zalo Clean được phát triển và cung cấp bởi VUVINA — thương hiệ
 
 ## Thông tin chính
 
-- Phiên bản 1.0.0, bộ cài khoảng 112 MB, chưa có chữ ký số nên Windows SmartScreen có thể cảnh báo (chọn More info → Run anyway nếu tải từ zaloclean.com).
+- Phiên bản 1.0.1, bộ cài khoảng 112 MB, chưa có chữ ký số nên Windows SmartScreen có thể cảnh báo (chọn More info → Run anyway nếu tải từ zaloclean.com).
 - Miễn phí: quét toàn bộ dữ liệu Zalo PC (biểu đồ theo tháng, danh sách file lớn nhất) và dọn bộ nhớ tạm, nhật ký lỗi, ảnh xem trước (bản thu nhỏ Zalo tự tạo), gói cập nhật và bản Zalo cũ còn sót lại.
 - Có license (dọn sâu): ảnh, video, tin nhắn thoại đã gửi và nhận, giữ lại 3, 6, 12 hoặc 24 tháng gần nhất (chọn riêng từng mục); file đã nhận qua Zalo theo mốc tháng; ảnh, video bị lưu hai lần; tài khoản Zalo khác không còn dùng trên máy (chọn từng tài khoản).
 - License trọn đời: 29.000đ (1 thiết bị), 87.000đ (3 thiết bị), 145.000đ (5 thiết bị). Mua trong ứng dụng (Nâng cấp → Mua bản quyền) qua VietQR, nhận mã qua email, kích hoạt tự động.
-- Cách dọn: Xoá hẳn (ổ đĩa trống ngay, không lấy lại được) hoặc Đưa vào Thùng rác (lấy lại được; ổ đĩa chỉ trống sau khi dọn Thùng rác).
+- Cách dọn: xoá hẳn sau khi người dùng xác nhận, ổ đĩa trống ngay, không lấy lại được. Bản 1.0.0 trở về trước có thêm tuỳ chọn Đưa vào Thùng rác; từ bản 1.0.1 đã bỏ.
 - An toàn: không dọn khi Zalo đang mở; chỉ xoá trong thư mục dữ liệu Zalo, không theo lối tắt; kiểm tra lại từng file ngay trước khi xoá; không đọc nội dung tin nhắn, không sửa cơ sở dữ liệu Zalo; tài khoản đang dùng và thư mục "Zalo Received Files" không bao giờ bị dọn.
 - Dữ liệu được quét và dọn trên máy, không upload lên máy chủ. Internet chỉ dùng cho thanh toán và kích hoạt license.
 - Ảnh, video, file đã dọn không mở lại được trong cuộc trò chuyện Zalo; nên lưu riêng file quan trọng trước.
 
 ## Sản phẩm
 
-- [Trang chủ](https://zaloclean.com/): tính năng, so sánh Xoá hẳn và Đưa vào Thùng rác, bản miễn phí và bản có license, bảng giá, câu hỏi thường gặp
+- [Trang chủ](https://zaloclean.com/): tính năng, cách dọn, bản miễn phí và bản có license, bảng giá, câu hỏi thường gặp
 - [Tải Zalo Clean cho Windows](https://zaloclean.com/download/): bộ cài, hướng dẫn cài đặt và sử dụng, xử lý SmartScreen
 - [Giới thiệu Zalo Clean](https://zaloclean.com/gioi-thieu/): ai phát triển, cách hoạt động, những gì ứng dụng không làm, giới hạn, liên hệ
-- [Các phiên bản](https://zaloclean.com/phien-ban/): nhật ký thay đổi, bản 1.0.0 và các bản thử nghiệm
+- [Các phiên bản](https://zaloclean.com/phien-ban/): nhật ký thay đổi, bản 1.0.1, 1.0.0 và các bản thử nghiệm
 
 ## Hướng dẫn
 
@@ -37,7 +37,7 @@ Zalo Clean được phát triển và cung cấp bởi VUVINA — thương hiệ
 - [Thư mục dữ liệu Zalo PC nằm ở đâu trên Windows](https://zaloclean.com/blog/thu-muc-du-lieu-zalo-pc-nam-o-dau/): đường dẫn, thư mục con, cách đo dung lượng
 - [Zalo PC đầy bộ nhớ: nguyên nhân và cách dọn an toàn](https://zaloclean.com/blog/zalo-pc-day-bo-nho-nguyen-nhan-cach-don-an-toan/)
 - [Cache Zalo PC là gì? Có nên xóa không?](https://zaloclean.com/blog/cache-zalo-pc-la-gi-co-nen-xoa-khong/)
-- [Xoá hẳn và Đưa vào Thùng rác trong Zalo Clean khác nhau thế nào?](https://zaloclean.com/blog/xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao/)
+- [Dọn bằng Zalo Clean có lấy lại được không?](https://zaloclean.com/blog/don-bang-zalo-clean-co-lay-lai-duoc-khong/)
 - [SmartScreen là gì? Cách xử lý khi tải Zalo Clean](https://zaloclean.com/blog/smartscreen-la-gi-cach-xu-ly-khi-tai-zalo-clean/)
 
 ## Pháp lý

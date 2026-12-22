@@ -152,6 +152,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Zalo PC chiếm hàng chục GB ổ cứng? Cách xem Zalo đang chiếm bao nhiêu, phần nào dọn được ngay, phần nào cần cân nhắc, và thứ tự dọn để không mất tin nhắn.",
     publishedAt: "2026-12-21",
+    updatedAt: "2026-12-22",
     author: "Đội ngũ VUVINA",
     readingTime: "6 phút",
     category: "Tối ưu dung lượng",
@@ -225,7 +226,7 @@ export const blogPosts: BlogPost[] = [
           callout: {
             type: "tip",
             text:
-              "Chưa chắc chắn thì chọn Đưa vào Thùng rác thay vì Xoá hẳn: ổ C chưa trống ngay, nhưng lấy lại được khi cần. Xem [so sánh hai cách](/blog/xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao).",
+              "Zalo Clean xoá hẳn nên ổ đĩa trống ngay, nhưng không lấy lại được. Chưa chắc chắn thì chọn giữ lại nhiều tháng hơn. Xem [dọn xong có lấy lại được không](/blog/don-bang-zalo-clean-co-lay-lai-duoc-khong).",
           },
         },
         {
@@ -279,12 +280,13 @@ export const blogPosts: BlogPost[] = [
     description:
       "So sánh mục Quản lý dữ liệu của Zalo PC với Zalo Clean: dọn theo cuộc trò chuyện hay theo mốc tháng, những gì mỗi bên dọn được, khả năng lấy lại và chi phí.",
     publishedAt: "2026-12-21",
+    updatedAt: "2026-12-22",
     author: "Đội ngũ VUVINA",
     readingTime: "5 phút",
     category: "Tính năng sản phẩm",
     content: {
       lead:
-        "Zalo PC có sẵn mục Quản lý dữ liệu để dọn theo từng cuộc trò chuyện, dọn bộ nhớ đệm và dữ liệu của tài khoản khác, miễn phí và do chính Zalo làm. Zalo Clean là phần mềm độc lập, dọn theo mục và theo mốc tháng trên tất cả cuộc trò chuyện cùng lúc, cho xem dung lượng trước, và cho chọn đưa vào Thùng rác. Nếu chỉ cần dọn vài cuộc trò chuyện lớn, dùng Zalo PC là đủ; nếu muốn dọn mọi thứ cũ hơn một mốc tháng, Zalo Clean nhanh hơn.",
+        "Zalo PC có sẵn mục Quản lý dữ liệu để dọn theo từng cuộc trò chuyện, dọn bộ nhớ đệm và dữ liệu của tài khoản khác, miễn phí và do chính Zalo làm. Zalo Clean là phần mềm độc lập, dọn theo mục và theo mốc tháng trên tất cả cuộc trò chuyện cùng lúc, và cho xem dung lượng trước. Nếu chỉ cần dọn vài cuộc trò chuyện lớn, dùng Zalo PC là đủ; nếu muốn dọn mọi thứ cũ hơn một mốc tháng, Zalo Clean nhanh hơn.",
       sections: [
         {
           heading: "1. Mục Quản lý dữ liệu của Zalo PC làm được gì",
@@ -312,7 +314,7 @@ export const blogPosts: BlogPost[] = [
           list: [
             "Miễn phí: bộ nhớ tạm, nhật ký lỗi, ảnh xem trước (bản thu nhỏ Zalo tự tạo), gói cập nhật và bản Zalo cũ còn sót lại sau khi cập nhật.",
             "Có license: ảnh, video, tin nhắn thoại và file đã nhận từ trước một mốc tháng, trên mọi cuộc trò chuyện; ảnh, video bị lưu hai lần; tài khoản Zalo khác không còn dùng, chọn từng tài khoản.",
-            "Chọn Xoá hẳn hoặc Đưa vào Thùng rác trước khi dọn; chỉ dọn khi Zalo đã thoát hẳn.",
+            "Xoá hẳn sau khi bạn xác nhận, ổ đĩa trống ngay; chỉ dọn khi Zalo đã thoát hẳn.",
           ],
         },
         {
@@ -324,7 +326,7 @@ export const blogPosts: BlogPost[] = [
             rows: [
               ["Chọn dữ liệu", "Theo từng cuộc trò chuyện", "Theo mục, mốc 3, 6, 12, 24 tháng, trên mọi cuộc trò chuyện"],
               ["Xem trước", "Dung lượng từng cuộc trò chuyện", "Dung lượng từng mục, biểu đồ theo tháng, file lớn nhất"],
-              ["Lấy lại sau khi dọn", "Zalo Help không nêu cách khôi phục", "Lấy lại được nếu chọn Đưa vào Thùng rác"],
+              ["Lấy lại sau khi dọn", "Zalo Help không nêu cách khôi phục", "Không; ứng dụng nhắc và hỏi đồng ý trước khi xoá ảnh, video, file cũ"],
               ["Bản Zalo cũ, gói cập nhật, nhật ký lỗi", "Không có trong hướng dẫn của Zalo Help", "Có (miễn phí)"],
               ["Ảnh, video bị lưu hai lần", "Không có trong hướng dẫn của Zalo Help", "Có (license), chỉ xoá bản thừa có nội dung giống hệt"],
               ["Tài khoản khác trên máy", "Có", "Có (license), chỉ tài khoản không dùng 6 tháng, chọn từng tài khoản"],
@@ -361,7 +363,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Đã có Quản lý dữ liệu trong Zalo PC thì có cần Zalo Clean không?",
         answer:
-          "Không bắt buộc. Zalo Clean hữu ích khi bạn muốn dọn theo mốc tháng trên mọi cuộc trò chuyện cùng lúc, xem dung lượng trước, đưa vào Thùng rác để còn lấy lại, hoặc dọn bản Zalo cũ và ảnh lưu hai lần.",
+          "Không bắt buộc. Zalo Clean hữu ích khi bạn muốn dọn theo mốc tháng trên mọi cuộc trò chuyện cùng lúc, xem dung lượng trước, hoặc dọn bản Zalo cũ và ảnh lưu hai lần.",
       },
       {
         question: "Dùng cả hai có xung đột không?",
@@ -381,6 +383,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Máy tính từng đăng nhập nhiều tài khoản Zalo vẫn giữ ảnh, video, file của từng tài khoản. Cách nhận ra tài khoản không còn dùng và xoá dữ liệu của nó mà không ảnh hưởng tài khoản đang dùng.",
     publishedAt: "2026-12-21",
+    updatedAt: "2026-12-22",
     author: "Đội ngũ VUVINA",
     readingTime: "4 phút",
     category: "Tối ưu dung lượng",
@@ -419,7 +422,7 @@ export const blogPosts: BlogPost[] = [
           callout: {
             type: "warning",
             text:
-              "Sau khi dọn, ảnh, video, file của tài khoản đó không mở lại được trong Zalo trên máy này. Nếu còn cần, hãy chọn Đưa vào Thùng rác thay vì Xoá hẳn, hoặc lưu riêng trước.",
+              "Sau khi dọn, ảnh, video, file của tài khoản đó không mở lại được trong Zalo trên máy này. Nếu còn cần, hãy lưu riêng trước.",
           },
         },
         {
@@ -429,7 +432,7 @@ export const blogPosts: BlogPost[] = [
             "Bước 1: [Tải Zalo Clean](/download), mở và quét.",
             "Bước 2: Ở nhóm dọn sâu, mở mục tài khoản không còn dùng, xem danh sách và bỏ tích tài khoản muốn giữ.",
             "Bước 3: Thoát hẳn Zalo PC.",
-            "Bước 4: Chọn Đưa vào Thùng rác hoặc Xoá hẳn, rồi bấm Dọn ngay.",
+            "Bước 4: Bấm Dọn ngay, xem lại dung lượng rồi xác nhận.",
           ],
         },
       ],
@@ -454,7 +457,7 @@ export const blogPosts: BlogPost[] = [
     relatedSlugs: [
       "thu-muc-du-lieu-zalo-pc-nam-o-dau",
       "zalo-clean-khac-gi-quan-ly-du-lieu-zalo-pc",
-      "xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao",
+      "don-bang-zalo-clean-co-lay-lai-duoc-khong",
     ],
   },
   {
@@ -463,6 +466,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Cách giữ lại ảnh, video, file Zalo PC của vài tháng gần nhất và xoá phần cũ hơn trên mọi cuộc trò chuyện, mốc tháng được tính thế nào và cần lưu ý gì.",
     publishedAt: "2026-12-21",
+    updatedAt: "2026-12-22",
     author: "Đội ngũ VUVINA",
     readingTime: "4 phút",
     category: "Hướng dẫn",
@@ -510,14 +514,14 @@ export const blogPosts: BlogPost[] = [
           heading: "3. Các bước",
           paragraphs: ["Quy trình gồm năm bước:"],
           figures: [
-            { src: "/images/blog/zalo-clean-cach-don.png", alt: "Màn Xác nhận dọn của Zalo Clean với hai lựa chọn Xoá hẳn và Đưa vào Thùng rác", caption: "Bước cuối: chọn Xoá hẳn hoặc Đưa vào Thùng rác trước khi bấm dọn.", width: 1612, height: 342 },
+            { src: "/images/blog/zalo-clean-xac-nhan-don.png", alt: "Màn Xác nhận dọn của Zalo Clean: xoá hẳn, ổ đĩa trống ngay, kèm ô đồng ý khi dọn ảnh, video, file cũ", caption: "Bước cuối: tích ô đồng ý rồi mới bấm dọn được.", width: 1628, height: 308 },
           ],
           list: [
             "Bước 1: [Tải Zalo Clean](/download), mở và quét. Biểu đồ theo tháng cho thấy dữ liệu dồn vào giai đoạn nào.",
             "Bước 2: Ở nhóm dọn sâu, tích mục ảnh, video hoặc file đã nhận.",
             "Bước 3: Chọn số tháng giữ lại cho từng mục, xem dung lượng sẽ dọn.",
             "Bước 4: Thoát hẳn Zalo PC.",
-            "Bước 5: Chọn Đưa vào Thùng rác (lấy lại được) hoặc Xoá hẳn (ổ đĩa trống ngay), rồi bấm Dọn ngay.",
+            "Bước 5: Bấm Dọn ngay, xem lại dung lượng, tích ô đồng ý rồi xác nhận. File được xoá hẳn, ổ đĩa trống ngay.",
           ],
         },
         {
@@ -526,7 +530,7 @@ export const blogPosts: BlogPost[] = [
           list: [
             "Ảnh, video, file đã dọn không mở lại được trong cuộc trò chuyện Zalo; tin nhắn chữ vẫn còn.",
             "Nếu dùng zCloud, đọc [lưu ý của Zalo về zCloud](https://help.zalo.me/huong-dan/chuyen-muc/dich-vu-nang-cao/giai-dap-ve-zcloud/cach-giai-phong-bo-nho-zalo-hieu-qua-voi-zcloud/) trước khi xoá dữ liệu trong trò chuyện.",
-            "Lần đầu dọn, nên chọn Đưa vào Thùng rác, mở Zalo kiểm tra vài ngày rồi mới dọn Thùng rác.",
+            "File đã dọn không lấy lại được. Lần đầu dọn, nên giữ lại 12 hoặc 24 tháng, thấy ổn rồi mới giảm số tháng.",
           ],
         },
       ],
@@ -546,7 +550,7 @@ export const blogPosts: BlogPost[] = [
     relatedSlugs: [
       "xoa-du-lieu-zalo-tren-may-tinh-khong-mat-tin-nhan",
       "zalo-clean-khac-gi-quan-ly-du-lieu-zalo-pc",
-      "xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao",
+      "don-bang-zalo-clean-co-lay-lai-duoc-khong",
     ],
   },
   {
@@ -555,13 +559,13 @@ export const blogPosts: BlogPost[] = [
     description:
       "Cách xóa dữ liệu Zalo trên máy tính theo từng nhóm tệp, giữ nguyên cơ sở dữ liệu tin nhắn: dùng Quản lý dữ liệu của Zalo PC hoặc Zalo Clean.",
     publishedAt: "2026-11-28",
-    updatedAt: "2026-12-21",
+    updatedAt: "2026-12-22",
     author: "Đội ngũ VUVINA",
     readingTime: "5 phút",
     category: "Tối ưu dung lượng",
     content: {
       lead:
-        "Muốn giảm dung lượng mà vẫn giữ tin nhắn, hãy chỉ xóa bộ nhớ đệm và tệp ảnh, video, âm thanh; đừng xóa cả thư mục dữ liệu Zalo vì cơ sở dữ liệu tin nhắn cũng nằm trong đó. Bạn có thể làm trong Zalo PC tại Cài đặt > Quản lý dữ liệu, hoặc dùng Zalo Clean để dọn ảnh, video, file cũ hơn số tháng bạn chọn giữ lại, rồi chọn Đưa vào Thùng rác hoặc Xoá hẳn. Ảnh, video đã xóa khỏi máy có thể không còn mở được trong cuộc trò chuyện, nên hãy lưu riêng những tệp quan trọng trước.",
+        "Muốn giảm dung lượng mà vẫn giữ tin nhắn, hãy chỉ xóa bộ nhớ đệm và tệp ảnh, video, âm thanh; đừng xóa cả thư mục dữ liệu Zalo vì cơ sở dữ liệu tin nhắn cũng nằm trong đó. Bạn có thể làm trong Zalo PC tại Cài đặt > Quản lý dữ liệu, hoặc dùng Zalo Clean để dọn ảnh, video, file cũ hơn số tháng bạn chọn giữ lại. Ảnh, video đã xóa khỏi máy có thể không còn mở được trong cuộc trò chuyện, nên hãy lưu riêng những tệp quan trọng trước.",
       sections: [
         {
           heading: "1. Chuẩn bị trước khi xóa",
@@ -604,18 +608,18 @@ export const blogPosts: BlogPost[] = [
           list: [
             "Bước 1: [Tải Zalo Clean cho Windows](/download), mở ứng dụng và quét. Quét và dọn cơ bản miễn phí.",
             "Bước 2: Tích các mục muốn dọn. Với ảnh, video và file đã nhận, chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất cho từng mục; ứng dụng ghi rõ sẽ dọn những file từ trước tháng nào.",
-            "Bước 3: Thoát hẳn Zalo PC, chọn Đưa vào Thùng rác (lấy lại được) hoặc Xoá hẳn (xoá vĩnh viễn), rồi bấm Dọn ngay.",
+            "Bước 3: Thoát hẳn Zalo PC, bấm Dọn ngay, xem lại dung lượng rồi xác nhận.",
           ],
           callout: {
             type: "tip",
             text:
-              "Chưa chắc nên chọn cách nào? Xem [Xoá hẳn và Đưa vào Thùng rác khác nhau thế nào](/blog/xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao). Đưa vào Thùng rác chỉ trống ổ đĩa sau khi bạn dọn Thùng rác.",
+              "File được xoá hẳn nên ổ đĩa trống ngay, nhưng không lấy lại được. Xem [mục nào cần lưu riêng trước khi dọn](/blog/don-bang-zalo-clean-co-lay-lai-duoc-khong).",
           },
         },
         {
           heading: "So sánh: xóa thủ công và dùng Zalo Clean",
           paragraphs: [
-            "Bảng dưới so sánh hai cách tự làm và hai cách dọn của Zalo Clean:",
+            "Bảng dưới so sánh hai cách tự làm và Zalo Clean:",
           ],
           table: {
             caption: "So sánh các cách xóa dữ liệu Zalo trên máy tính",
@@ -636,14 +640,7 @@ export const blogPosts: BlogPost[] = [
                 "Miễn phí",
               ],
               [
-                "Zalo Clean: Đưa vào Thùng rác",
-                "Theo mục (bộ nhớ tạm, ảnh, video, file đã nhận…), mốc 3–24 tháng",
-                "Lấy lại từ Thùng rác trước khi dọn Thùng rác",
-                "Ổ đĩa chỉ trống sau khi dọn Thùng rác",
-                "Dọn cơ bản miễn phí; dọn sâu cần license trọn đời từ 29.000đ",
-              ],
-              [
-                "Zalo Clean: Xoá hẳn",
+                "Zalo Clean",
                 "Theo mục (bộ nhớ tạm, ảnh, video, file đã nhận…), mốc 3–24 tháng",
                 "Không lấy lại được",
                 "Ổ đĩa trống ngay, cần kiểm tra kỹ trước",
@@ -685,14 +682,14 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Đã xóa nhầm ảnh, video thì lấy lại được không?",
         answer:
-          "Nếu bạn chọn Đưa vào Thùng rác, file nằm trong Thùng rác Windows và lấy lại được cho tới khi bạn dọn Thùng rác. File đã Xoá hẳn thì không lấy lại được.",
+          "File xoá bằng Zalo Clean thì không lấy lại được. File xoá tay bằng phím Delete thường còn trong Thùng rác Windows cho tới khi bạn dọn Thùng rác. Hãy lưu riêng ảnh, video quan trọng trước khi xoá.",
       },
     ],
     relatedSlugs: [
       "xoa-anh-video-file-zalo-cu-theo-thang",
       "zalo-clean-khac-gi-quan-ly-du-lieu-zalo-pc",
       "thu-muc-du-lieu-zalo-pc-nam-o-dau",
-      "xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao",
+      "don-bang-zalo-clean-co-lay-lai-duoc-khong",
     ],
   },
   {
@@ -971,7 +968,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Tìm hiểu nguyên nhân Zalo PC làm đầy ổ C và cách quét, chọn mục và dọn dung lượng an toàn trên máy tính Windows bằng Zalo Clean.",
     publishedAt: "2026-10-12",
-    updatedAt: "2026-12-21",
+    updatedAt: "2026-12-22",
     readingTime: "4 phút",
     category: "Tối ưu dung lượng",
     content: {
@@ -1014,18 +1011,17 @@ export const blogPosts: BlogPost[] = [
           list: [
             "Bước 1: Quét để xem Zalo PC đang chiếm bao nhiêu, chia theo ảnh, video, file nhận, bộ nhớ tạm, bản cài Zalo và theo tháng.",
             "Bước 2: Tích các mục muốn dọn; với ảnh, video và file đã nhận, chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất cho từng mục.",
-            "Bước 3: Thoát hẳn Zalo PC, chọn Xoá hẳn hoặc Đưa vào Thùng rác rồi bấm Dọn ngay.",
+            "Bước 3: Thoát hẳn Zalo PC, bấm Dọn ngay, xem lại dung lượng rồi xác nhận.",
           ],
         },
         {
-          heading: "4. Lựa chọn giữa Xoá hẳn và Đưa vào Thùng rác",
+          heading: "4. Xoá hẳn, ổ C trống ngay",
           paragraphs: [
-            "Zalo Clean có hai cách dọn, bạn chọn ở bước xác nhận:",
-            "1. Xoá hẳn: Xoá vĩnh viễn những mục đã chọn, ổ C trống ngay. Không lấy lại được.",
-            "2. Đưa vào Thùng rác: Chuyển những mục đã chọn vào Thùng rác (Recycle Bin) của Windows, lấy lại được cho tới khi bạn dọn Thùng rác. Ổ đĩa chỉ trống sau khi dọn Thùng rác.",
+            "Zalo Clean xoá hẳn những mục đã chọn, không đưa vào Thùng rác, nên ổ C trống ngay sau khi dọn.",
+            "File đã dọn không lấy lại được. Khi bạn chọn ảnh, video, file cũ, ứng dụng yêu cầu tích ô đồng ý trước; hãy lưu riêng những file còn cần.",
           ],
           figures: [
-            { src: "/images/blog/zalo-clean-cach-don.png", alt: "Hai lựa chọn Xoá hẳn và Đưa vào Thùng rác trong Zalo Clean", caption: "Chọn cách dọn ở bước xác nhận.", width: 1612, height: 342 },
+            { src: "/images/blog/zalo-clean-xac-nhan-don.png", alt: "Màn Xác nhận dọn của Zalo Clean: xoá hẳn, ổ đĩa trống ngay, kèm ô đồng ý khi dọn ảnh, video, file cũ", caption: "Bước xác nhận khi có chọn ảnh, video, file cũ.", width: 1628, height: 308 },
           ],
           callout: {
             type: "tip",
@@ -1037,7 +1033,7 @@ export const blogPosts: BlogPost[] = [
     },
     relatedSlugs: [
       "cache-zalo-pc-la-gi-co-nen-xoa-khong",
-      "xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao",
+      "don-bang-zalo-clean-co-lay-lai-duoc-khong",
     ],
   },
   {
@@ -1046,7 +1042,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Tìm hiểu bản chất bộ nhớ cache Zalo PC, sự khác biệt giữa cache và media, giải đáp thắc mắc xóa cache có mất tin nhắn không và hướng dẫn dọn dung lượng an toàn.",
     publishedAt: "2026-10-12",
-    updatedAt: "2026-12-21",
+    updatedAt: "2026-12-22",
     readingTime: "4 phút",
     category: "Kiến thức kỹ thuật",
     content: {
@@ -1091,7 +1087,7 @@ export const blogPosts: BlogPost[] = [
           paragraphs: [
             "Để giải phóng dung lượng Zalo PC hiệu quả và bền vững, phương pháp tối ưu là giữ nguyên cơ sở dữ liệu tin nhắn, kiểm tra dung lượng cache để nắm tổng thể, và tập trung lọc dọn kho media cũ theo mốc thời gian.",
             "Ứng dụng Zalo Clean trên Windows được phát triển để thực hiện chính xác quy trình này. Bạn có thể [tải Zalo Clean cho Windows](/download) để quét toàn bộ dữ liệu Zalo PC và dọn bộ nhớ tạm, ảnh xem trước miễn phí.",
-            "Với Zalo Clean, bạn xem dung lượng từng mục, chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất cho ảnh, video, file đã nhận, và chọn giữa Xoá hẳn (ổ C trống ngay) hoặc Đưa vào Thùng rác (lấy lại được khi cần).",
+            "Với Zalo Clean, bạn xem dung lượng từng mục, chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất cho ảnh, video, file đã nhận. File được xoá hẳn sau khi bạn xác nhận nên ổ C trống ngay.",
           ],
           figures: [
             { src: "/images/blog/zalo-clean-don-mien-phi.png", alt: "Các mục dọn miễn phí trong Zalo Clean: ảnh xem trước, bản Zalo cũ", caption: "Các mục dọn miễn phí trong Zalo Clean 1.0 (số liệu minh hoạ).", width: 1612, height: 360 },
@@ -1106,7 +1102,7 @@ export const blogPosts: BlogPost[] = [
     },
     relatedSlugs: [
       "zalo-pc-day-bo-nho-nguyen-nhan-cach-don-an-toan",
-      "xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao",
+      "don-bang-zalo-clean-co-lay-lai-duoc-khong",
     ],
   },
   {
@@ -1164,67 +1160,82 @@ export const blogPosts: BlogPost[] = [
     },
     relatedSlugs: [
       "zalo-pc-day-bo-nho-nguyen-nhan-cach-don-an-toan",
-      "xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao",
+      "don-bang-zalo-clean-co-lay-lai-duoc-khong",
     ],
   },
   {
-    slug: "xoa-han-va-dua-vao-thung-rac-khac-nhau-the-nao",
-    title: "Xoá hẳn và Đưa vào Thùng rác trong Zalo Clean khác nhau thế nào?",
+    slug: "don-bang-zalo-clean-co-lay-lai-duoc-khong",
+    title: "Dọn bằng Zalo Clean có lấy lại được không?",
     description:
-      "So sánh 2 cách dọn trong Zalo Clean: Xoá hẳn (ổ đĩa trống ngay, không lấy lại được) và Đưa vào Thùng rác (lấy lại được, ổ đĩa trống sau khi dọn Thùng rác).",
+      "Zalo Clean xoá hẳn những mục bạn chọn để ổ đĩa trống ngay. Mục nào dọn không mất gì, mục nào cần lưu riêng trước, và vì sao từ bản 1.0.1 không còn tuỳ chọn Đưa vào Thùng rác.",
     publishedAt: "2026-10-12",
-    updatedAt: "2026-12-21",
-    readingTime: "4 phút",
+    updatedAt: "2026-12-22",
+    readingTime: "3 phút",
     category: "Tính năng sản phẩm",
     content: {
       lead:
-        "Ở bước xác nhận trước khi dọn, Zalo Clean cho bạn chọn một trong hai cách: Xoá hẳn hoặc Đưa vào Thùng rác. Hiểu rõ khác biệt giúp bạn chọn đúng cách cho mình. (Trước bản 1.0, hai cách này được gọi là Dọn nhanh và Dọn an toàn.)",
+        "Không. Zalo Clean xoá hẳn những mục bạn chọn, ổ đĩa trống ngay và file không lấy lại được. Các mục như bộ nhớ tạm, ảnh xem trước, bản Zalo cũ dọn xong không ảnh hưởng gì; còn ảnh, video, file cũ thì hãy lưu riêng những gì còn cần trước khi dọn.",
       sections: [
         {
-          heading: "1. Xoá hẳn",
-          paragraphs: [
-            "Xoá hẳn là lựa chọn mặc định, dành cho khi bạn đã xem lại và chắc chắn không cần giữ những mục đã chọn.",
-            "Đặc điểm chính của Xoá hẳn:",
-          ],
-          figures: [
-            { src: "/images/blog/zalo-clean-cach-don.png", alt: "Màn Xác nhận dọn của Zalo Clean với hai lựa chọn Xoá hẳn và Đưa vào Thùng rác", caption: "Hai cách dọn ở bước xác nhận trong Zalo Clean 1.0.", width: 1612, height: 342 },
-          ],
-          list: [
-            "Cơ chế: Xoá vĩnh viễn các file thuộc những mục bạn đã tích (và cũ hơn số tháng giữ lại, với mục theo thời gian).",
-            "Tác động dung lượng: Ổ đĩa trống ngay sau khi dọn xong.",
-            "Khả năng khôi phục: Không qua Thùng rác Windows nên không lấy lại được.",
-          ],
-        },
-        {
-          heading: "2. Đưa vào Thùng rác",
-          paragraphs: [
-            "Đưa vào Thùng rác là lựa chọn thận trọng, dành cho khi bạn muốn còn cơ hội lấy lại file sau khi dọn.",
-            "Đặc điểm chính của Đưa vào Thùng rác:",
-          ],
-          list: [
-            "Cơ chế: Chuyển các file đã chọn vào Thùng rác (Recycle Bin) của Windows thay vì xoá vĩnh viễn.",
-            "Tác động dung lượng: Ổ đĩa chưa trống ngay; chỉ trống sau khi bạn dọn Thùng rác.",
-            "Khả năng khôi phục: Mở Thùng rác và khôi phục file bất kỳ, cho tới khi bạn dọn Thùng rác.",
-          ],
-          callout: {
-            type: "tip",
-            text:
-              "Tóm tắt: Chọn Xoá hẳn khi cần ổ C trống ngay; chọn Đưa vào Thùng rác khi muốn giữ một lớp dự phòng.",
+          heading: "1. Mục nào dọn được ngay, mục nào cần cân nhắc",
+          paragraphs: ["Mức ảnh hưởng tuỳ vào mục bạn chọn:"],
+          table: {
+            caption: "Dọn xong thì mất gì",
+            headers: ["Mục", "Sau khi dọn", "Cần lưu trước không"],
+            rows: [
+              ["Bộ nhớ tạm, nhật ký lỗi", "Không mất dữ liệu của bạn", "Không"],
+              ["Ảnh xem trước (bản thu nhỏ)", "Ảnh gốc vẫn còn; Zalo tạo lại khi mở cuộc trò chuyện", "Không"],
+              ["Gói cập nhật, bản Zalo cũ", "Bản Zalo đang dùng được giữ nguyên", "Không"],
+              ["Ảnh, video bị lưu hai lần", "Chỉ xoá bản thừa có nội dung giống hệt", "Không"],
+              ["Ảnh, video, tin nhắn thoại, file đã nhận từ trước mốc tháng", "Không mở lại được trong Zalo trên máy này", "Có, nếu còn cần"],
+              ["Tài khoản Zalo không còn dùng", "Ảnh, video, file của tài khoản đó trên máy bị xoá", "Có, nếu còn cần"],
+            ],
           },
         },
         {
-          heading: "3. Điểm chung của cả hai phương thức",
+          heading: "2. Zalo Clean nhắc bạn thế nào trước khi xoá",
           paragraphs: [
-            "Dù chọn cách nào, Zalo Clean đều giữ các nguyên tắc sau:",
+            "Trước khi dọn, ứng dụng hiện tổng dung lượng và từng mục sẽ dọn. Nếu có mục làm mất ảnh, video, file cũ, mục đó được ghi rõ \"Mất hẳn trong Zalo\" và bạn phải tích ô đồng ý thì nút dọn mới bấm được.",
+          ],
+          figures: [
+            { src: "/images/blog/zalo-clean-xac-nhan-don.png", alt: "Màn Xác nhận dọn của Zalo Clean: xoá hẳn, ổ đĩa trống ngay, kèm ô đồng ý khi dọn ảnh, video, file cũ", caption: "Màn Xác nhận dọn khi có chọn ảnh, video, file cũ.", width: 1628, height: 308 },
           ],
           list: [
-            "Chỉ dọn những mục và mốc tháng bạn đã chủ động chọn; chỉ dọn khi Zalo đã thoát hẳn.",
-            "Quá trình quét và dọn diễn ra 100% cục bộ trên máy tính, không gửi dữ liệu lên máy chủ.",
+            "Chỉ dọn những mục bạn đã tích và chỉ khi Zalo đã thoát hẳn.",
+            "Kiểm tra lại từng file ngay trước khi xoá; file vừa thay đổi được giữ lại.",
             "Không đọc nội dung tin nhắn, không sửa cơ sở dữ liệu Zalo; tài khoản đang dùng không bao giờ bị dọn.",
+          ],
+        },
+        {
+          heading: "3. Cách giữ lại ảnh, video, file còn cần",
+          paragraphs: ["Làm một trong các cách sau trước khi dọn:"],
+          list: [
+            "Mở cuộc trò chuyện trong Zalo, lưu ảnh, video, file quan trọng ra thư mục riêng hoặc ổ đĩa khác.",
+            "Chọn giữ lại nhiều tháng hơn, ví dụ 12 hoặc 24 tháng gần nhất.",
+            "Bỏ tích mục ảnh, video, file cũ và chỉ dọn các mục an toàn.",
+          ],
+        },
+        {
+          heading: "4. Vì sao không còn Đưa vào Thùng rác",
+          paragraphs: [
+            "Bản 1.0.0 trở về trước có thêm tuỳ chọn Đưa vào Thùng rác. Từ bản 1.0.1 chúng tôi bỏ tuỳ chọn này vì dữ liệu Zalo gồm rất nhiều file nhỏ: đưa vào Thùng rác chậm, có thể làm lag máy, và ổ đĩa vẫn chưa trống cho tới khi bạn dọn Thùng rác.",
+            "Nếu trước đây bạn đã dọn bằng cách đưa vào Thùng rác, các file đó vẫn nằm trong Thùng rác Windows cho tới khi bạn dọn Thùng rác.",
           ],
         },
       ],
     },
+    faqs: [
+      {
+        question: "Lỡ dọn nhầm ảnh, video thì làm sao?",
+        answer:
+          "Zalo Clean không khôi phục được file đã xoá. Hãy thử tìm ảnh, video đó trên điện thoại hoặc hỏi người đã gửi hay nhận.",
+      },
+      {
+        question: "Dọn xong có mất tin nhắn không?",
+        answer:
+          "Không. Zalo Clean không đọc và không sửa cơ sở dữ liệu tin nhắn. Chỉ ảnh, video, file đã dọn là không mở lại được trên máy này.",
+      },
+    ],
     relatedSlugs: [
       "zalo-pc-day-bo-nho-nguyen-nhan-cach-don-an-toan",
       "cache-zalo-pc-la-gi-co-nen-xoa-khong",

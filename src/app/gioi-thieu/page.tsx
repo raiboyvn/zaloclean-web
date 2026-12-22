@@ -100,7 +100,7 @@ export default function Page() {
           <li>Chỉ dọn khi Zalo PC đã thoát hẳn, để không đụng vào file Zalo đang dùng.</li>
           <li>Chỉ xoá trong thư mục dữ liệu Zalo, không đi theo lối tắt (symlink, junction) ra ngoài.</li>
           <li>Kiểm tra lại từng file ngay trước khi xoá: vẫn nằm đúng chỗ, chưa bị thay đổi.</li>
-          <li>Bạn chọn Xoá hẳn hoặc Đưa vào Thùng rác; mỗi lần dọn được ghi vào lịch sử trong ứng dụng.</li>
+          <li>File đã chọn được xoá hẳn sau khi bạn xác nhận, ổ đĩa trống ngay; mỗi lần dọn được ghi vào lịch sử trong ứng dụng.</li>
         </ul>
       </section>
 

@@ -203,13 +203,13 @@ export default function Home() {
               <div className="card-arch bg-surface hairline-all p-7 flex flex-col justify-between">
                 <div>
                   <div className="w-11 h-11 bg-surface-container-lowest hairline-all text-blue-electric flex items-center justify-center mb-5">
-                    <span aria-hidden="true" className="material-symbols-outlined text-[24px]">restore_from_trash</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-[24px]">bolt</span>
                   </div>
                   <h3 className="font-heading text-xl font-bold text-ink-black mb-2.5">
-                    Xoá hẳn hoặc Đưa vào Thùng rác
+                    Ổ đĩa trống ngay
                   </h3>
                   <p className="text-sm text-on-surface-variant leading-relaxed">
-                    Xoá hẳn để ổ đĩa trống ngay, hoặc đưa vào Thùng rác Windows để còn lấy lại được khi cần.
+                    File đã chọn được xoá hẳn, không nằm lại trong Thùng rác. Dọn xong là thấy ngay ổ đĩa trống thêm bao nhiêu.
                   </p>
                 </div>
               </div>
@@ -230,7 +230,7 @@ export default function Home() {
                 </h2>
               </div>
               <p className="text-sm text-on-surface-variant max-w-md">
-                Quét dung lượng, chọn mục cần dọn và cách dọn. Bạn luôn xác nhận trước khi dọn.
+                Quét dung lượng, chọn mục cần dọn rồi xác nhận. Bạn luôn xác nhận trước khi dọn.
               </p>
             </div>
 
@@ -251,7 +251,7 @@ export default function Home() {
                 {
                   num: "03",
                   title: "Thoát Zalo rồi xác nhận",
-                  body: "Thoát hẳn Zalo PC, chọn Xoá hẳn hoặc Đưa vào Thùng rác rồi bấm Dọn ngay. Zalo Clean tự nhận ra khi Zalo đã thoát.",
+                  body: "Thoát hẳn Zalo PC, xem lại dung lượng sẽ dọn rồi xác nhận. Zalo Clean tự nhận ra khi Zalo đã thoát.",
                   tag: "XÁC NHẬN TRƯỚC KHI DỌN",
                 },
               ].map((step) => (
@@ -312,20 +312,20 @@ export default function Home() {
                 CƠ CHẾ BẢO VỆ
               </span>
               <h2 className="font-heading text-3xl sm:text-4xl font-bold text-ink-black mt-1 mb-2">
-                Chọn cách dọn phù hợp với bạn
+                Dọn xong, ổ đĩa trống ngay
               </h2>
               <p className="text-sm text-on-surface-variant">
-                Zalo Clean có 2 cách dọn, bạn chọn ở bước xác nhận trước khi dọn.
+                Zalo Clean xoá hẳn những mục bạn chọn, nên kiểm tra kỹ trước khi xoá.
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {/* Option 1: Quick Clean */}
+              {/* Kết quả khi dọn */}
               <div className="bg-surface-container-lowest border-2 border-ink-black p-7 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-4">
                     <span className="font-mono text-xs uppercase tracking-widest text-blue-electric font-semibold">
-                      PHƯƠNG THỨC 01
+                      KHI DỌN
                     </span>
                     <span className="px-2.5 py-1 bg-ink-black text-white font-mono text-xs uppercase tracking-wider font-semibold">
                       Ổ đĩa trống ngay
@@ -358,49 +358,45 @@ export default function Home() {
                   </ul>
                 </div>
                 <div className="mt-6 pt-4 hairline-t font-mono text-xs text-ink-black font-semibold">
-                  Dành cho: Khi bạn đã kiểm tra kỹ và chắc chắn không cần giữ lại.
+                  Hãy lưu riêng những ảnh, video, file còn cần trước khi dọn.
                 </div>
               </div>
 
-              {/* Option 2: Safe Clean */}
+              {/* Kiểm tra trước khi xoá */}
               <div className="bg-surface-container-lowest hairline-all p-7 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-4">
                     <span className="font-mono text-xs uppercase tracking-widest text-outline font-semibold">
-                      PHƯƠNG THỨC 02
+                      TRƯỚC KHI DỌN
                     </span>
                     <span className="px-2.5 py-1 bg-blue-electric/10 border border-blue-electric/30 text-secondary-container font-mono text-xs uppercase tracking-wider font-semibold">
-                      Lấy lại được
+                      Luôn hỏi trước
                     </span>
                   </div>
                   <h3 className="font-heading text-2xl font-bold text-ink-black mb-3 flex items-center gap-2">
                     <span aria-hidden="true" className="material-symbols-outlined text-ink-black">security</span>
-                    Đưa vào Thùng rác
+                    Kiểm tra kỹ
                   </h3>
                   <p className="text-sm text-on-surface-variant mb-5 leading-relaxed">
-                    Chuyển những mục đã chọn vào Thùng rác Windows thay vì xoá vĩnh viễn, để bạn còn lấy lại được.
+                    Bạn xem trước dung lượng từng mục và xác nhận thì Zalo Clean mới dọn.
                   </p>
                   <ul className="space-y-2.5 border-t border-outline-variant/40 pt-4 text-sm text-on-surface-variant">
-                    <li className="flex items-start gap-2.5">
-                      <span aria-hidden="true" className="material-symbols-outlined text-blue-electric text-[18px]">
-                        check_circle
-                      </span>
-                      <span>Lấy lại được các file còn trong Thùng rác Windows.</span>
-                    </li>
-                    <li className="flex items-start gap-2.5">
-                      <span aria-hidden="true" className="material-symbols-outlined text-blue-electric text-[18px]">
-                        check_circle
-                      </span>
-                      <span>Ổ đĩa chỉ trống sau khi bạn dọn Thùng rác.</span>
-                    </li>
-                    <li className="flex items-start gap-2.5 text-outline">
-                      <span aria-hidden="true" className="material-symbols-outlined text-outline text-[18px]">info</span>
-                      <span>Sau khi dọn Thùng rác thì không lấy lại được nữa.</span>
-                    </li>
+                    {[
+                      "Mục làm mất ảnh, video, file cũ được ghi rõ và phải tích đồng ý riêng.",
+                      "Ảnh, video và file đã nhận: chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất.",
+                      "Kiểm tra lại từng file ngay trước khi xoá; file vừa thay đổi được giữ lại.",
+                    ].map((text) => (
+                      <li key={text} className="flex items-start gap-2.5">
+                        <span aria-hidden="true" className="material-symbols-outlined text-blue-electric text-[18px]">
+                          check_circle
+                        </span>
+                        <span>{text}</span>
+                      </li>
+                    ))}
                   </ul>
                 </div>
                 <div className="mt-6 pt-4 hairline-t font-mono text-xs text-on-surface-variant">
-                  Dành cho: Khi bạn muốn giữ thêm một lớp dự phòng trước khi xoá hẳn.
+                  Tin nhắn và tài khoản Zalo đang dùng không bao giờ bị dọn.
                 </div>
               </div>
             </div>

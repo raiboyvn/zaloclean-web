@@ -27,13 +27,13 @@ export default function Page() {
       </section>
       <section className="space-y-4">
         <h2 className="text-headline-sm font-semibold md:text-headline-md">{"2. Kết quả dọn dẹp"}</h2>
-        <p className="text-body-md leading-relaxed text-on-surface-variant">{"Dung lượng có thể giải phóng phụ thuộc vào dữ liệu thực tế trên máy tính, phạm vi được chọn và phương thức dọn."}</p>
+        <p className="text-body-md leading-relaxed text-on-surface-variant">{"Dung lượng có thể giải phóng phụ thuộc vào dữ liệu thực tế trên máy tính và phạm vi được chọn."}</p>
         <p className="text-body-md leading-relaxed text-on-surface-variant">{"Những số liệu hoặc hình ảnh có ghi chú minh họa trên website không phải cam kết về kết quả trên mọi thiết bị."}</p>
       </section>
       <section className="space-y-4">
         <h2 className="text-headline-sm font-semibold md:text-headline-md">{"3. Khôi phục dữ liệu"}</h2>
-        <p className="text-body-md leading-relaxed text-on-surface-variant">{"Chế độ chuyển dữ liệu vào Thùng rác Windows có thể cho phép người dùng khôi phục dữ liệu trước khi Thùng rác bị làm trống."}</p>
-        <p className="text-body-md leading-relaxed text-on-surface-variant">{"Dữ liệu bị xóa vĩnh viễn có thể không khôi phục được. Người dùng nên kiểm tra kỹ trước khi xác nhận."}</p>
+        <p className="text-body-md leading-relaxed text-on-surface-variant">{"Từ bản 1.0.1, Zalo Clean xóa vĩnh viễn dữ liệu được chọn, không chuyển vào Thùng rác Windows. Người dùng cần tự lưu riêng những tệp còn cần trước khi dọn."}</p>
+        <p className="text-body-md leading-relaxed text-on-surface-variant">{"Dữ liệu đã xóa không khôi phục được từ ứng dụng. Người dùng nên kiểm tra kỹ trước khi xác nhận."}</p>
       </section>
       <section className="space-y-4">
         <h2 className="text-headline-sm font-semibold md:text-headline-md">{"4. Khả năng tương thích"}</h2>

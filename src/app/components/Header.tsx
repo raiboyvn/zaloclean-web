@@ -17,7 +17,7 @@ export default function Header({ isHome = false, activePath = "home" }: HeaderPr
   const navItems = [
     { label: "Tính năng", href: `${prefix}#features` },
     { label: "Quy trình", href: `${prefix}#workflow` },
-    { label: "So sánh", href: `${prefix}#comparison` },
+    { label: "Cách dọn", href: `${prefix}#comparison` },
     { label: "Bảng giá", href: `${prefix}#pricing` },
     { label: "Bảo mật", href: `${prefix}#security` },
     { label: "Hỏi đáp", href: `${prefix}#faq` },

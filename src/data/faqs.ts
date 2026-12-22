@@ -15,9 +15,9 @@ export const homeFaqs = [
   },
   {
     id: "faq-2",
-    question: "Xoá hẳn khác gì Đưa vào Thùng rác?",
+    question: "Dọn xong có lấy lại file được không?",
     answer:
-      "Xoá hẳn xoá vĩnh viễn những mục đã chọn, ổ đĩa trống ngay và không lấy lại được. Đưa vào Thùng rác chuyển những mục đã chọn vào Thùng rác Windows để bạn còn lấy lại được; ổ đĩa chỉ trống sau khi bạn dọn Thùng rác.",
+      "Không. Zalo Clean xoá hẳn những mục bạn chọn để ổ đĩa trống ngay, không đưa vào Thùng rác. Hãy lưu riêng ảnh, video, file còn cần trước khi dọn, hoặc chọn giữ lại nhiều tháng hơn.",
   },
   {
     id: "faq-7",
@@ -75,9 +75,9 @@ export const downloadFaqs = [
       "Thực hiện mua và kích hoạt bản quyền trong ứng dụng Zalo Clean theo hướng dẫn. Kích hoạt và thanh toán cần kết nối Internet; kiểm tra trạng thái giao dịch trước khi tiếp tục.",
   },
   {
-    question: "Xoá hẳn khác Đưa vào Thùng rác thế nào?",
+    question: "Dọn xong có lấy lại file được không?",
     answer:
-      "Đưa vào Thùng rác chuyển những mục đã chọn vào Thùng rác Windows, lấy lại được cho tới khi bạn dọn Thùng rác. Xoá hẳn xoá vĩnh viễn, ổ đĩa trống ngay nhưng không lấy lại được.",
+      "Không. File được xoá hẳn để ổ đĩa trống ngay, không vào Thùng rác. Trước khi dọn ảnh, video, file cũ, hãy lưu riêng những file còn cần.",
   },
   {
     question: "Vì sao Windows có thể cảnh báo khi mở bộ cài?",

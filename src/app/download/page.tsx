@@ -55,8 +55,8 @@ const usageSteps = [
     text: "Zalo Clean không dọn khi Zalo đang mở. Thoát hẳn Zalo (cả biểu tượng ở góc dưới màn hình); ứng dụng tự nhận ra khi Zalo đã thoát.",
   },
   {
-    title: "Chọn cách dọn và xác nhận",
-    text: "Chọn Xoá hẳn hoặc Đưa vào Thùng rác (xem khác nhau bên dưới), kiểm tra lại rồi bấm Dọn ngay. Lịch sử dọn được lưu trong ứng dụng.",
+    title: "Xác nhận dọn",
+    text: "Xem lại dung lượng sẽ dọn rồi xác nhận. File được xoá hẳn, ổ đĩa trống ngay. Lịch sử dọn được lưu trong ứng dụng.",
   },
 ];
 
@@ -253,7 +253,7 @@ export default function DownloadPage() {
               HƯỚNG DẪN SỬ DỤNG
             </span>
             <h2 className="font-heading text-2xl sm:text-3xl font-bold text-ink-black mt-1">
-              Quét, xem trước rồi chọn cách dọn
+              Quét, xem trước rồi mới dọn
             </h2>
             <ol className="mt-6 space-y-3">
               {usageSteps.map((step, index) => (
@@ -272,14 +272,14 @@ export default function DownloadPage() {
               ))}
             </ol>
 
-            {/* Consistent order with Home: Quick Clean & Safe Clean */}
+            {/* Dọn là xoá hẳn: nói rõ kết quả và việc cần làm trước */}
             <div className="mt-6 grid gap-4 md:grid-cols-2">
               <div className="bg-surface-container-lowest border-2 border-ink-black p-6">
                 <h3 className="font-heading text-lg font-bold text-ink-black">
-                  Xoá hẳn
+                  Xoá hẳn, ổ đĩa trống ngay
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-on-surface-variant">
-                  Xoá vĩnh viễn những mục đã chọn, không qua Thùng rác, ổ đĩa trống ngay. Chỉ chọn khi bạn đã kiểm tra và chắc chắn không cần giữ lại.
+                  Zalo Clean chỉ xoá những mục bạn đã tích và không đưa vào Thùng rác, nên dung lượng được trả lại ngay.
                 </p>
                 <p className="mt-3 font-mono text-xs font-semibold text-ink-black">
                   Không lấy lại được sau khi dọn.
@@ -287,13 +287,13 @@ export default function DownloadPage() {
               </div>
               <div className="bg-surface-container-lowest hairline-all p-6">
                 <h3 className="font-heading text-lg font-bold text-blue-electric">
-                  Đưa vào Thùng rác
+                  Lưu trước file còn cần
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-on-surface-variant">
-                  Chuyển những mục đã chọn vào Thùng rác Windows. Bạn lấy lại được các file còn trong Thùng rác.
+                  Trước khi dọn ảnh, video, file cũ, hãy lưu ra chỗ khác những file bạn còn cần, hoặc chọn giữ lại nhiều tháng hơn.
                 </p>
                 <p className="mt-3 font-mono text-xs font-semibold text-on-surface-variant">
-                  Ổ đĩa chỉ trống sau khi bạn dọn Thùng rác.
+                  Bộ nhớ tạm, ảnh xem trước, bản Zalo cũ: dọn được ngay, không mất ảnh gốc.
                 </p>
               </div>
             </div>
