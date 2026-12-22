@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { APP_TAG } from "@/lib/release";
+
 
 interface HeaderProps {
   isHome?: boolean;
@@ -15,11 +15,9 @@ export default function Header({ isHome = false, activePath = "home" }: HeaderPr
 
   const prefix = isHome ? "" : "/";
   const navItems = [
-    { label: "Tính năng", href: `${prefix}#features` },
-    { label: "Quy trình", href: `${prefix}#workflow` },
-    { label: "Cách dọn", href: `${prefix}#comparison` },
+    { label: "Lợi ích", href: `${prefix}#features` },
+    { label: "Cách dùng", href: `${prefix}#workflow` },
     { label: "Bảng giá", href: `${prefix}#pricing` },
-    { label: "Bảo mật", href: `${prefix}#security` },
     { label: "Hỏi đáp", href: `${prefix}#faq` },
   ];
 
@@ -45,7 +43,7 @@ export default function Header({ isHome = false, activePath = "home" }: HeaderPr
               Zalo Clean
             </span>
             <span className="hidden sm:inline-block lg:hidden xl:inline-block font-mono text-xs font-semibold uppercase tracking-widest text-outline pl-2.5 border-l border-outline-variant whitespace-nowrap">
-              BY VUVINA · {APP_TAG}
+              BY VUVINA
             </span>
           </div>
         </Link>
@@ -133,7 +131,7 @@ export default function Header({ isHome = false, activePath = "home" }: HeaderPr
               className="py-3 px-2 border-b border-outline-variant/40 flex items-center justify-between text-blue-electric font-bold"
             >
               <span>
-                <span className="font-mono mr-2">07 //</span>Blog hướng dẫn
+                <span className="font-mono mr-2">05 //</span>Blog hướng dẫn
               </span>
               <span aria-hidden="true" className="material-symbols-outlined text-sm">arrow_forward</span>
             </Link>
@@ -142,7 +140,7 @@ export default function Header({ isHome = false, activePath = "home" }: HeaderPr
               onClick={() => setMobileMenuOpen(false)}
               className="mt-3 w-full py-3.5 bg-ink-black hover:bg-midnight text-white text-center font-heading text-xs uppercase tracking-widest font-semibold flex items-center justify-center gap-2"
             >
-              <span>Tải Zalo Clean ({APP_TAG})</span>
+              <span>Tải Zalo Clean</span>
               <span aria-hidden="true" className="material-symbols-outlined text-[16px]">download</span>
             </Link>
           </div>
