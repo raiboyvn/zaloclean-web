@@ -1,6 +1,6 @@
 # Zalo Clean
 
-> Zalo Clean là phần mềm cho Windows 10/11 (64-bit), do VUVINA phát triển và cung cấp, giúp quét và dọn dữ liệu Zalo PC trực tiếp trên máy tính để giải phóng dung lượng ổ C. Bản hiện tại: 1.0.2 (phát hành 24/12/2026).
+> Zalo Clean là phần mềm cho Windows 10/11 (64-bit), do VUVINA phát triển và cung cấp, giúp quét và dọn dữ liệu Zalo PC trực tiếp trên máy tính để giải phóng dung lượng ổ C. Bản hiện tại: 1.0.3 (phát hành 24/12/2026).
 
 Zalo Clean là phần mềm tiện ích độc lập, không phải sản phẩm chính thức của Zalo hoặc VNG, không đại diện và không được các đơn vị này tài trợ hoặc bảo chứng.
 
@@ -8,7 +8,7 @@ Zalo Clean được phát triển và cung cấp bởi VUVINA — thương hiệ
 
 ## Thông tin chính
 
-- Phiên bản 1.0.2, bộ cài khoảng 112 MB, chưa có chữ ký số nên Windows SmartScreen có thể cảnh báo (chọn More info → Run anyway nếu tải từ zaloclean.com).
+- Phiên bản 1.0.3, bộ cài khoảng 112 MB, chưa có chữ ký số nên Windows SmartScreen có thể cảnh báo (chọn More info → Run anyway nếu tải từ zaloclean.com).
 - Miễn phí: quét toàn bộ dữ liệu Zalo PC (biểu đồ theo tháng, danh sách file lớn nhất) và dọn bộ nhớ tạm, nhật ký lỗi, ảnh xem trước (bản thu nhỏ Zalo tự tạo), gói cập nhật và bản Zalo cũ còn sót lại.
 - Có license (dọn sâu): ảnh, video, tin nhắn thoại đã gửi và nhận, giữ lại 3, 6, 12 hoặc 24 tháng gần nhất (chọn riêng từng mục); file đã nhận qua Zalo theo mốc tháng; ảnh, video bị lưu hai lần; tài khoản Zalo khác không còn dùng trên máy (chọn từng tài khoản).
 - License trọn đời: 29.000đ (1 thiết bị), 87.000đ (3 thiết bị), 145.000đ (5 thiết bị). Mua trong ứng dụng (Nâng cấp → Mua bản quyền) qua VietQR, nhận mã qua email, kích hoạt tự động.
@@ -22,7 +22,7 @@ Zalo Clean được phát triển và cung cấp bởi VUVINA — thương hiệ
 - [Trang chủ](https://zaloclean.com/): tính năng, cách dọn, bản miễn phí và bản có license, bảng giá, câu hỏi thường gặp
 - [Tải Zalo Clean cho Windows](https://zaloclean.com/download/): bộ cài, hướng dẫn cài đặt và sử dụng, xử lý SmartScreen
 - [Giới thiệu Zalo Clean](https://zaloclean.com/gioi-thieu/): ai phát triển, cách hoạt động, những gì ứng dụng không làm, giới hạn, liên hệ
-- [Các phiên bản](https://zaloclean.com/phien-ban/): nhật ký thay đổi, bản 1.0.2, 1.0.1, 1.0.0 và các bản thử nghiệm
+- [Các phiên bản](https://zaloclean.com/phien-ban/): nhật ký thay đổi, bản 1.0.3, 1.0.2, 1.0.1, 1.0.0 và các bản thử nghiệm
 
 ## Hướng dẫn
 
