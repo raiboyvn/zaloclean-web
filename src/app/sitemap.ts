@@ -8,12 +8,12 @@ export const dynamic = "force-static";
 // Bài blog lấy ngày từ src/data/blogPosts.ts.
 const PAGE_MODIFIED = {
   home: "2026-12-22",
-  download: "2026-12-22",
+  download: "2026-12-24",
   privacy: "2026-10-09",
   terms: "2026-11-28",
   disclaimer: "2026-12-22",
   about: "2026-12-22",
-  versions: "2026-12-22",
+  versions: "2026-12-24",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
