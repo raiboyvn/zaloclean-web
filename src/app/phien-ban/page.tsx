@@ -7,7 +7,7 @@ import { absoluteUrl, SOFTWARE_ID, socialMetadata, WEBSITE_ID } from "@/lib/seo"
 
 const title = "Các phiên bản Zalo Clean — Nhật ký thay đổi | Zalo Clean";
 const description =
-  "Nhật ký thay đổi của Zalo Clean cho Windows: bản 1.0.4 (26/12/2026), 1.0.3, 1.0.2, 1.0.1, bản chính thức đầu tiên 1.0.0 và các bản thử nghiệm trước đó.";
+  "Nhật ký thay đổi của Zalo Clean cho Windows: bản 1.0.5 (27/12/2026), 1.0.4, 1.0.3, 1.0.2, 1.0.1, bản chính thức đầu tiên 1.0.0 và các bản thử nghiệm trước đó.";
 
 export const metadata: Metadata = {
   title,
@@ -28,7 +28,7 @@ const jsonLd = {
       inLanguage: "vi-VN",
       isPartOf: { "@id": WEBSITE_ID },
       about: { "@id": SOFTWARE_ID },
-      dateModified: "2026-12-26",
+      dateModified: "2026-12-27",
     },
     {
       "@type": "BreadcrumbList",
@@ -60,7 +60,7 @@ export default function Page() {
     <PolicyPage title="Các phiên bản Zalo Clean" kicker="NHẬT KÝ THAY ĐỔI // ZALO CLEAN BY VUVINA">
       <JsonLd data={jsonLd} />
       <p className={p}>
-        Bản mới nhất: <strong className="text-ink-black">1.0.4</strong>.{" "}
+        Bản mới nhất: <strong className="text-ink-black">1.0.5</strong>.{" "}
         <a href={DOWNLOAD_URL} className="text-primary underline underline-offset-4">
           Tải bộ cài
         </a>{" "}
@@ -70,6 +70,14 @@ export default function Page() {
         </Link>
         . Cài bản mới đè lên bản cũ được, không cần gỡ trước.
       </p>
+
+      <section id="1.0.5" className="space-y-4 scroll-mt-24">
+        <h2 className={h2}>1.0.5 — 27/12/2026</h2>
+        <ul className={list}>
+          <li>Bản miễn phí có thêm lời mời ủng hộ một ly cà phê sau khi dọn xong. Nhiều nhất 30 ngày một lần, tắt hẳn được.</li>
+          <li>Phần kiểm tra và dọn giữ nguyên như 1.0.4.</li>
+        </ul>
+      </section>
 
       <section id="1.0.4" className="space-y-4 scroll-mt-24">
         <h2 className={h2}>1.0.4 — 26/12/2026</h2>
