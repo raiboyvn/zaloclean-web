@@ -43,7 +43,7 @@ export const downloadFaqs = [
   {
     question: "Vì sao phải thoát Zalo trước khi dọn?",
     answer:
-      "Để không xoá nhầm file Zalo đang dùng. Khi bạn bấm Dọn ngay mà Zalo còn mở, ứng dụng sẽ chỉ cách thoát.",
+      "Để không xoá nhầm file Zalo đang dùng. Khi bạn bấm nút Dọn mà Zalo còn mở, ứng dụng sẽ chỉ cách thoát.",
   },
   {
     question: "Đã trả tiền mà chưa nhận được email bản quyền?",

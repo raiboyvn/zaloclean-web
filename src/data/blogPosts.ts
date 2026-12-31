@@ -432,7 +432,7 @@ export const blogPosts: BlogPost[] = [
             "Bước 1: [Tải Zalo Clean](/download), mở và quét.",
             "Bước 2: Ở nhóm dọn sâu, mở mục tài khoản không còn dùng, xem danh sách và bỏ tích tài khoản muốn giữ.",
             "Bước 3: Thoát hẳn Zalo PC.",
-            "Bước 4: Bấm Dọn ngay, xem lại dung lượng rồi xác nhận.",
+            "Bước 4: Bấm nút Dọn, xem lại dung lượng rồi xác nhận.",
           ],
         },
       ],
@@ -521,7 +521,7 @@ export const blogPosts: BlogPost[] = [
             "Bước 2: Ở nhóm dọn sâu, tích mục ảnh, video hoặc file đã nhận.",
             "Bước 3: Chọn số tháng giữ lại cho từng mục, xem dung lượng sẽ dọn.",
             "Bước 4: Thoát hẳn Zalo PC.",
-            "Bước 5: Bấm Dọn ngay, xem lại dung lượng, tích ô đồng ý rồi xác nhận. File được xoá hẳn, ổ đĩa trống ngay.",
+            "Bước 5: Bấm nút Dọn, xem lại dung lượng, tích ô đồng ý rồi xác nhận. File được xoá hẳn, ổ đĩa trống ngay.",
           ],
         },
         {
@@ -608,7 +608,7 @@ export const blogPosts: BlogPost[] = [
           list: [
             "Bước 1: [Tải Zalo Clean cho Windows](/download), mở ứng dụng và quét. Quét và dọn cơ bản miễn phí.",
             "Bước 2: Tích các mục muốn dọn. Với ảnh, video và file đã nhận, chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất cho từng mục; ứng dụng ghi rõ sẽ dọn những file từ trước tháng nào.",
-            "Bước 3: Thoát hẳn Zalo PC, bấm Dọn ngay, xem lại dung lượng rồi xác nhận.",
+            "Bước 3: Thoát hẳn Zalo PC, bấm nút Dọn, xem lại dung lượng rồi xác nhận.",
           ],
           callout: {
             type: "tip",
@@ -1011,7 +1011,7 @@ export const blogPosts: BlogPost[] = [
           list: [
             "Bước 1: Quét để xem Zalo PC đang chiếm bao nhiêu, chia theo ảnh, video, file nhận, bộ nhớ tạm, bản cài Zalo và theo tháng.",
             "Bước 2: Tích các mục muốn dọn; với ảnh, video và file đã nhận, chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất cho từng mục.",
-            "Bước 3: Thoát hẳn Zalo PC, bấm Dọn ngay, xem lại dung lượng rồi xác nhận.",
+            "Bước 3: Thoát hẳn Zalo PC, bấm nút Dọn, xem lại dung lượng rồi xác nhận.",
           ],
         },
         {
