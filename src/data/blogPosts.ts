@@ -211,7 +211,7 @@ export const blogPosts: BlogPost[] = [
             "Ảnh xem trước và bản Zalo cũ còn sót lại sau mỗi lần cập nhật không có nút dọn trong Zalo PC. [Zalo Clean](/download) dọn các phần này miễn phí, kèm bộ nhớ tạm và nhật ký lỗi.",
           ],
           figures: [
-            { src: "/images/blog/zalo-clean-don-mien-phi.png", alt: "Các mục dọn miễn phí trong Zalo Clean: ảnh xem trước, bản Zalo cũ", caption: "Mục dọn miễn phí trong Zalo Clean 1.0 (số liệu minh hoạ).", width: 1612, height: 360 },
+            { src: "/images/blog/zalo-clean-don-mien-phi.png", alt: "Các mục dọn miễn phí trong Zalo Clean: ảnh xem trước, bản Zalo cũ", caption: "Mục dọn miễn phí trong Zalo Clean 1.0 (số liệu minh hoạ).", width: 1586, height: 348 },
           ],
         },
         {
@@ -221,7 +221,7 @@ export const blogPosts: BlogPost[] = [
             "Có hai cách. Mục Tin nhắn media trong Zalo PC cho chọn cuộc trò chuyện rồi xoá toàn bộ media của cuộc trò chuyện đó. Zalo Clean thì dọn theo mốc tháng trên mọi cuộc trò chuyện: bạn chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất. Xem cách tính mốc trong bài [xoá ảnh, video, file Zalo cũ theo tháng](/blog/xoa-anh-video-file-zalo-cu-theo-thang).",
           ],
           figures: [
-            { src: "/images/blog/zalo-clean-giu-lai-theo-thang.png", alt: "Mục ảnh, video trong Zalo Clean với ô chọn số tháng giữ lại", caption: "Chọn số tháng giữ lại cho từng mục trong Zalo Clean 1.0 (số liệu minh hoạ).", width: 1612, height: 300 },
+            { src: "/images/blog/zalo-clean-giu-lai-theo-thang.png", alt: "Mục ảnh, video trong Zalo Clean với ô chọn số tháng giữ lại", caption: "Chọn số tháng giữ lại cho từng mục trong Zalo Clean 1.0 (số liệu minh hoạ).", width: 1586, height: 298 },
           ],
           callout: {
             type: "tip",
@@ -410,7 +410,7 @@ export const blogPosts: BlogPost[] = [
             "Trong [Zalo Clean](/), mục \"Tài khoản Zalo khác không còn dùng trên máy này\" nằm trong nhóm dọn sâu và cần license. Cách ứng dụng chọn tài khoản:",
           ],
           figures: [
-            { src: "/images/blog/zalo-clean-tai-khoan-khong-dung.png", alt: "Mục tài khoản Zalo không còn dùng trong Zalo Clean, mỗi tài khoản một dòng có mốc thời gian và dung lượng", caption: "Mỗi tài khoản cũ một dòng, chọn riêng từng tài khoản (số liệu minh hoạ).", width: 1612, height: 380 },
+            { src: "/images/blog/zalo-clean-tai-khoan-khong-dung.png", alt: "Mục tài khoản Zalo không còn dùng trong Zalo Clean, mỗi tài khoản một dòng có mốc thời gian và dung lượng", caption: "Mỗi tài khoản cũ một dòng, chọn riêng từng tài khoản (số liệu minh hoạ).", width: 1586, height: 406 },
           ],
           list: [
             "Tài khoản được coi là không còn dùng khi file mới nhất của nó cũ hơn 6 tháng.",
@@ -478,7 +478,7 @@ export const blogPosts: BlogPost[] = [
           heading: "1. Những mục dọn được theo tháng",
           paragraphs: ["Trong [Zalo Clean](/), hai mục sau có mốc tháng riêng và cần license:"],
           figures: [
-            { src: "/images/blog/zalo-clean-giu-lai-theo-thang.png", alt: "Mục Ảnh, video, tin nhắn thoại trong Zalo Clean với ô chọn Giữ lại 6 tháng gần nhất và mốc từ trước tháng 07/2026", caption: "Mục ảnh, video trong Zalo Clean 1.0: chọn số tháng giữ lại, ứng dụng ghi thẳng mốc sẽ dọn (số liệu minh hoạ).", width: 1612, height: 300 },
+            { src: "/images/blog/zalo-clean-giu-lai-theo-thang.png", alt: "Mục Ảnh, video, tin nhắn thoại trong Zalo Clean với ô chọn Giữ lại 6 tháng gần nhất và mốc từ trước tháng 07/2026", caption: "Mục ảnh, video trong Zalo Clean 1.0: chọn số tháng giữ lại, ứng dụng ghi thẳng mốc sẽ dọn (số liệu minh hoạ).", width: 1586, height: 298 },
           ],
           list: [
             "Ảnh, video, tin nhắn thoại đã gửi và nhận.",
@@ -514,7 +514,7 @@ export const blogPosts: BlogPost[] = [
           heading: "3. Các bước",
           paragraphs: ["Quy trình gồm năm bước:"],
           figures: [
-            { src: "/images/blog/zalo-clean-xac-nhan-don.png", alt: "Màn Xác nhận dọn của Zalo Clean: xoá hẳn, ổ đĩa trống ngay, kèm ô đồng ý khi dọn ảnh, video, file cũ", caption: "Bước cuối: tích ô đồng ý rồi mới bấm dọn được.", width: 1628, height: 308 },
+            { src: "/images/blog/zalo-clean-xac-nhan-don.png", alt: "Màn Xác nhận dọn của Zalo Clean: xoá hẳn, ổ đĩa trống ngay, kèm ô đồng ý khi dọn ảnh, video, file cũ", caption: "Bước cuối: tích ô đồng ý rồi mới bấm dọn được.", width: 1616, height: 336 },
           ],
           list: [
             "Bước 1: [Tải Zalo Clean](/download), mở và quét. Biểu đồ theo tháng cho thấy dữ liệu dồn vào giai đoạn nào.",
@@ -603,7 +603,7 @@ export const blogPosts: BlogPost[] = [
             "[Zalo Clean](/) là phần mềm độc lập cho Windows, quét và xử lý dữ liệu ngay trên máy. Bản miễn phí dọn bộ nhớ tạm, nhật ký lỗi, ảnh xem trước (bản thu nhỏ Zalo tự tạo), gói cập nhật và bản Zalo cũ. Có license thì dọn thêm ảnh, video, tin nhắn thoại, file đã nhận theo mốc tháng, ảnh bị lưu hai lần và tài khoản Zalo khác không còn dùng. Ứng dụng không đọc nội dung tin nhắn, không sửa cơ sở dữ liệu tin nhắn và chỉ dọn khi Zalo đã thoát hẳn.",
           ],
           figures: [
-            { src: "/images/blog/zalo-clean-giu-lai-theo-thang.png", alt: "Mục ảnh, video trong Zalo Clean với ô chọn số tháng giữ lại", caption: "Zalo Clean 1.0: chọn số tháng giữ lại cho từng mục (số liệu minh hoạ).", width: 1612, height: 300 },
+            { src: "/images/blog/zalo-clean-giu-lai-theo-thang.png", alt: "Mục ảnh, video trong Zalo Clean với ô chọn số tháng giữ lại", caption: "Zalo Clean 1.0: chọn số tháng giữ lại cho từng mục (số liệu minh hoạ).", width: 1586, height: 298 },
           ],
           list: [
             "Bước 1: [Tải Zalo Clean cho Windows](/download), mở ứng dụng và quét. Quét và dọn cơ bản miễn phí.",
@@ -1021,7 +1021,7 @@ export const blogPosts: BlogPost[] = [
             "File đã dọn không lấy lại được. Khi bạn chọn ảnh, video, file cũ, ứng dụng yêu cầu tích ô đồng ý trước; hãy lưu riêng những file còn cần.",
           ],
           figures: [
-            { src: "/images/blog/zalo-clean-xac-nhan-don.png", alt: "Màn Xác nhận dọn của Zalo Clean: xoá hẳn, ổ đĩa trống ngay, kèm ô đồng ý khi dọn ảnh, video, file cũ", caption: "Bước xác nhận khi có chọn ảnh, video, file cũ.", width: 1628, height: 308 },
+            { src: "/images/blog/zalo-clean-xac-nhan-don.png", alt: "Màn Xác nhận dọn của Zalo Clean: xoá hẳn, ổ đĩa trống ngay, kèm ô đồng ý khi dọn ảnh, video, file cũ", caption: "Bước xác nhận khi có chọn ảnh, video, file cũ.", width: 1616, height: 336 },
           ],
           callout: {
             type: "tip",
@@ -1090,7 +1090,7 @@ export const blogPosts: BlogPost[] = [
             "Với Zalo Clean, bạn xem dung lượng từng mục, chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất cho ảnh, video, file đã nhận. File được xoá hẳn sau khi bạn xác nhận nên ổ C trống ngay.",
           ],
           figures: [
-            { src: "/images/blog/zalo-clean-don-mien-phi.png", alt: "Các mục dọn miễn phí trong Zalo Clean: ảnh xem trước, bản Zalo cũ", caption: "Các mục dọn miễn phí trong Zalo Clean 1.0 (số liệu minh hoạ).", width: 1612, height: 360 },
+            { src: "/images/blog/zalo-clean-don-mien-phi.png", alt: "Các mục dọn miễn phí trong Zalo Clean: ảnh xem trước, bản Zalo cũ", caption: "Các mục dọn miễn phí trong Zalo Clean 1.0 (số liệu minh hoạ).", width: 1586, height: 348 },
           ],
           callout: {
             type: "tip",
@@ -1198,7 +1198,7 @@ export const blogPosts: BlogPost[] = [
             "Trước khi dọn, ứng dụng hiện tổng dung lượng và từng mục sẽ dọn. Nếu có mục làm mất ảnh, video, file cũ, mục đó được ghi rõ \"Mất hẳn trong Zalo\" và bạn phải tích ô đồng ý thì nút dọn mới bấm được.",
           ],
           figures: [
-            { src: "/images/blog/zalo-clean-xac-nhan-don.png", alt: "Màn Xác nhận dọn của Zalo Clean: xoá hẳn, ổ đĩa trống ngay, kèm ô đồng ý khi dọn ảnh, video, file cũ", caption: "Màn Xác nhận dọn khi có chọn ảnh, video, file cũ.", width: 1628, height: 308 },
+            { src: "/images/blog/zalo-clean-xac-nhan-don.png", alt: "Màn Xác nhận dọn của Zalo Clean: xoá hẳn, ổ đĩa trống ngay, kèm ô đồng ý khi dọn ảnh, video, file cũ", caption: "Màn Xác nhận dọn khi có chọn ảnh, video, file cũ.", width: 1616, height: 336 },
           ],
           list: [
             "Chỉ dọn những mục bạn đã tích và chỉ khi Zalo đã thoát hẳn.",
