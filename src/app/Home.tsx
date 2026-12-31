@@ -71,10 +71,10 @@ export default function Home() {
             <div className="mt-10 lg:mt-12 max-w-4xl mx-auto">
               <div className="bg-surface-container-lowest hairline-all p-2">
                 <Image
-                  src="/images/zalo-clean-app.png"
+                  src="/images/zalo-clean-app-1-0-7.png"
                   alt="Giao diện Zalo Clean trên Windows: dung lượng Zalo PC đang chiếm, phần sẽ dọn và danh sách mục dọn"
-                  width={2172}
-                  height={1314}
+                  width={1649}
+                  height={1284}
                   priority
                   className="w-full h-auto object-contain block"
                 />

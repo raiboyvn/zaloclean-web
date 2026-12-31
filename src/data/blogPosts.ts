@@ -309,7 +309,7 @@ export const blogPosts: BlogPost[] = [
             "[Zalo Clean](/) quét toàn bộ dữ liệu Zalo PC trên máy một lần, cho biết dung lượng theo từng mục và theo tháng, rồi dọn theo những mục bạn tích:",
           ],
           figures: [
-            { src: "/images/zalo-clean-app.png", alt: "Màn Tổng quan của Zalo Clean", caption: "Màn Tổng quan của Zalo Clean 1.0 (số liệu minh hoạ).", width: 2172, height: 1314 },
+            { src: "/images/zalo-clean-app-1-0-7.png", alt: "Màn Tổng quan của Zalo Clean", caption: "Màn Tổng quan của Zalo Clean 1.0 (số liệu minh hoạ).", width: 1649, height: 1284 },
           ],
           list: [
             "Miễn phí: bộ nhớ tạm, nhật ký lỗi, ảnh xem trước (bản thu nhỏ Zalo tự tạo), gói cập nhật và bản Zalo cũ còn sót lại sau khi cập nhật.",
@@ -1006,7 +1006,7 @@ export const blogPosts: BlogPost[] = [
             "Zalo Clean hoạt động cục bộ trực tiếp trên máy tính Windows, không can thiệp vào nội dung tin nhắn văn bản hay thông tin tài khoản. Quy trình dọn dẹp diễn ra minh bạch qua các bước:",
           ],
           figures: [
-            { src: "/images/zalo-clean-app.png", alt: "Màn Tổng quan của Zalo Clean: dung lượng Zalo đang chiếm, phần sẽ dọn và danh sách mục", caption: "Màn Tổng quan của Zalo Clean 1.0 (số liệu minh hoạ).", width: 2172, height: 1314 },
+            { src: "/images/zalo-clean-app-1-0-7.png", alt: "Màn Tổng quan của Zalo Clean: dung lượng Zalo đang chiếm, phần sẽ dọn và danh sách mục", caption: "Màn Tổng quan của Zalo Clean 1.0 (số liệu minh hoạ).", width: 1649, height: 1284 },
           ],
           list: [
             "Bước 1: Quét để xem Zalo PC đang chiếm bao nhiêu, chia theo ảnh, video, file nhận, bộ nhớ tạm, bản cài Zalo và theo tháng.",
