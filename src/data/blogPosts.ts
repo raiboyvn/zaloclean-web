@@ -221,7 +221,7 @@ export const blogPosts: BlogPost[] = [
             "Có hai cách. Mục Tin nhắn media trong Zalo PC cho chọn cuộc trò chuyện rồi xoá toàn bộ media của cuộc trò chuyện đó. Zalo Clean thì dọn theo mốc tháng trên mọi cuộc trò chuyện: bạn chọn giữ lại 3, 6, 12 hoặc 24 tháng gần nhất. Xem cách tính mốc trong bài [xoá ảnh, video, file Zalo cũ theo tháng](/blog/xoa-anh-video-file-zalo-cu-theo-thang).",
           ],
           figures: [
-            { src: "/images/blog/zalo-clean-giu-lai-theo-thang.png", alt: "Mục ảnh, video trong Zalo Clean với ô chọn số tháng giữ lại", caption: "Chọn số tháng giữ lại cho từng mục trong Zalo Clean 1.0 (số liệu minh hoạ).", width: 1586, height: 298 },
+            { src: "/images/blog/zalo-clean-giu-lai-theo-thang-1-0-8.png", alt: "Mục ảnh, video trong Zalo Clean với ô chọn số tháng giữ lại", caption: "Chọn số tháng giữ lại cho từng mục trong Zalo Clean 1.0 (số liệu minh hoạ).", width: 1586, height: 298 },
           ],
           callout: {
             type: "tip",
@@ -309,7 +309,7 @@ export const blogPosts: BlogPost[] = [
             "[Zalo Clean](/) quét toàn bộ dữ liệu Zalo PC trên máy một lần, cho biết dung lượng theo từng mục và theo tháng, rồi dọn theo những mục bạn tích:",
           ],
           figures: [
-            { src: "/images/zalo-clean-app-1-0-7.png", alt: "Màn Tổng quan của Zalo Clean", caption: "Màn Tổng quan của Zalo Clean 1.0 (số liệu minh hoạ).", width: 1649, height: 1284 },
+            { src: "/images/zalo-clean-app-1-0-8.png", alt: "Màn Tổng quan của Zalo Clean", caption: "Màn Tổng quan của Zalo Clean 1.0 (số liệu minh hoạ).", width: 1648, height: 1284 },
           ],
           list: [
             "Miễn phí: bộ nhớ tạm, nhật ký lỗi, ảnh xem trước (bản thu nhỏ Zalo tự tạo), gói cập nhật và bản Zalo cũ còn sót lại sau khi cập nhật.",
@@ -478,7 +478,7 @@ export const blogPosts: BlogPost[] = [
           heading: "1. Những mục dọn được theo tháng",
           paragraphs: ["Trong [Zalo Clean](/), hai mục sau có mốc tháng riêng và cần license:"],
           figures: [
-            { src: "/images/blog/zalo-clean-giu-lai-theo-thang.png", alt: "Mục Ảnh, video, tin nhắn thoại trong Zalo Clean với ô chọn Giữ lại 6 tháng gần nhất và mốc từ trước tháng 07/2026", caption: "Mục ảnh, video trong Zalo Clean 1.0: chọn số tháng giữ lại, ứng dụng ghi thẳng mốc sẽ dọn (số liệu minh hoạ).", width: 1586, height: 298 },
+            { src: "/images/blog/zalo-clean-giu-lai-theo-thang-1-0-8.png", alt: "Mục Ảnh, video, tin nhắn thoại trong Zalo Clean với ô chọn Giữ lại 6 tháng gần nhất và dòng Xoá từ tháng 06/2026 trở về trước", caption: "Mục ảnh, video trong Zalo Clean 1.0: chọn số tháng giữ lại, ứng dụng ghi thẳng mốc sẽ dọn (số liệu minh hoạ).", width: 1586, height: 298 },
           ],
           list: [
             "Ảnh, video, tin nhắn thoại đã gửi và nhận.",
@@ -603,7 +603,7 @@ export const blogPosts: BlogPost[] = [
             "[Zalo Clean](/) là phần mềm độc lập cho Windows, quét và xử lý dữ liệu ngay trên máy. Bản miễn phí dọn bộ nhớ tạm, nhật ký lỗi, ảnh xem trước (bản thu nhỏ Zalo tự tạo), gói cập nhật và bản Zalo cũ. Có license thì dọn thêm ảnh, video, tin nhắn thoại, file đã nhận theo mốc tháng, ảnh bị lưu hai lần và tài khoản Zalo khác không còn dùng. Ứng dụng không đọc nội dung tin nhắn, không sửa cơ sở dữ liệu tin nhắn và chỉ dọn khi Zalo đã thoát hẳn.",
           ],
           figures: [
-            { src: "/images/blog/zalo-clean-giu-lai-theo-thang.png", alt: "Mục ảnh, video trong Zalo Clean với ô chọn số tháng giữ lại", caption: "Zalo Clean 1.0: chọn số tháng giữ lại cho từng mục (số liệu minh hoạ).", width: 1586, height: 298 },
+            { src: "/images/blog/zalo-clean-giu-lai-theo-thang-1-0-8.png", alt: "Mục ảnh, video trong Zalo Clean với ô chọn số tháng giữ lại", caption: "Zalo Clean 1.0: chọn số tháng giữ lại cho từng mục (số liệu minh hoạ).", width: 1586, height: 298 },
           ],
           list: [
             "Bước 1: [Tải Zalo Clean cho Windows](/download), mở ứng dụng và quét. Quét và dọn cơ bản miễn phí.",
@@ -1006,7 +1006,7 @@ export const blogPosts: BlogPost[] = [
             "Zalo Clean hoạt động cục bộ trực tiếp trên máy tính Windows, không can thiệp vào nội dung tin nhắn văn bản hay thông tin tài khoản. Quy trình dọn dẹp diễn ra minh bạch qua các bước:",
           ],
           figures: [
-            { src: "/images/zalo-clean-app-1-0-7.png", alt: "Màn Tổng quan của Zalo Clean: dung lượng Zalo đang chiếm, phần sẽ dọn và danh sách mục", caption: "Màn Tổng quan của Zalo Clean 1.0 (số liệu minh hoạ).", width: 1649, height: 1284 },
+            { src: "/images/zalo-clean-app-1-0-8.png", alt: "Màn Tổng quan của Zalo Clean: dung lượng Zalo đang chiếm, phần sẽ dọn và danh sách mục", caption: "Màn Tổng quan của Zalo Clean 1.0 (số liệu minh hoạ).", width: 1648, height: 1284 },
           ],
           list: [
             "Bước 1: Quét để xem Zalo PC đang chiếm bao nhiêu, chia theo ảnh, video, file nhận, bộ nhớ tạm, bản cài Zalo và theo tháng.",

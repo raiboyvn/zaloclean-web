@@ -56,7 +56,7 @@ const jsonLd = {
       name: "Zalo Clean",
       url: absoluteUrl("/"),
       image: absoluteUrl("/images/og-cover.png"),
-      screenshot: absoluteUrl("/images/zalo-clean-app-1-0-7.png"),
+      screenshot: absoluteUrl("/images/zalo-clean-app-1-0-8.png"),
       operatingSystem: "Windows 10, Windows 11 (64-bit)",
       applicationCategory: "UtilitiesApplication",
       fileSize: "112MB",
